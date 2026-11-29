@@ -146,7 +146,38 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
         ]
     )
 
-    # Pre-render Pricing Tiers
+    # Pre-render Initial & Micro-Services (€29, €59, €99)
+    micro_services_html = "\n".join(
+        [
+            f'''          <article class="micro-card">
+            <div>
+              <div class="micro-card-top">
+                <span class="micro-badge">{escape(ms['badge'])}</span>
+                <div class="micro-price-wrap" dir="ltr">
+                  <span class="micro-price">{escape(ms['price'])}</span>
+                  <span class="micro-period">/ {escape(ms['period'])}</span>
+                </div>
+              </div>
+              <h3 class="micro-title">{escape(ms['name'])}</h3>
+              <p class="micro-desc">{escape(ms['desc'])}</p>
+              <ul class="micro-features">
+                {''.join(f'<li class="pricing-feature-li"><span class="feature-check">✓</span><span>{escape(feat)}</span></li>' for feat in ms['features'])}
+              </ul>
+            </div>
+            <div class="micro-card-actions">
+              <button type="button" class="btn btn-primary" data-book-service="{escape(ms['form_value'])}" data-book-msg="{escape(ms['booking_msg'])}">
+                <span>{escape(d['pricing']['micro_cta'])}</span>
+              </button>
+              <a href="https://wa.me/{SITE_CONFIG['whatsapp_number']}?text={quote(ms['booking_msg'])}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp micro-wa-btn">
+                <span>💬 {escape(d['pricing']['wa_shortcut'])}</span>
+              </a>
+            </div>
+          </article>'''
+            for ms in d["pricing"]["micro_services"]
+        ]
+    )
+
+    # Pre-render Full Pricing Tiers (€950, €1,850, €2,950)
     pricing_html = "\n".join(
         [
             f'''          <div class="pricing-card {'popular' if t['popular'] else ''}">
@@ -162,9 +193,14 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
                 {''.join(f'<li class="pricing-feature-li"><span class="feature-check">✓</span><span>{escape(feat)}</span></li>' for feat in t['features'])}
               </ul>
             </div>
-            <button type="button" class="btn {'btn-primary' if t['popular'] else 'btn-outline'}" style="width:100%;" data-open-modal="consult-modal" data-preselect-pathway="{escape(t['name'])}">
-              <span>{escape(d['pricing']['cta_select'])}</span>
-            </button>
+            <div class="pricing-card-actions">
+              <button type="button" class="btn {'btn-primary' if t['popular'] else 'btn-outline'}" style="width:100%;" data-book-service="{escape(t['form_value'])}" data-book-msg="{escape(t['booking_msg'])}">
+                <span>{escape(d['pricing']['cta_select'])}</span>
+              </button>
+              <a href="https://wa.me/{SITE_CONFIG['whatsapp_number']}?text={quote(t['booking_msg'])}" target="_blank" rel="noopener noreferrer" class="pricing-wa-link">
+                <span>💬 {escape(d['pricing']['wa_shortcut'])}</span>
+              </a>
+            </div>
           </div>'''
             for t in d["pricing"]["tiers"]
         ]
@@ -696,7 +732,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
     </section>
 
     <!-- ======================================================================
-         F. TRANSPARENT PRICING PACKAGES
+         F. INITIAL MICRO-SERVICES & TRANSPARENT PRICING PACKAGES
          ====================================================================== -->
     <section class="section section-alt" id="pricing">
       <div class="container">
@@ -704,6 +740,22 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
           <div class="eyebrow" data-i18n="pricing.eyebrow">{escape(d['pricing']['eyebrow'])}</div>
           <h2 class="section-title" data-i18n="pricing.title">{escape(d['pricing']['title'])}</h2>
           <p class="section-subtitle" data-i18n="pricing.subtitle">{escape(d['pricing']['subtitle'])}</p>
+        </div>
+
+        <!-- Entry-Level Micro-Services (€29, €59, €99) -->
+        <div class="micro-services-block">
+          <div class="micro-services-header">
+            <div class="eyebrow" data-i18n="pricing.micro_eyebrow">{escape(d['pricing']['micro_eyebrow'])}</div>
+            <h3 class="micro-section-title" data-i18n="pricing.micro_title">{escape(d['pricing']['micro_title'])}</h3>
+            <p class="micro-section-subtitle" data-i18n="pricing.micro_subtitle">{escape(d['pricing']['micro_subtitle'])}</p>
+          </div>
+          <div class="micro-services-grid" id="micro-services-grid">
+{micro_services_html}
+          </div>
+        </div>
+
+        <div class="pricing-section-divider">
+          <h3 class="pricing-sub-heading" data-i18n="pricing.full_packages_title">{escape(d['pricing']['full_packages_title'])}</h3>
         </div>
 
         <div class="pricing-grid" id="pricing-grid">
@@ -893,6 +945,13 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
                     <option value="Language Course" data-i18n="contact.pathway_options.language">{escape(d['contact']['pathway_options']['language'])}</option>
                   </select>
                 </div>
+              </div>
+
+              <div class="contact-field-group">
+                <label class="contact-label" for="contact-service" data-i18n="contact.service_label">{escape(d['contact']['service_label'])}</label>
+                <select id="contact-service" name="selected_service" class="contact-select">
+                  {''.join(f'<option value="{escape(k)}">{escape(v)}</option>' for k, v in d['contact']['service_options'].items())}
+                </select>
               </div>
 
               <div class="contact-field-group">

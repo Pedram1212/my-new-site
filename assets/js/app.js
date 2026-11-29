@@ -562,40 +562,92 @@
   function renderPricing() {
     const dict = getDict();
     const grid = document.getElementById('pricing-grid');
-    if (!dict || !grid) return;
+    const microGrid = document.getElementById('micro-services-grid');
+    if (!dict || !dict.pricing) return;
 
-    grid.innerHTML = dict.pricing.tiers
-      .map(
-        (t) => `
-      <div class="pricing-card ${t.popular ? 'popular' : ''}">
-        ${t.popular ? `<span class="popular-badge">${dict.pricing.popular_badge}</span>` : ''}
-        <div>
-          <h3 class="pricing-tier-name">${t.name}</h3>
-          <p class="pricing-tier-tagline">${t.tagline}</p>
-          <div class="pricing-price-box">
-            <span class="pricing-amount">${t.price}</span>
-            <span class="pricing-period">/ ${t.period}</span>
+    const waNumber = window.SABKE_CONFIG ? window.SABKE_CONFIG.whatsapp_number : '490000000000';
+
+    if (microGrid && dict.pricing.micro_services) {
+      microGrid.innerHTML = dict.pricing.micro_services
+        .map(
+          (ms) => `
+        <article class="micro-card">
+          <div>
+            <div class="micro-card-top">
+              <span class="micro-badge">${ms.badge}</span>
+              <div class="micro-price-wrap" dir="ltr">
+                <span class="micro-price">${ms.price}</span>
+                <span class="micro-period">/ ${ms.period}</span>
+              </div>
+            </div>
+            <h3 class="micro-title">${ms.name}</h3>
+            <p class="micro-desc">${ms.desc}</p>
+            <ul class="micro-features">
+              ${ms.features
+                .map(
+                  (f) => `
+                <li class="pricing-feature-li">
+                  <span class="feature-check">✓</span>
+                  <span>${f}</span>
+                </li>
+              `
+                )
+                .join('')}
+            </ul>
           </div>
-          <ul class="pricing-features">
-            ${t.features
-              .map(
-                (f) => `
-              <li class="pricing-feature-li">
-                <span class="feature-check">✓</span>
-                <span>${f}</span>
-              </li>
-            `
-              )
-              .join('')}
-          </ul>
+          <div class="micro-card-actions">
+            <button type="button" class="btn btn-primary" data-book-service="${ms.form_value}" data-book-msg="${ms.booking_msg.replace(/"/g, '&quot;')}">
+              <span>${dict.pricing.micro_cta}</span>
+            </button>
+            <a href="https://wa.me/${waNumber}?text=${encodeURIComponent(ms.booking_msg)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp micro-wa-btn">
+              <span>💬 ${dict.pricing.wa_shortcut}</span>
+            </a>
+          </div>
+        </article>
+      `
+        )
+        .join('');
+    }
+
+    if (grid && dict.pricing.tiers) {
+      grid.innerHTML = dict.pricing.tiers
+        .map(
+          (t) => `
+        <div class="pricing-card ${t.popular ? 'popular' : ''}">
+          ${t.popular ? `<span class="popular-badge">${dict.pricing.popular_badge}</span>` : ''}
+          <div>
+            <h3 class="pricing-tier-name">${t.name}</h3>
+            <p class="pricing-tier-tagline">${t.tagline}</p>
+            <div class="pricing-price-box">
+              <span class="pricing-amount">${t.price}</span>
+              <span class="pricing-period">/ ${t.period}</span>
+            </div>
+            <ul class="pricing-features">
+              ${t.features
+                .map(
+                  (f) => `
+                <li class="pricing-feature-li">
+                  <span class="feature-check">✓</span>
+                  <span>${f}</span>
+                </li>
+              `
+                )
+                .join('')}
+            </ul>
+          </div>
+          <div class="pricing-card-actions">
+            <button type="button" class="btn ${t.popular ? 'btn-primary' : 'btn-outline'}" style="width:100%;" data-book-service="${t.form_value}" data-book-msg="${t.booking_msg.replace(/"/g, '&quot;')}">
+              <span>${dict.pricing.cta_select}</span>
+            </button>
+            <a href="https://wa.me/${waNumber}?text=${encodeURIComponent(t.booking_msg)}" target="_blank" rel="noopener noreferrer" class="pricing-wa-link">
+              <span>💬 ${dict.pricing.wa_shortcut}</span>
+            </a>
+          </div>
         </div>
-        <button type="button" class="btn ${t.popular ? 'btn-primary' : 'btn-outline'}" style="width:100%;" data-open-modal="consult-modal" data-preselect-pathway="${t.name}">
-          <span>${dict.pricing.cta_select}</span>
-        </button>
-      </div>
-    `
-      )
-      .join('');
+      `
+        )
+        .join('');
+    }
   }
 
   function renderStories() {
@@ -738,6 +790,18 @@
       pathwaySelect.innerHTML = dict.pathways.tabs
         .map((t) => `<option value="${t.title}">${t.tab_label}</option>`)
         .join('');
+    }
+
+    // Update contact form service/package dropdown
+    const contactServiceSelect = document.getElementById('contact-service');
+    if (contactServiceSelect && dict.contact && dict.contact.service_options) {
+      const prevVal = contactServiceSelect.value;
+      contactServiceSelect.innerHTML = Object.keys(dict.contact.service_options)
+        .map((k) => `<option value="${k}">${dict.contact.service_options[k]}</option>`)
+        .join('');
+      if (prevVal && dict.contact.service_options[prevVal]) {
+        contactServiceSelect.value = prevVal;
+      }
     }
 
     // Update localized WhatsApp direct links (floating button + contact section buttons)
@@ -1009,6 +1073,26 @@
         if (item) {
           const isOpen = item.classList.toggle('open');
           faqTrigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+        return;
+      }
+
+      // One-Click Micro-Service & Package Booking Routing -> #contact
+      const bookServiceBtn = e.target.closest('[data-book-service]');
+      if (bookServiceBtn) {
+        const serviceVal = bookServiceBtn.getAttribute('data-book-service');
+        const bookMsg = bookServiceBtn.getAttribute('data-book-msg');
+        const serviceSelect = document.getElementById('contact-service');
+        if (serviceSelect && serviceVal) {
+          serviceSelect.value = serviceVal;
+        }
+        const msgBox = document.getElementById('contact-message');
+        if (msgBox && bookMsg) {
+          msgBox.value = bookMsg;
+        }
+        const contactSec = document.getElementById('contact');
+        if (contactSec) {
+          contactSec.scrollIntoView({ behavior: 'smooth' });
         }
         return;
       }

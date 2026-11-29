@@ -1577,6 +1577,181 @@ html[dir="rtl"] .hero-title {
   line-height: 1.5;
 }
 
+.pricing-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.pricing-wa-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #128C7E;
+  padding: 0.4rem 0.5rem;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.pricing-card.popular .pricing-wa-link {
+  color: #6EE7B7;
+}
+
+.pricing-wa-link:hover {
+  background-color: rgba(18, 140, 126, 0.12);
+}
+
+/* Entry-Level Initial & Micro-Services (€29, €59, €99) */
+.micro-services-block {
+  margin-bottom: 3rem;
+}
+
+.micro-services-header {
+  text-align: center;
+  max-width: 720px;
+  margin-inline: auto;
+  margin-bottom: 1.75rem;
+}
+
+.micro-section-title {
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.55rem;
+}
+
+.micro-section-subtitle {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.micro-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+  align-items: stretch;
+}
+
+.micro-services-grid > * {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.micro-card {
+  background-color: var(--bg-secondary);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 1.65rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.35rem;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.micro-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold-500);
+}
+
+.micro-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.micro-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background-color: var(--gold-50);
+  color: var(--gold-600);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+[data-theme="dark"] .micro-badge {
+  background-color: rgba(245, 158, 11, 0.14);
+  color: var(--gold-400);
+}
+
+.micro-price-wrap {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+
+.micro-price {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.micro-period {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.micro-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.micro-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 1rem;
+}
+
+.micro-features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.micro-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.micro-card-actions .btn {
+  width: 100%;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  font-size: 0.88rem;
+}
+
+.pricing-section-divider {
+  text-align: center;
+  margin-bottom: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--border-strong);
+}
+
+.pricing-sub-heading {
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
 /* ==========================================================================
    8. SUCCESS STORIES (Filterable Student Profiles)
    ========================================================================== */
@@ -2976,6 +3151,7 @@ html[dir="rtl"] .hero-title {
   }
   .services-grid,
   .pricing-grid,
+  .micro-services-grid,
   .stories-grid,
   .roadmap-grid,
   .wizard-inputs-grid,

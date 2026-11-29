@@ -423,7 +423,10 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'مکاتبه مستقیم با بخش بین\u200cالملل دانشگاه\u200cهای '
                                             'آلمان',
                                             'پیگیری کامل تا دریافت پاسخ رسمی دانشگاه '
-                                            '(Zulassungsbescheid)']},
+                                            '(Zulassungsbescheid)'],
+                               'form_value': 'starter_950',
+                               'booking_msg': 'سلام، مایل به مشاوره و انتخاب «پکیج Starter — ویژه '
+                                              'پذیرش (€950)» هستم.'},
                               {'name': 'پکیج Pro (پذیرش + ویزا)',
                                'tagline': 'پوشش کامل از انتخاب رشته و اخذ پذیرش تا صدور ویزای '
                                           'آلمان در پاسپورت شما.',
@@ -438,7 +441,10 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'تکمیل فرم Videx، چیدمان پرونده و نوبت\u200cگیری سفارت',
                                             '۳ جلسه شبیه\u200cسازی مصاحبه سفارت (Mock Interview) '
                                             'تخصصی',
-                                            'پیگیری پرونده تا لحظه الصاق ویزای ملی آلمان']},
+                                            'پیگیری پرونده تا لحظه الصاق ویزای ملی آلمان'],
+                               'form_value': 'pro_1850',
+                               'booking_msg': 'سلام، مایل به مشاوره و انتخاب «پکیج Pro — پذیرش + '
+                                              'ویزا (€1,850)» هستم.'},
                               {'name': 'پکیج VIP All-Inclusive (صفر تا آلمان)',
                                'tagline': 'سرویس لوکس و بدون دغدغه برای خانواده\u200cها، '
                                           'دانش\u200cآموزان و دانشجویان از مبدا تا استقرار کامل.',
@@ -455,7 +461,65 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'افتتاح حساب بانکی جاری در آلمان و ثبت\u200cنام نهایی '
                                             'دانشگاه',
                                             'منتورینگ اختصاصی ۳ ماه اول زندگی و کاریابی دانشجویی '
-                                            'در آلمان']}]},
+                                            'در آلمان'],
+                               'form_value': 'vip_2950',
+                               'booking_msg': 'سلام، مایل به مشاوره و انتخاب «پکیج VIP '
+                                              'All-Inclusive (€2,950)» هستم.'}],
+                    'micro_eyebrow': 'خدمات اولیه و ارزیابی سریع • شروع اقتصادی',
+                    'micro_title': 'خدمات تخصصی اولیه (شروع با کمترین هزینه قبل از عقد قرارداد)',
+                    'micro_subtitle': 'نیازی نیست از روز اول پکیج کامل بخرید؛ می\u200cتوانید با یک '
+                                      'ارزیابی کتبی مدارک، جلسه استراتژی یا ویرایش استاندارد رزومه '
+                                      'و انگیزه\u200cنامه شروع کنید.',
+                    'micro_cta': 'رزرو این خدمت',
+                    'wa_shortcut': 'سفارش در واتس\u200cاپ',
+                    'full_packages_title': 'پکیج\u200cهای کامل پذیرش، ویزا و استقرار در آلمان',
+                    'micro_services': [{'id': 'audit',
+                                        'badge': 'تحویل کتبی در ۴۸ ساعت',
+                                        'name': 'ارزیابی مدارک و صلاحیت علمی',
+                                        'price': '€29',
+                                        'period': 'یک\u200cبار پرداخت',
+                                        'desc': 'بررسی دقیق ریزنمرات، معادل\u200cسازی معدل به '
+                                                'سیستم آلمان (Bavarian Formula)، استعلام وضعیت '
+                                                'دانشگاه در Anabin و معرفی مسیرهای متناسب در ۴۸ '
+                                                'ساعت.',
+                                        'features': ['گزارش کتبی وضعیت پرونده (PDF)',
+                                                     'تبدیل دقیق معدل و بررسی Anabin H+',
+                                                     'پیشنهاد مسیرهای منطبق با بودجه و زبان'],
+                                        'form_value': 'audit_29',
+                                        'booking_msg': 'سلام، مایل به رزرو خدمت «ارزیابی مدارک و '
+                                                       'صلاحیت علمی (€29)» هستم. لطفاً راهنمایی '
+                                                       'بفرمایید.'},
+                                       {'id': 'strategy',
+                                        'badge': 'محبوب\u200cترین گام اول',
+                                        'name': 'مشاوره استراتژی ۱ به ۱',
+                                        'price': '€59',
+                                        'period': 'جلسه ۴۵ دقیقه\u200cای',
+                                        'desc': 'جلسه ویدیویی ۴۵ دقیقه\u200cای اختصاصی با مشاور '
+                                                'ارشد برلین + دریافت فایل PDF نقشه راه '
+                                                'شخصی\u200cسازی\u200cشده از مبدا تا ورود به آلمان.',
+                                        'features': ['۴۵ دقیقه جلسه ویدیویی آنلاین اختصاصی',
+                                                     'فایل PDF نقشه راه و زمان\u200cبندی شخصی',
+                                                     'پاسخ به سوالات ویزا، گپ تحصیلی و حساب بلوکه'],
+                                        'form_value': 'strategy_59',
+                                        'booking_msg': 'سلام، مایل به رزرو «جلسه ۴۵ دقیقه\u200cای '
+                                                       'مشاوره استراتژی ۱ به ۱ (€59)» همراه با '
+                                                       'نقشه راه PDF هستم.'},
+                                       {'id': 'cv_sop',
+                                        'badge': 'استاندارد سفارت و دانشگاه',
+                                        'name': 'بازبینی رزومه و انگیزه\u200cنامه',
+                                        'price': '€99',
+                                        'period': 'هر دو سند',
+                                        'desc': 'ویرایش، ساختاردهی و بازنویسی حرفه\u200cای رزومه '
+                                                'جدول\u200cبندی\u200cشده (Lebenslauf) و '
+                                                'انگیزه\u200cنامه (Motivationsschreiben) مطابق '
+                                                'استاندارد دانشگاه\u200cها و سفارت آلمان.',
+                                        'features': ['تدوین Lebenslauf استاندارد بدون گپ',
+                                                     'ساختاردهی حرفه\u200cای Motivationsschreiben',
+                                                     'یک دور بازبینی نهایی پس از اعمال نظرات شما'],
+                                        'form_value': 'cv_sop_99',
+                                        'booking_msg': 'سلام، مایل به رزرو خدمت «بازبینی و ویرایش '
+                                                       'استاندارد رزومه و انگیزه\u200cنامه (€99)» '
+                                                       'هستم.'}]},
         'stories': {'eyebrow': 'داستان موفقیت دانشجویان ما',
                     'title': 'مسافران دیروز سبک ژرمن، دانشجویان و متخصصان امروز آلمان',
                     'subtitle': 'بخشی از پرونده\u200cهای واقعی متقاضیانی که از تهران، تبریز، باکو '
@@ -619,7 +683,15 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                     'feedback_error': 'لطفاً تمامی فیلدهای الزامی (نام، ایمیل و شماره '
                                       'واتس\u200cاپ) را به درستی تکمیل نمایید.',
                     'privacy_note': '🔒 اطلاعات شما کاملاً محرمانه بوده و مطابق استاندارد حفاظت از '
-                                    'داده\u200cهای آلمان (DSGVO / GDPR) پردازش می\u200cشود.'},
+                                    'داده\u200cهای آلمان (DSGVO / GDPR) پردازش می\u200cشود.',
+                    'service_label': 'خدمت یا پکیج انتخابی',
+                    'service_options': {'general': 'مشاوره عمومی اولیه (رایگان / ارزیابی کلی)',
+                                        'audit_29': 'ارزیابی مدارک و صلاحیت علمی (€29)',
+                                        'strategy_59': 'مشاوره استراتژی ۱ به ۱ — ۴۵ دقیقه (€59)',
+                                        'cv_sop_99': 'بازبینی رزومه و انگیزه\u200cنامه (€99)',
+                                        'starter_950': 'پکیج Starter — ویژه پذیرش (€950)',
+                                        'pro_1850': 'پکیج Pro — پذیرش + ویزا (€1,850)',
+                                        'vip_2950': 'پکیج VIP All-Inclusive (€2,950)'}},
         'footer': {'about': 'موسسه «سبک ژرمن» (Sabke German)؛ مشاور تخصصی مهاجرت تحصیلی، '
                             'دانش\u200cآموزی، کالج Studienkolleg و دوره\u200cهای آوسبیلدونگ با '
                             'دفاتر هماهنگی در برلین، تهران و باکو.',
@@ -1500,7 +1572,10 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'Direkte Kommunikation mit den Akademischen '
                                             'Auslandsämtern',
                                             'Begleitung bis zur offiziellen Rückmeldung der '
-                                            'Hochschule (Zulassungsbescheid)']},
+                                            'Hochschule (Zulassungsbescheid)'],
+                               'form_value': 'starter_950',
+                               'booking_msg': 'Hallo Sabke German Team, ich interessiere mich für '
+                                              'das Paket „Starter — Nur Zulassung (€950)“.'},
                               {'name': 'Pro (Zulassung + Visum)',
                                'tagline': 'Rundum-Paket von der Studienplatzbewerbung bis zum '
                                           'fertigen Visum im Reisepass.',
@@ -1515,7 +1590,10 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'Videx-Antragstellung, Dokumentencheck & '
                                             'Botschaftstermin',
                                             '3 individuelle Botschafts-Interview-Simulationen',
-                                            'Betreuung bis zur Visumerteilung']},
+                                            'Betreuung bis zur Visumerteilung'],
+                               'form_value': 'pro_1850',
+                               'booking_msg': 'Hallo Sabke German Team, ich interessiere mich für '
+                                              'das Paket „Pro — Zulassung + Visum (€1.850)“.'},
                               {'name': 'VIP All-Inclusive (Zero to Germany)',
                                'tagline': 'Sorglos-Premiumservice für Familien, Schüler und '
                                           'Studierende inklusive Vor-Ort-Betreuung.',
@@ -1533,7 +1611,67 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'Eröffnung eines deutschen Girokontos & '
                                             'Immatrikulation',
                                             '3 Monate persönliches Mentoring & '
-                                            'Werkstudenten-Jobcoaching']}]},
+                                            'Werkstudenten-Jobcoaching'],
+                               'form_value': 'vip_2950',
+                               'booking_msg': 'Hallo Sabke German Team, ich interessiere mich für '
+                                              'das Paket „VIP All-Inclusive (€2.950)“.'}],
+                    'micro_eyebrow': 'EINSTIEGS- & MIKRO-SERVICES • FLEXIBLER START',
+                    'micro_title': 'Einstiegs- & Einzelservices (Unverbindlich vorab buchbar)',
+                    'micro_subtitle': 'Starten Sie flexibel mit einer schriftlichen '
+                                      'Dokumentenprüfung, einer 1:1-Strategieberatung oder dem '
+                                      'Feinschliff Ihres Lebenslaufs — bevor Sie sich für ein '
+                                      'Komplettpaket entscheiden.',
+                    'micro_cta': 'Service anfragen',
+                    'wa_shortcut': 'Per WhatsApp buchen',
+                    'full_packages_title': 'Vollständige Betreuungspakete (Zulassung, Visum & '
+                                           'Ankunft)',
+                    'micro_services': [{'id': 'audit',
+                                        'badge': 'Ergebnis in 48 Stunden',
+                                        'name': 'Dokumenten- & Eignungscheck',
+                                        'price': '€29',
+                                        'period': 'Einmalig',
+                                        'desc': 'Schriftliche Bewertung Ihrer Zeugnisse, '
+                                                'Umrechnung nach Bayerischer Formel, '
+                                                'Anabin-Statusprüfung und Übersicht passender '
+                                                'deutscher Bildungswege innerhalb von 48 Stunden.',
+                                        'features': ['Schriftlicher Prüfbericht (PDF) in 48h',
+                                                     'Notenumrechnung & Anabin-H+-Prüfung',
+                                                     'Konkrete Empfehlung passender Wege'],
+                                        'form_value': 'audit_29',
+                                        'booking_msg': 'Hallo Sabke German Team, ich möchte den '
+                                                       '„Dokumenten- & Eignungscheck (€29)“ '
+                                                       'buchen.'},
+                                       {'id': 'strategy',
+                                        'badge': 'Beliebter Einstieg',
+                                        'name': '1:1-Strategieberatung',
+                                        'price': '€59',
+                                        'period': '45-Min. Video-Session',
+                                        'desc': '45-minütige persönliche Online-Videoberatung mit '
+                                                'einem erfahrenen Berater inklusive individueller '
+                                                'Roadmap als PDF für Ihren Weg nach Deutschland.',
+                                        'features': ['45 Min. 1:1 Online-Videoberatung',
+                                                     'Personalisierter Fahrplan als PDF',
+                                                     'Klärung zu Visum, Sperrkonto & Fristen'],
+                                        'form_value': 'strategy_59',
+                                        'booking_msg': 'Hallo Sabke German Team, ich möchte die '
+                                                       '„1:1-Strategieberatung (€59 / 45 Min. + '
+                                                       'Roadmap-PDF)“ buchen.'},
+                                       {'id': 'cv_sop',
+                                        'badge': 'Deutscher Standard',
+                                        'name': 'Lebenslauf- & Motivationsschreiben-Check',
+                                        'price': '€99',
+                                        'period': 'Beide Dokumente',
+                                        'desc': 'Professionelle Überarbeitung und Strukturierung '
+                                                'Ihres tabellarischen Lebenslaufs und '
+                                                'Motivationsschreibens nach deutschen Hochschul- '
+                                                'und Botschaftsstandards.',
+                                        'features': ['Lückenloser tabellarischer Lebenslauf',
+                                                     'Überzeugendes Motivationsschreiben',
+                                                     'Inklusive einer finalen Korrekturschleife'],
+                                        'form_value': 'cv_sop_99',
+                                        'booking_msg': 'Hallo Sabke German Team, ich möchte den '
+                                                       '„Lebenslauf- & Motivationsschreiben-Check '
+                                                       '(€99)“ buchen.'}]},
         'stories': {'eyebrow': 'Echte Erfolgsgeschichten',
                     'title': 'Studierende & Auszubildende, die mit Sabke German gestartet sind',
                     'subtitle': 'Verifizierte Profile unserer Bewerber an deutschen '
@@ -1696,7 +1834,16 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                     'feedback_error': 'Bitte füllen Sie alle Pflichtfelder (Name, E-Mail und '
                                       'WhatsApp-Nummer) korrekt aus.',
                     'privacy_note': '🔒 Ihre Angaben werden streng vertraulich gemäß DSGVO (Art. 6 '
-                                    'Abs. 1 lit. b DSGVO) verarbeitet.'},
+                                    'Abs. 1 lit. b DSGVO) verarbeitet.',
+                    'service_label': 'Gewählter Service / Paket',
+                    'service_options': {'general': 'Allgemeine Erstberatung',
+                                        'audit_29': 'Dokumenten- & Eignungscheck (€29)',
+                                        'strategy_59': '1:1-Strategieberatung — 45 Min. (€59)',
+                                        'cv_sop_99': 'Lebenslauf- & Motivationsschreiben-Check '
+                                                     '(€99)',
+                                        'starter_950': 'Paket Starter — Nur Zulassung (€950)',
+                                        'pro_1850': 'Paket Pro — Zulassung + Visum (€1.850)',
+                                        'vip_2950': 'Paket VIP All-Inclusive (€2.950)'}},
         'footer': {'about': 'Sabke German Bildungs- & Migrationsberatung — Ihr Partner für '
                             'Studium, Internate, Studienkolleg und duale Ausbildung in Deutschland '
                             'mit Standorten in Berlin, Teheran und Baku.',
@@ -2596,7 +2743,10 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'Direct correspondence with international admissions '
                                             'offices',
                                             'End-to-end tracking until official university '
-                                            'decision (Zulassungsbescheid)']},
+                                            'decision (Zulassungsbescheid)'],
+                               'form_value': 'starter_950',
+                               'booking_msg': 'Hello Sabke German team, I am interested in the '
+                                              'Starter (Admission Only — €950) package.'},
                               {'name': 'Pro (Admission + Visa)',
                                'tagline': 'Complete coverage from university or Ausbildung '
                                           'placement to visa issuance.',
@@ -2613,7 +2763,10 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'embassy scheduling',
                                             '3 personalized 1-on-1 mock embassy interview sessions',
                                             'Full case follow-up until your German visa is '
-                                            'stamped']},
+                                            'stamped'],
+                               'form_value': 'pro_1850',
+                               'booking_msg': 'Hello Sabke German team, I am interested in the Pro '
+                                              '(Admission + Visa — €1,850) package.'},
                               {'name': 'VIP All-Inclusive (Zero to Germany)',
                                'tagline': 'White-glove concierge package including post-arrival '
                                           'housing and settlement in Germany.',
@@ -2631,7 +2784,66 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'German checking account setup & final university '
                                             'enrollment',
                                             'First-month settlement mentorship & student job '
-                                            '(Werkstudent) coaching']}]},
+                                            '(Werkstudent) coaching'],
+                               'form_value': 'vip_2950',
+                               'booking_msg': 'Hello Sabke German team, I am interested in the VIP '
+                                              'All-Inclusive (€2,950) package.'}],
+                    'micro_eyebrow': 'INITIAL & MICRO-SERVICES • LOW-COMMITMENT START',
+                    'micro_title': 'Initial & Micro-Services (Start Small Before Full '
+                                   'Representation)',
+                    'micro_subtitle': 'Not ready for a full package yet? Begin with a 48-hour '
+                                      'written eligibility audit, a 1-on-1 strategy session, or a '
+                                      'German-standard CV & SOP overhaul.',
+                    'micro_cta': 'Book This Service',
+                    'wa_shortcut': 'Quick WhatsApp',
+                    'full_packages_title': 'Full End-to-End Representation Packages',
+                    'micro_services': [{'id': 'audit',
+                                        'badge': '48-Hour Turnaround',
+                                        'name': 'Document & Eligibility Audit',
+                                        'price': '€29',
+                                        'period': 'One-time fee',
+                                        'desc': 'Written evaluation of your academic transcripts, '
+                                                'Bavarian Formula GPA conversion, Anabin '
+                                                'university status, and matching German pathways '
+                                                'within 48 hours.',
+                                        'features': ['Written eligibility report (PDF) in 48h',
+                                                     'German GPA conversion & Anabin H+ check',
+                                                     'Shortlist of matching German pathways'],
+                                        'form_value': 'audit_29',
+                                        'booking_msg': 'Hello Sabke German team, I would like to '
+                                                       'book the Document & Eligibility Audit '
+                                                       '(€29).'},
+                                       {'id': 'strategy',
+                                        'badge': 'Most Popular First Step',
+                                        'name': '1-on-1 Strategy Consultation',
+                                        'price': '€59',
+                                        'period': '45-min video call',
+                                        'desc': '45-minute online video session with a Berlin '
+                                                'advisor plus a personalized step-by-step roadmap '
+                                                'PDF tailored to your timeline and budget.',
+                                        'features': ['45-minute 1-on-1 online video session',
+                                                     'Personalized Germany roadmap PDF',
+                                                     'Visa, Sperrkonto & study gap Q&A'],
+                                        'form_value': 'strategy_59',
+                                        'booking_msg': 'Hello Sabke German team, I would like to '
+                                                       'book a 1-on-1 Strategy Consultation (€59 / '
+                                                       '45 min + Roadmap PDF).'},
+                                       {'id': 'cv_sop',
+                                        'badge': 'German Embassy & Uni Ready',
+                                        'name': 'CV & Motivation Letter Review',
+                                        'price': '€99',
+                                        'period': 'Both documents',
+                                        'desc': 'German-standard editing and structuring of your '
+                                                'tabular Lebenslauf (CV) and Motivationsschreiben '
+                                                '(SOP) for university admissions and embassy '
+                                                'review.',
+                                        'features': ['Gap-free German-format Lebenslauf',
+                                                     'Structured Motivationsschreiben (SOP)',
+                                                     'Includes one final revision round'],
+                                        'form_value': 'cv_sop_99',
+                                        'booking_msg': 'Hello Sabke German team, I would like to '
+                                                       'book the CV & Motivation Letter Review '
+                                                       '(€99).'}]},
         'stories': {'eyebrow': 'Verified Student Success Stories',
                     'title': 'Meet the Students Who Built Their Future with Sabke German',
                     'subtitle': 'Real applicants from Tehran, Tabriz, Baku, and Shiraz now '
@@ -2792,7 +3004,16 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                     'feedback_error': 'Please complete all required fields (Name, Email, and '
                                       'WhatsApp/Phone number) accurately.',
                     'privacy_note': '🔒 Your information is processed confidentially in strict '
-                                    'compliance with German & EU GDPR (DSGVO).'},
+                                    'compliance with German & EU GDPR (DSGVO).',
+                    'service_label': 'Selected Service / Package',
+                    'service_options': {'general': 'General Initial Inquiry',
+                                        'audit_29': 'Document & Eligibility Audit (€29)',
+                                        'strategy_59': '1-on-1 Strategy Consultation — 45 min '
+                                                       '(€59)',
+                                        'cv_sop_99': 'CV & Motivation Letter Review (€99)',
+                                        'starter_950': 'Starter Package — Admission Only (€950)',
+                                        'pro_1850': 'Pro Package — Admission + Visa (€1,850)',
+                                        'vip_2950': 'VIP All-Inclusive Package (€2,950)'}},
         'footer': {'about': 'Sabke German — Multilingual educational and vocational migration '
                             'advisory for German universities, boarding schools, Studienkolleg, '
                             'and dual Ausbildung with coordination hubs in Berlin, Tehran, and '
@@ -3684,7 +3905,11 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'Universitetlərin beynəlxalq şöbələri ilə birbaşa '
                                             'yazışma',
                                             'Universitetin rəsmi qərarı (Zulassungsbescheid) '
-                                            'çıxana qədər tam izləmə']},
+                                            'çıxana qədər tam izləmə'],
+                               'form_value': 'starter_950',
+                               'booking_msg': 'Salam Sabke German komandası, «Starter — Yalnız '
+                                              'Qəbul (€950)» paketi haqqında məlumat almaq '
+                                              'istəyirəm.'},
                               {'name': 'Pro (Qəbul + Viza)',
                                'tagline': 'İxtisas seçimindən pasportunuzda Almaniya vizası hazır '
                                           'olana qədər tam paket.',
@@ -3701,7 +3926,10 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'səfirlik növbəsi',
                                             '3 fərdi səfirlik müsahibə simulyasiyası (Mock '
                                             'Interview)',
-                                            'Viza pasporta vurulana qədər tam hüquqi müşayiət']},
+                                            'Viza pasporta vurulana qədər tam hüquqi müşayiət'],
+                               'form_value': 'pro_1850',
+                               'booking_msg': 'Salam Sabke German komandası, «Pro — Qəbul + Viza '
+                                              '(€1,850)» paketi haqqında məlumat almaq istəyirəm.'},
                               {'name': 'VIP All-Inclusive (Sıfırdan Almaniyaya)',
                                'tagline': 'Tələbələr, şagirdlər və ailələr üçün Almaniyada '
                                           'qarşılama və yerləşmə daxil premium xidmət.',
@@ -3719,7 +3947,68 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                             'Alman bankında cari hesabın açılması və universitet '
                                             'qeydiyyatı',
                                             'İlk 3 ayda mentorluq və tələbə işi (Werkstudent) '
-                                            'tapılmasına dəstək']}]},
+                                            'tapılmasına dəstək'],
+                               'form_value': 'vip_2950',
+                               'booking_msg': 'Salam Sabke German komandası, «VIP All-Inclusive '
+                                              '(€2,950)» paketi haqqında məlumat almaq '
+                                              'istəyirəm.'}],
+                    'micro_eyebrow': 'İLKİN VƏ MİKRO-XİDMƏTLƏR • SƏRFƏLİ BAŞLANĞIC',
+                    'micro_title': 'İlkin və Mikro-Xidmətlər (Tam Paketdən Əvvəl Sərfəli '
+                                   'Başlanğıc)',
+                    'micro_subtitle': 'İlk gündən tam paket seçməyə ehtiyac yoxdur — 48 saatlıq '
+                                      'sənəd yoxlanışı, 1-ə-1 strategiya sessiyası və ya Alman '
+                                      'standartlı CV və Motivasiya məktubu redaktəsi ilə başlaya '
+                                      'bilərsiniz.',
+                    'micro_cta': 'Bu Xidməti Sifariş Et',
+                    'wa_shortcut': 'WhatsApp ilə Yaz',
+                    'full_packages_title': 'Tam Qəbul, Viza və Yerləşmə Paketləri',
+                    'micro_services': [{'id': 'audit',
+                                        'badge': '48 Saatda Yazılı Rəy',
+                                        'name': 'Sənəd və Uyğunluq Yoxlanışı',
+                                        'price': '€29',
+                                        'period': 'Birdəfəlik',
+                                        'desc': 'Transkriptlərinizin yoxlanılması, balın Almaniya '
+                                                'sisteminə (Bayerische Formel) çevrilməsi, Anabin '
+                                                'statusu və uyğun istiqamətlərin 48 saatda yazılı '
+                                                'qiymətləndirilməsi.',
+                                        'features': ['48 saatda yazılı uyğunluq hesabatı (PDF)',
+                                                     'GPA çevrilməsi və Anabin H+ yoxlanışı',
+                                                     'Profilinizə uyğun proqramların siyahısı'],
+                                        'form_value': 'audit_29',
+                                        'booking_msg': 'Salam Sabke German komandası, «Sənəd və '
+                                                       'Uyğunluq Yoxlanışı (€29)» xidmətini '
+                                                       'sifariş etmək istəyirəm.'},
+                                       {'id': 'strategy',
+                                        'badge': 'Ən Çox Seçilən İlk Addım',
+                                        'name': '1-ə-1 Strategiya Konsultasiyası',
+                                        'price': '€59',
+                                        'period': '45 dəq. video görüş',
+                                        'desc': 'Berlin məsləhətçisi ilə 45 dəqiqəlik fərdi video '
+                                                'görüş və sizin büdcə və vaxt cədvəlinizə uyğun '
+                                                'fərdi yol xəritəsi (PDF).',
+                                        'features': ['45 dəqiqəlik 1-ə-1 onlayn video sessiya',
+                                                     'Fərdi Almaniya yol xəritəsi (PDF)',
+                                                     'Viza, Sperrkonto və sənəd suallarına cavab'],
+                                        'form_value': 'strategy_59',
+                                        'booking_msg': 'Salam Sabke German komandası, «1-ə-1 '
+                                                       'Strategiya Konsultasiyası (€59 / 45 dəq. + '
+                                                       'PDF)» görüşünü bron etmək istəyirəm.'},
+                                       {'id': 'cv_sop',
+                                        'badge': 'Alman Standartı',
+                                        'name': 'CV və Motivasiya Məktubu Yoxlanışı',
+                                        'price': '€99',
+                                        'period': 'Hər iki sənəd',
+                                        'desc': 'Lebenslauf (CV) və Motivationsschreiben '
+                                                '(Motivasiya məktubu) sənədlərinin Almaniya '
+                                                'universitet və səfirlik standartlarına uyğun '
+                                                'peşəkar redaktəsi.',
+                                        'features': ['Alman formatında boşluqsuz Lebenslauf',
+                                                     'Strukturlaşdırılmış Motivationsschreiben',
+                                                     '1 dəfə yekun düzəliş və rəy daxildir'],
+                                        'form_value': 'cv_sop_99',
+                                        'booking_msg': 'Salam Sabke German komandası, «CV və '
+                                                       'Motivasiya Məktubu Yoxlanışı (€99)» '
+                                                       'xidmətini sifariş etmək istəyirəm.'}]},
         'stories': {'eyebrow': 'Tələbələrimizin Uğur Hekayələri',
                     'title': 'Sabke German ilə Almaniyada Yeni Həyata Başlayanlar',
                     'subtitle': 'Bakı, Tehran və Təbrizdən Almaniyanın aparıcı universitet və '
@@ -3872,7 +4161,16 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                     'feedback_error': 'Zəhmət olmasa bütün tələb olunan xanaları (Ad, E-poçt və '
                                       'WhatsApp nömrəsi) düzgün doldurun.',
                     'privacy_note': '🔒 Məlumatlarınız Almaniya GDPR (DSGVO) qanunvericiliyinə '
-                                    'uyğun olaraq tam məxfi qorunur.'},
+                                    'uyğun olaraq tam məxfi qorunur.',
+                    'service_label': 'Seçilmiş Xidmət / Paket',
+                    'service_options': {'general': 'Ümumi İlkin Müraciət',
+                                        'audit_29': 'Sənəd və Uyğunluq Yoxlanışı (€29)',
+                                        'strategy_59': '1-ə-1 Strategiya Konsultasiyası — 45 dəq. '
+                                                       '(€59)',
+                                        'cv_sop_99': 'CV və Motivasiya Məktubu Yoxlanışı (€99)',
+                                        'starter_950': 'Starter Paketi — Yalnız Qəbul (€950)',
+                                        'pro_1850': 'Pro Paketi — Qəbul + Viza (€1,850)',
+                                        'vip_2950': 'VIP All-Inclusive Paketi (€2,950)'}},
         'footer': {'about': 'Sabke German — Berlin, Bakı və Tehranda koordinasiya mərkəzləri ilə '
                             'Almaniya universitetləri, internat məktəbləri, Studienkolleg və '
                             'Ausbildung üzrə təhsil məsləhətçiniz.',
