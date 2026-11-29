@@ -43,7 +43,8 @@ window.SABKE_I18N = {
       "ausbildung": "آوسبیلدونگ (با حقوق)",
       "university_study": "تحصیل دانشگاهی",
       "visa_guide": "راهنمای ویزا و حساب بلوکه",
-      "transparency": "اعتبار و شفافیت"
+      "transparency": "اعتبار و شفافیت",
+      "universities": "دانشگاه‌های آلمان"
     },
     "hero": {
       "kicker": "دفتر رسمی مشاوره آموزشی در برلین، تهران و باکو",
@@ -679,7 +680,8 @@ window.SABKE_I18N = {
       "privacy_btn": "Datenschutzerklärung (حریم خصوصی GDPR)",
       "cookie_settings_btn": "تنظیمات کوکی",
       "transparency_btn": "اعتبار و شفافیت سبک ژرمن",
-      "gpa_tool_btn": "محاسبه‌گر معدل آلمانی (Bavarian Formula)"
+      "gpa_tool_btn": "محاسبه‌گر معدل آلمانی (Bavarian Formula)",
+      "universities_btn": "بانک دانشگاه‌های آلمان (TUM, RWTH, UHH, Heidelberg)"
     },
     "modals": {
       "consult_title": "رزرو وقت مشاوره تخصصی با کارشناسان سبک ژرمن",
@@ -1533,7 +1535,8 @@ window.SABKE_I18N = {
       "ausbildung": "Duale Ausbildung",
       "university_study": "Hochschulstudium",
       "visa_guide": "Visum & Sperrkonto",
-      "transparency": "Transparenz"
+      "transparency": "Transparenz",
+      "universities": "Universitäten"
     },
     "hero": {
       "kicker": "Offizielle Bildungs- & Migrationsberatung in Berlin, Teheran & Baku",
@@ -2169,7 +2172,8 @@ window.SABKE_I18N = {
       "privacy_btn": "Datenschutzerklärung (DSGVO)",
       "cookie_settings_btn": "Cookie-Einstellungen",
       "transparency_btn": "Transparenz & Standards",
-      "gpa_tool_btn": "Deutscher Notenrechner (Bayerische Formel)"
+      "gpa_tool_btn": "Deutscher Notenrechner (Bayerische Formel)",
+      "universities_btn": "Deutsche Universitäten (TUM, RWTH, UHH, Heidelberg)"
     },
     "modals": {
       "consult_title": "Persönliches Beratungsgespräch vereinbaren",
@@ -3023,7 +3027,8 @@ window.SABKE_I18N = {
       "ausbildung": "Ausbildung",
       "university_study": "University Study",
       "visa_guide": "Visa & Sperrkonto",
-      "transparency": "Transparency"
+      "transparency": "Transparency",
+      "universities": "Universities"
     },
     "hero": {
       "kicker": "Official Academic & Vocational Migration Offices in Berlin, Tehran & Baku",
@@ -3659,7 +3664,8 @@ window.SABKE_I18N = {
       "privacy_btn": "Datenschutzerklärung (GDPR Privacy)",
       "cookie_settings_btn": "Cookie Preferences",
       "transparency_btn": "Transparency & Standards",
-      "gpa_tool_btn": "German GPA Calculator (Bavarian Formula)"
+      "gpa_tool_btn": "German GPA Calculator (Bavarian Formula)",
+      "universities_btn": "German Universities Directory (TUM, RWTH, UHH, Heidelberg)"
     },
     "modals": {
       "consult_title": "Book a 1-on-1 Strategy Consultation",
@@ -4513,7 +4519,8 @@ window.SABKE_I18N = {
       "ausbildung": "Ausbildung",
       "university_study": "Universitet Təhsili",
       "visa_guide": "Viza və Sperrkonto",
-      "transparency": "Şəffaflıq"
+      "transparency": "Şəffaflıq",
+      "universities": "Universitetlər"
     },
     "hero": {
       "kicker": "Berlin, Bakı və Tehranda Rəsmi Təhsil və Miqrasiya Nümayəndəliyi",
@@ -5149,7 +5156,8 @@ window.SABKE_I18N = {
       "privacy_btn": "Datenschutzerklärung (GDPR Məxfilik)",
       "cookie_settings_btn": "Kuki Tənzimləmələri",
       "transparency_btn": "Şəffaflıq və Standartlar",
-      "gpa_tool_btn": "Alman GPA Kalkulyatoru (Bavarian Formula)"
+      "gpa_tool_btn": "Alman GPA Kalkulyatoru (Bavarian Formula)",
+      "universities_btn": "Almaniya Universitetləri (TUM, RWTH, UHH, Heidelberg)"
     },
     "modals": {
       "consult_title": "Mütəxəssislə Fərdi Konsultasiya Bron Edin",

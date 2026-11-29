@@ -277,6 +277,281 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/visa-guide" />
   </url>
   <url>
+    <loc>https://www.sabkegerman.com/universities</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/universities</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/universities</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/universities</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/universities</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/universities/uhh</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/uhh" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/universities/uhh</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/uhh" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/universities/uhh</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/uhh" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/universities/uhh</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/uhh" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/universities/uhh</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/uhh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/uhh" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/universities/tum</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/tum" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/universities/tum</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/tum" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/universities/tum</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/tum" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/universities/tum</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/tum" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/universities/tum</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/tum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/tum" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/universities/rwth-aachen</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/rwth-aachen" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/universities/rwth-aachen</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/rwth-aachen" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/universities/rwth-aachen</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/rwth-aachen" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/universities/rwth-aachen</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/rwth-aachen" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/universities/rwth-aachen</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/rwth-aachen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/rwth-aachen" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/universities/heidelberg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/heidelberg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/universities/heidelberg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/heidelberg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/universities/heidelberg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/heidelberg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/universities/heidelberg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/heidelberg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/universities/heidelberg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/universities/heidelberg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/universities/heidelberg" />
+  </url>
+  <url>
     <loc>https://www.sabkegerman.com/tools/gpa-calculator</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>

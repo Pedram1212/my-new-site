@@ -108,6 +108,106 @@
       "destination": "/az/visa-guide/index.html"
     },
     {
+      "source": "/universities",
+      "destination": "/universities/index.html"
+    },
+    {
+      "source": "/fa/universities",
+      "destination": "/fa/universities/index.html"
+    },
+    {
+      "source": "/de/universities",
+      "destination": "/de/universities/index.html"
+    },
+    {
+      "source": "/en/universities",
+      "destination": "/en/universities/index.html"
+    },
+    {
+      "source": "/az/universities",
+      "destination": "/az/universities/index.html"
+    },
+    {
+      "source": "/universities/uhh",
+      "destination": "/universities/uhh/index.html"
+    },
+    {
+      "source": "/fa/universities/uhh",
+      "destination": "/fa/universities/uhh/index.html"
+    },
+    {
+      "source": "/de/universities/uhh",
+      "destination": "/de/universities/uhh/index.html"
+    },
+    {
+      "source": "/en/universities/uhh",
+      "destination": "/en/universities/uhh/index.html"
+    },
+    {
+      "source": "/az/universities/uhh",
+      "destination": "/az/universities/uhh/index.html"
+    },
+    {
+      "source": "/universities/tum",
+      "destination": "/universities/tum/index.html"
+    },
+    {
+      "source": "/fa/universities/tum",
+      "destination": "/fa/universities/tum/index.html"
+    },
+    {
+      "source": "/de/universities/tum",
+      "destination": "/de/universities/tum/index.html"
+    },
+    {
+      "source": "/en/universities/tum",
+      "destination": "/en/universities/tum/index.html"
+    },
+    {
+      "source": "/az/universities/tum",
+      "destination": "/az/universities/tum/index.html"
+    },
+    {
+      "source": "/universities/rwth-aachen",
+      "destination": "/universities/rwth-aachen/index.html"
+    },
+    {
+      "source": "/fa/universities/rwth-aachen",
+      "destination": "/fa/universities/rwth-aachen/index.html"
+    },
+    {
+      "source": "/de/universities/rwth-aachen",
+      "destination": "/de/universities/rwth-aachen/index.html"
+    },
+    {
+      "source": "/en/universities/rwth-aachen",
+      "destination": "/en/universities/rwth-aachen/index.html"
+    },
+    {
+      "source": "/az/universities/rwth-aachen",
+      "destination": "/az/universities/rwth-aachen/index.html"
+    },
+    {
+      "source": "/universities/heidelberg",
+      "destination": "/universities/heidelberg/index.html"
+    },
+    {
+      "source": "/fa/universities/heidelberg",
+      "destination": "/fa/universities/heidelberg/index.html"
+    },
+    {
+      "source": "/de/universities/heidelberg",
+      "destination": "/de/universities/heidelberg/index.html"
+    },
+    {
+      "source": "/en/universities/heidelberg",
+      "destination": "/en/universities/heidelberg/index.html"
+    },
+    {
+      "source": "/az/universities/heidelberg",
+      "destination": "/az/universities/heidelberg/index.html"
+    },
+    {
       "source": "/transparency",
       "destination": "/transparency/index.html"
     },

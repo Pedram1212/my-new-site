@@ -24,6 +24,11 @@ from i18n.translations import SITE_CONFIG, TRANSLATIONS
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 
+with open(os.path.join(ROOT_DIR, "data", "universities.json"), "r", encoding="utf-8") as _uni_file:
+    UNIVERSITIES_DATA = json.load(_uni_file)
+
+UNIVERSITY_SLUGS = tuple(u["slug"] for u in UNIVERSITIES_DATA["universities"])
+
 
 def build_json_ld(lang_code: str, d: dict, is_root: bool = False) -> str:
     domain = SITE_CONFIG["domain"]
@@ -402,9 +407,9 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
         <a href="{p_prefix}/ausbildung" class="nav-link" data-page-slug="ausbildung" data-i18n="nav.ausbildung">{escape(d['nav']['ausbildung'])}</a>
         <a href="{p_prefix}/university-study" class="nav-link" data-page-slug="university-study" data-i18n="nav.university_study">{escape(d['nav']['university_study'])}</a>
         <a href="{p_prefix}/visa-guide" class="nav-link" data-page-slug="visa-guide" data-i18n="nav.visa_guide">{escape(d['nav']['visa_guide'])}</a>
-        <a href="#assessment" class="nav-link" data-i18n="nav.calculator">{escape(d['nav']['calculator'])}</a>
-        <a href="#pricing" class="nav-link" data-i18n="nav.pricing">{escape(d['nav']['pricing'])}</a>
+        <a href="{p_prefix}/universities" class="nav-link" data-page-slug="universities" data-i18n="nav.universities">{escape(d['nav']['universities'])}</a>
         <a href="{p_prefix}/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">{escape(d['nav']['gpa_tool'])}</a>
+        <a href="#pricing" class="nav-link" data-i18n="nav.pricing">{escape(d['nav']['pricing'])}</a>
         <a href="{p_prefix}/transparency" class="nav-link" data-transparency-link data-i18n="nav.transparency">{escape(d['nav']['transparency'])}</a>
       </nav>
 
@@ -562,6 +567,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
             <a href="{p_prefix}/ausbildung" data-page-slug="ausbildung" class="pathway-pill pathway-pill-gold">⚙️ <span data-i18n="nav.ausbildung">{escape(d['nav']['ausbildung'])}</span> →</a>
             <a href="{p_prefix}/university-study" data-page-slug="university-study" class="pathway-pill pathway-pill-gold">🎓 <span data-i18n="nav.university_study">{escape(d['nav']['university_study'])}</span> →</a>
             <a href="{p_prefix}/visa-guide" data-page-slug="visa-guide" class="pathway-pill pathway-pill-gold">🛂 <span data-i18n="nav.visa_guide">{escape(d['nav']['visa_guide'])}</span> →</a>
+            <a href="{p_prefix}/universities" data-page-slug="universities" class="pathway-pill pathway-pill-gold">🏫 <span data-i18n="nav.universities">{escape(d['nav']['universities'])}</span> →</a>
           </div>
         </div>
 
@@ -1087,6 +1093,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
         <div>
           <h3 class="footer-title" data-i18n="footer.col_pathways">{escape(d['footer']['col_pathways'])}</h3>
           <div class="footer-links">
+            <a href="{p_prefix}/universities" data-page-slug="universities" data-i18n="footer.universities_btn">{escape(d['footer']['universities_btn'])}</a>
             <a href="{p_prefix}/university-study" data-page-slug="university-study" data-i18n="nav.university_study">{escape(d['nav']['university_study'])}</a>
             <a href="{p_prefix}/studienkolleg" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">{escape(d['nav']['studienkolleg'])}</a>
             <a href="{p_prefix}/ausbildung" data-page-slug="ausbildung" data-i18n="nav.ausbildung">{escape(d['nav']['ausbildung'])}</a>
@@ -1114,6 +1121,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
       <div class="footer-bottom">
         <div data-i18n="footer.rights">{escape(d['footer']['rights'])}</div>
         <div class="footer-legal-links">
+          <a href="/{'universities' if lang_code == 'fa' else f'{lang_code}/universities'}" data-page-slug="universities" data-i18n="footer.universities_btn">{escape(d['footer']['universities_btn'])}</a>
           <a href="/{'transparency' if lang_code == 'fa' else f'{lang_code}/transparency'}" id="footer-transparency-link" data-transparency-link data-i18n="footer.transparency_btn">{escape(d['footer']['transparency_btn'])}</a>
           <a href="/impressum" id="footer-impressum-link" data-i18n="footer.impressum_btn">{escape(d['footer']['impressum_btn'])}</a>
           <a href="/datenschutz" id="footer-privacy-link" data-i18n="footer.privacy_btn">{escape(d['footer']['privacy_btn'])}</a>
@@ -1227,6 +1235,8 @@ def build_subpage_json_ld(
     faqs: list = None,
     howto_name: str = None,
     howto_steps: list = None,
+    extra_breadcrumbs: list = None,
+    extra_schemas: list = None,
 ) -> str:
     domain = SITE_CONFIG["domain"]
     home_url = f"{domain}/" if lang_code == "fa" else f"{domain}/{lang_code}"
@@ -1253,26 +1263,44 @@ def build_subpage_json_ld(
         "availableLanguage": ["Persian", "German", "English", "Azerbaijani"],
     }
 
-    breadcrumb_schema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": d["nav"]["brand_name"],
-                "item": home_url,
-            },
+    bc_items = [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": d["nav"]["brand_name"],
+            "item": home_url,
+        }
+    ]
+    if extra_breadcrumbs:
+        for idx, b in enumerate(extra_breadcrumbs):
+            bc_items.append(
+                {
+                    "@type": "ListItem",
+                    "position": idx + 2,
+                    "name": b["name"],
+                    "item": b["item"],
+                }
+            )
+    else:
+        bc_items.append(
             {
                 "@type": "ListItem",
                 "position": 2,
                 "name": breadcrumb_name,
                 "item": canonical_url,
-            },
-        ],
+            }
+        )
+
+    breadcrumb_schema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": bc_items,
     }
 
     schemas = [org_schema, breadcrumb_schema]
+
+    if extra_schemas:
+        schemas.extend(extra_schemas)
 
     if faqs:
         schemas.append(
@@ -1316,11 +1344,10 @@ def build_subpage_json_ld(
 
 
 def build_shared_subpage_header(lang_code: str, d: dict, slug_path: str) -> str:
-    """Renders the responsive header with 4-pathway nav + GPA tool + Transparency + language switcher + mobile drawer."""
+    """Renders the responsive header with 4-pathway nav + Universities Hub + GPA tool + Transparency + language switcher + mobile drawer."""
     home_href = "/" if lang_code == "fa" else f"/{lang_code}"
     p_prefix = "" if lang_code == "fa" else f"/{lang_code}"
     contact_href = f"{home_href}#contact"
-    assessment_href = f"{home_href}#assessment"
     pricing_href = f"{home_href}#pricing"
 
     return f"""  <header class="site-header" id="site-header">
@@ -1338,9 +1365,9 @@ def build_shared_subpage_header(lang_code: str, d: dict, slug_path: str) -> str:
         <a href="{p_prefix}/ausbildung" class="nav-link">{escape(d['nav']['ausbildung'])}</a>
         <a href="{p_prefix}/university-study" class="nav-link">{escape(d['nav']['university_study'])}</a>
         <a href="{p_prefix}/visa-guide" class="nav-link">{escape(d['nav']['visa_guide'])}</a>
-        <a href="{assessment_href}" class="nav-link">{escape(d['nav']['calculator'])}</a>
-        <a href="{pricing_href}" class="nav-link">{escape(d['nav']['pricing'])}</a>
+        <a href="{p_prefix}/universities" class="nav-link">{escape(d['nav']['universities'])}</a>
         <a href="{p_prefix}/tools/gpa-calculator" class="nav-link">{escape(d['nav']['gpa_tool'])}</a>
+        <a href="{pricing_href}" class="nav-link">{escape(d['nav']['pricing'])}</a>
         <a href="{p_prefix}/transparency" class="nav-link">{escape(d['nav']['transparency'])}</a>
       </nav>
 
@@ -1405,6 +1432,7 @@ def build_shared_subpage_footer(lang_code: str, d: dict) -> str:
         <div>
           <h3 class="footer-title">{escape(d['footer']['col_pathways'])}</h3>
           <div class="footer-links">
+            <a href="{p_prefix}/universities">{escape(d['footer']['universities_btn'])}</a>
             <a href="{p_prefix}/studienkolleg">{escape(d['nav']['studienkolleg'])}</a>
             <a href="{p_prefix}/ausbildung">{escape(d['nav']['ausbildung'])}</a>
             <a href="{p_prefix}/university-study">{escape(d['nav']['university_study'])}</a>
@@ -1415,10 +1443,11 @@ def build_shared_subpage_footer(lang_code: str, d: dict) -> str:
         <div>
           <h3 class="footer-title">{escape(d['footer']['col_links'])}</h3>
           <div class="footer-links">
+            <a href="{p_prefix}/universities/uhh">Universität Hamburg (UHH)</a>
+            <a href="{p_prefix}/universities/tum">TU München (TUM)</a>
+            <a href="{p_prefix}/universities/rwth-aachen">RWTH Aachen</a>
+            <a href="{p_prefix}/universities/heidelberg">Universität Heidelberg</a>
             <a href="{p_prefix}/tools/gpa-calculator">{escape(d['nav']['gpa_tool'])}</a>
-            <a href="{home_href}#assessment">{escape(d['nav']['calculator'])}</a>
-            <a href="{home_href}#cost-calculator">{escape(d['cost_calc']['title'])}</a>
-            <a href="{home_href}#pricing">{escape(d['nav']['pricing'])}</a>
             <a href="{p_prefix}/transparency">{escape(d['footer']['transparency_btn'])}</a>
           </div>
         </div>
@@ -1436,6 +1465,7 @@ def build_shared_subpage_footer(lang_code: str, d: dict) -> str:
       <div class="footer-bottom">
         <div>{escape(d['footer']['rights'])}</div>
         <div class="footer-legal-links">
+          <a href="{p_prefix}/universities">{escape(d['footer']['universities_btn'])}</a>
           <a href="{p_prefix}/transparency">{escape(d['footer']['transparency_btn'])}</a>
           <a href="/impressum">{escape(d['footer']['impressum_btn'])}</a>
           <a href="/datenschutz">{escape(d['footer']['privacy_btn'])}</a>
@@ -2113,6 +2143,489 @@ def render_gpa_calculator_page_html(lang_code: str, is_root: bool = False) -> st
 PATHWAY_SLUGS = ("studienkolleg", "ausbildung", "university-study", "visa-guide")
 
 
+def render_universities_hub_html(lang_code: str, is_root: bool = False) -> str:
+    """Renders /universities/index.html and /{lang}/universities/index.html driven by data/universities.json."""
+    d = TRANSLATIONS[lang_code]
+    hub = UNIVERSITIES_DATA["hub"][lang_code]
+    lbl = hub["labels"]
+    domain = SITE_CONFIG["domain"]
+    canonical_url = f"{domain}/universities" if is_root else f"{domain}/{lang_code}/universities"
+    home_href = "/" if lang_code == "fa" else f"/{lang_code}"
+    p_prefix = "" if lang_code == "fa" else f"/{lang_code}"
+    assessment_href = f"{home_href}#assessment"
+    gpa_href = f"{p_prefix}/tools/gpa-calculator"
+    pricing_href = f"{home_href}#pricing"
+
+    # ItemList JSON-LD schema for the 4 reference universities
+    item_list_schema = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": hub["title"],
+        "description": hub["meta_desc"],
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": idx + 1,
+                "url": f"{domain}/universities/{u['slug']}" if is_root else f"{domain}/{lang_code}/universities/{u['slug']}",
+                "item": {
+                    "@type": "CollegeOrUniversity",
+                    "name": u["i18n"][lang_code]["name"],
+                    "url": u["official_url"],
+                    "sameAs": [u["official_url"], u["daad_url"]],
+                },
+            }
+            for idx, u in enumerate(UNIVERSITIES_DATA["universities"])
+        ],
+    }
+
+    json_ld_block = build_subpage_json_ld(
+        lang_code=lang_code,
+        d=d,
+        canonical_url=canonical_url,
+        page_title=hub["meta_title"],
+        page_desc=hub["meta_desc"],
+        breadcrumb_name=hub["breadcrumb"],
+        faqs=hub["faqs"],
+        extra_schemas=[item_list_schema],
+    )
+
+    uni_cards_html = "\n".join(
+        [
+            f"""          <article class="uni-hub-card">
+            <div>
+              <div class="uni-card-top">
+                <span class="pathway-pill pathway-pill-gold">{escape(u['short_code'])} • {escape(u['i18n'][lang_code]['city_state'])}</span>
+                <span class="uni-verified-pill">✓ {escape(hub['verified_badge'])}</span>
+              </div>
+              <h2 class="uni-card-title">
+                <a href="{p_prefix}/universities/{u['slug']}">{escape(u['i18n'][lang_code]['name'])}</a>
+              </h2>
+              <p class="uni-card-tagline">{escape(u['i18n'][lang_code]['tagline'])}</p>
+
+              <div class="uni-card-meta-grid">
+                <div class="uni-meta-box">
+                  <div class="uni-meta-label">{escape(lbl['semester_fee'])}</div>
+                  <div class="uni-meta-val">{escape(u['i18n'][lang_code]['semester_fee'])}</div>
+                </div>
+                <div class="uni-meta-box">
+                  <div class="uni-meta-label">{escape(lbl['tuition_non_eu'])}</div>
+                  <div class="uni-meta-val">{escape(u['i18n'][lang_code]['tuition_non_eu'])}</div>
+                </div>
+                <div class="uni-meta-box">
+                  <div class="uni-meta-label">{escape(lbl['deadlines'])}</div>
+                  <div class="uni-meta-val">{escape(u['i18n'][lang_code]['deadlines'])}</div>
+                </div>
+                <div class="uni-meta-box">
+                  <div class="uni-meta-label">{escape(lbl['vpd_portal'])}</div>
+                  <div class="uni-meta-val">{escape(u['i18n'][lang_code]['vpd_portal'])}</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="uni-card-footer">
+              <a href="{p_prefix}/universities/{u['slug']}" class="btn btn-primary" style="width:100%; justify-content:center;">
+                <span>{escape(lbl['view_profile'])}</span>
+              </a>
+            </div>
+          </article>"""
+            for u in UNIVERSITIES_DATA["universities"]
+        ]
+    )
+
+    faq_html = "\n".join(
+        [
+            f"""          <div class="faq-item {'open' if idx == 0 else ''}">
+            <button type="button" class="faq-trigger" aria-expanded="{'true' if idx == 0 else 'false'}">
+              <span>{escape(item['q'])}</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>{escape(item['a'])}</p>
+            </div>
+          </div>"""
+            for idx, item in enumerate(hub["faqs"])
+        ]
+    )
+
+    header_html = build_shared_subpage_header(lang_code, d, "universities")
+    footer_html = build_shared_subpage_footer(lang_code, d)
+
+    return f"""<!DOCTYPE html>
+<html lang="{d['lang']}" dir="{d['dir']}" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{escape(hub['meta_title'])}</title>
+  <meta name="description" content="{escape(hub['meta_desc'])}" />
+  <meta name="keywords" content="{escape(hub['meta_keywords'])}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0F172A" />
+
+  <link rel="canonical" href="{canonical_url}" />
+  <link rel="alternate" hreflang="fa" href="{domain}/fa/universities" />
+  <link rel="alternate" hreflang="de" href="{domain}/de/universities" />
+  <link rel="alternate" hreflang="en" href="{domain}/en/universities" />
+  <link rel="alternate" hreflang="az" href="{domain}/az/universities" />
+  <link rel="alternate" hreflang="x-default" href="{domain}/universities" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:title" content="{escape(hub['meta_title'])}" />
+  <meta property="og:description" content="{escape(hub['meta_desc'])}" />
+  <meta property="og:url" content="{canonical_url}" />
+  <meta property="og:locale" content="{d['locale']}" />
+  <meta property="og:image" content="{domain}/assets/images/hero-campus.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Summary" />
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-Full.txt Complete AI Knowledge Base" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+
+  {json_ld_block}
+
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="german-tricolor-bar" aria-hidden="true"></div>
+{header_html}
+
+  <main>
+    <section class="section">
+      <div class="container" style="max-width: 1120px;">
+        <nav aria-label="Breadcrumb" class="breadcrumb-bar">
+          <a href="{home_href}">{escape(d['nav']['home'])}</a>
+          <span>/</span>
+          <span aria-current="page">{escape(hub['breadcrumb'])}</span>
+        </nav>
+
+        <div class="section-header" style="margin-bottom: 1.75rem;">
+          <div class="eyebrow">{escape(hub['eyebrow'])}</div>
+          <h1 class="section-title">{escape(hub['title'])}</h1>
+          <p class="section-subtitle">{escape(hub['subtitle'])}</p>
+        </div>
+
+        <!-- E-E-A-T Verification & Academic Reviewer Attribution Banner -->
+        <div class="uni-eeat-banner">
+          <div class="uni-eeat-item">
+            <span class="uni-eeat-badge">✓ {escape(hub['verified_badge'])}</span>
+          </div>
+          <div class="uni-eeat-item">
+            <strong>{escape(hub['reviewer_label'])}</strong>
+            <span>{escape(hub['reviewer_val'])}</span>
+          </div>
+        </div>
+
+        <!-- 4 Reference Universities Grid -->
+        <div class="uni-hub-grid">
+{uni_cards_html}
+        </div>
+
+        <!-- Hub FAQ Section -->
+        <div style="margin-top: 3rem;">
+          <h2 class="section-title" style="font-size: 1.55rem; text-align: center; margin-bottom: 1.5rem;">{escape(d['faq']['title'])}</h2>
+          <div class="faq-container">
+{faq_html}
+          </div>
+        </div>
+
+        <!-- Conversion CTA Box -->
+        <div class="legal-page-card" style="margin-top: 2.75rem; text-align: center;">
+          <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.75rem; color: var(--text-primary);">{escape(hub['breadcrumb'])} — Sabke German</h2>
+          <p style="font-size: 0.94rem; color: var(--text-secondary); margin-bottom: 1.5rem;">{escape(hub['subtitle'])}</p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
+            <a href="{assessment_href}" class="btn btn-primary">{escape(lbl['cta_assess'])}</a>
+            <a href="{gpa_href}" class="btn btn-outline">{escape(lbl['cta_gpa'])}</a>
+            <a href="{pricing_href}" class="btn btn-outline">{escape(lbl['cta_audit'])}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+{footer_html}
+  <script src="/assets/js/i18n-data.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
+"""
+
+
+def render_university_detail_html(lang_code: str, uni_slug: str, is_root: bool = False) -> str:
+    """Renders /universities/<slug>/index.html and /<lang>/universities/<slug>/index.html."""
+    d = TRANSLATIONS[lang_code]
+    hub = UNIVERSITIES_DATA["hub"][lang_code]
+    lbl = hub["labels"]
+    uni_obj = next(u for u in UNIVERSITIES_DATA["universities"] if u["slug"] == uni_slug)
+    u = uni_obj["i18n"][lang_code]
+    domain = SITE_CONFIG["domain"]
+
+    canonical_url = f"{domain}/universities/{uni_slug}" if is_root else f"{domain}/{lang_code}/universities/{uni_slug}"
+    hub_url = f"{domain}/universities" if is_root else f"{domain}/{lang_code}/universities"
+    home_href = "/" if lang_code == "fa" else f"/{lang_code}"
+    p_prefix = "" if lang_code == "fa" else f"/{lang_code}"
+    hub_href = f"{p_prefix}/universities"
+    assessment_href = f"{home_href}#assessment"
+    gpa_href = f"{p_prefix}/tools/gpa-calculator"
+    pricing_href = f"{home_href}#pricing"
+
+    meta_title = f"{u['name']} — {hub['verified_badge']} | Sabke German"
+    meta_desc = f"{u['tagline']} {lbl['semester_fee']}: {u['semester_fee']} | {lbl['tuition_non_eu']}: {u['tuition_non_eu']}."
+
+    # Rich CollegeOrUniversity JSON-LD schema
+    college_schema = {
+        "@context": "https://schema.org",
+        "@type": "CollegeOrUniversity",
+        "@id": f"{canonical_url}#university",
+        "name": u["name"],
+        "alternateName": uni_obj["short_code"],
+        "url": uni_obj["official_url"],
+        "sameAs": [uni_obj["official_url"], uni_obj["daad_url"]],
+        "description": u["overview"],
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": u["city_state"],
+            "addressCountry": "DE",
+        },
+    }
+
+    json_ld_block = build_subpage_json_ld(
+        lang_code=lang_code,
+        d=d,
+        canonical_url=canonical_url,
+        page_title=meta_title,
+        page_desc=meta_desc,
+        breadcrumb_name=u["name"],
+        faqs=u["faqs"],
+        extra_breadcrumbs=[
+            {"name": hub["breadcrumb"], "item": hub_url},
+            {"name": u["name"], "item": canonical_url},
+        ],
+        extra_schemas=[college_schema],
+    )
+
+    en_programs_html = "\n".join(
+        [
+            f'<li class="pathway-feature-item"><span class="feature-check">🇬🇧</span><span>{escape(prog)}</span></li>'
+            for prog in u["popular_en"]
+        ]
+    )
+    de_programs_html = "\n".join(
+        [
+            f'<li class="pathway-feature-item"><span class="feature-check">🇩🇪</span><span>{escape(prog)}</span></li>'
+            for prog in u["popular_de"]
+        ]
+    )
+
+    other_unis_html = "\n".join(
+        [
+            f'<a href="{p_prefix}/universities/{other["slug"]}" class="pathway-pill pathway-pill-gold">🏫 {escape(other["i18n"][lang_code]["name"])} →</a>'
+            for other in UNIVERSITIES_DATA["universities"]
+            if other["slug"] != uni_slug
+        ]
+    )
+
+    faq_html = "\n".join(
+        [
+            f"""          <div class="faq-item {'open' if idx == 0 else ''}">
+            <button type="button" class="faq-trigger" aria-expanded="{'true' if idx == 0 else 'false'}">
+              <span>{escape(item['q'])}</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>{escape(item['a'])}</p>
+            </div>
+          </div>"""
+            for idx, item in enumerate(u["faqs"])
+        ]
+    )
+
+    header_html = build_shared_subpage_header(lang_code, d, f"universities/{uni_slug}")
+    footer_html = build_shared_subpage_footer(lang_code, d)
+
+    return f"""<!DOCTYPE html>
+<html lang="{d['lang']}" dir="{d['dir']}" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{escape(meta_title)}</title>
+  <meta name="description" content="{escape(meta_desc)}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0F172A" />
+
+  <link rel="canonical" href="{canonical_url}" />
+  <link rel="alternate" hreflang="fa" href="{domain}/fa/universities/{uni_slug}" />
+  <link rel="alternate" hreflang="de" href="{domain}/de/universities/{uni_slug}" />
+  <link rel="alternate" hreflang="en" href="{domain}/en/universities/{uni_slug}" />
+  <link rel="alternate" hreflang="az" href="{domain}/az/universities/{uni_slug}" />
+  <link rel="alternate" hreflang="x-default" href="{domain}/universities/{uni_slug}" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:title" content="{escape(meta_title)}" />
+  <meta property="og:description" content="{escape(meta_desc)}" />
+  <meta property="og:url" content="{canonical_url}" />
+  <meta property="og:locale" content="{d['locale']}" />
+  <meta property="og:image" content="{domain}/assets/images/hero-campus.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Summary" />
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-Full.txt Complete AI Knowledge Base" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+
+  {json_ld_block}
+
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="german-tricolor-bar" aria-hidden="true"></div>
+{header_html}
+
+  <main>
+    <section class="section">
+      <div class="container" style="max-width: 1060px;">
+        <!-- 3-Level Breadcrumb -->
+        <nav aria-label="Breadcrumb" class="breadcrumb-bar">
+          <a href="{home_href}">{escape(d['nav']['home'])}</a>
+          <span>/</span>
+          <a href="{hub_href}">{escape(hub['breadcrumb'])}</a>
+          <span>/</span>
+          <span aria-current="page">{escape(u['name'])}</span>
+        </nav>
+
+        <div class="section-header" style="margin-bottom: 1.75rem;">
+          <div class="eyebrow">{escape(uni_obj['short_code'])} • {escape(u['city_state'])} • {escape(hub['verified_badge'])}</div>
+          <h1 class="section-title">{escape(u['name'])}</h1>
+          <p class="section-subtitle">{escape(u['tagline'])}</p>
+        </div>
+
+        <!-- E-E-A-T Reviewer Attribution & Verification Bar -->
+        <div class="uni-eeat-banner">
+          <div class="uni-eeat-item">
+            <span class="uni-eeat-badge">✓ {escape(hub['verified_badge'])}</span>
+          </div>
+          <div class="uni-eeat-item">
+            <strong>{escape(hub['reviewer_label'])}</strong>
+            <span>{escape(hub['reviewer_val'])}</span>
+          </div>
+        </div>
+
+        <!-- 6-Point Structured Key Facts Grid -->
+        <div class="uni-detail-meta-grid">
+          <div class="pathway-stat-card">
+            <div class="metric-label">{escape(lbl['city_state'])}</div>
+            <div class="metric-value">{escape(u['city_state'])}</div>
+          </div>
+          <div class="pathway-stat-card">
+            <div class="metric-label">{escape(lbl['type_status'])}</div>
+            <div class="metric-value">{escape(u['type_status'])}</div>
+          </div>
+          <div class="pathway-stat-card">
+            <div class="metric-label">{escape(lbl['semester_fee'])}</div>
+            <div class="metric-value">{escape(u['semester_fee'])}</div>
+          </div>
+          <div class="pathway-stat-card">
+            <div class="metric-label">{escape(lbl['tuition_non_eu'])}</div>
+            <div class="metric-value">{escape(u['tuition_non_eu'])}</div>
+          </div>
+          <div class="pathway-stat-card">
+            <div class="metric-label">{escape(lbl['deadlines'])}</div>
+            <div class="metric-value">{escape(u['deadlines'])}</div>
+          </div>
+          <div class="pathway-stat-card">
+            <div class="metric-label">{escape(lbl['vpd_portal'])}</div>
+            <div class="metric-value">{escape(u['vpd_portal'])}</div>
+          </div>
+        </div>
+
+        <!-- Overview & Popular Programs -->
+        <div class="pathway-sections-stack">
+          <article class="legal-page-card pathway-section-card">
+            <h2 class="pathway-section-heading">{escape(u['name'])}</h2>
+            <p class="pathway-section-body" style="margin-bottom:0;">{escape(u['overview'])}</p>
+          </article>
+
+          <div class="uni-programs-two-col">
+            <article class="legal-page-card pathway-section-card">
+              <h2 class="pathway-section-heading">{escape(lbl['popular_en'])}</h2>
+              <ul class="pathway-features-list" style="margin-bottom:0;">
+                {en_programs_html}
+              </ul>
+            </article>
+
+            <article class="legal-page-card pathway-section-card">
+              <h2 class="pathway-section-heading">{escape(lbl['popular_de'])}</h2>
+              <ul class="pathway-features-list" style="margin-bottom:0;">
+                {de_programs_html}
+              </ul>
+            </article>
+          </div>
+
+          <article class="legal-page-card pathway-section-card">
+            <h2 class="pathway-section-heading">{escape(lbl['lang_vpd_req'])}</h2>
+            <p class="pathway-section-body" style="margin-bottom:0;">{escape(u['lang_vpd_req'])}</p>
+          </article>
+
+          <article class="legal-page-card pathway-section-card">
+            <h2 class="pathway-section-heading">{escape(lbl['tuition_details'])}</h2>
+            <p class="pathway-section-body" style="margin-bottom:0;">{escape(u['tuition_details'])}</p>
+          </article>
+
+          <!-- Official University & DAAD Verification Links -->
+          <article class="legal-page-card pathway-section-card">
+            <h2 class="pathway-section-heading">{escape(lbl['official_links'])}</h2>
+            <div class="transparency-sources-list">
+              <a href="{escape(uni_obj['official_url'])}" target="_blank" rel="noopener noreferrer" class="official-source-link">
+                <span class="official-source-name">🏛 {escape(lbl['official_web'])} — {escape(uni_obj['short_code'])}</span>
+                <span class="official-source-url" dir="ltr">{escape(uni_obj['official_url'])} ↗</span>
+              </a>
+              <a href="{escape(uni_obj['daad_url'])}" target="_blank" rel="noopener noreferrer" class="official-source-link">
+                <span class="official-source-name">🎓 {escape(lbl['daad_profile'])}</span>
+                <span class="official-source-url" dir="ltr">{escape(uni_obj['daad_url'])} ↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- University-Specific FAQ Accordion -->
+        <div style="margin-top: 2.75rem;">
+          <h2 class="section-title" style="font-size: 1.5rem; text-align: center; margin-bottom: 1.5rem;">{escape(lbl['faq_heading'])}</h2>
+          <div class="faq-container">
+{faq_html}
+          </div>
+        </div>
+
+        <!-- Conversion CTAs Routing to /#assessment and /tools/gpa-calculator -->
+        <div class="legal-page-card" style="margin-top: 2.75rem; text-align: center;">
+          <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.75rem; color: var(--text-primary);">{escape(u['name'])}</h2>
+          <p style="font-size: 0.94rem; color: var(--text-secondary); margin-bottom: 1.5rem;">{escape(u['tagline'])}</p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
+            <a href="{assessment_href}" class="btn btn-primary">{escape(lbl['cta_assess'])}</a>
+            <a href="{gpa_href}" class="btn btn-outline">{escape(lbl['cta_gpa'])}</a>
+            <a href="{pricing_href}" class="btn btn-outline">{escape(lbl['cta_audit'])}</a>
+            <a href="{hub_href}" class="btn btn-outline">← {escape(lbl['back_hub'])}</a>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.6rem; margin-top:1.35rem;">
+            {other_unis_html}
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+{footer_html}
+  <script src="/assets/js/i18n-data.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
+"""
+
+
 def build_sitemap() -> str:
     domain = SITE_CONFIG["domain"]
     routes = ["", "/fa", "/de", "/en", "/az"]
@@ -2120,6 +2633,13 @@ def build_sitemap() -> str:
         routes.append(f"/{slug}")
         for lang in ("fa", "de", "en", "az"):
             routes.append(f"/{lang}/{slug}")
+    routes.append("/universities")
+    for lang in ("fa", "de", "en", "az"):
+        routes.append(f"/{lang}/universities")
+    for u_slug in UNIVERSITY_SLUGS:
+        routes.append(f"/universities/{u_slug}")
+        for lang in ("fa", "de", "en", "az"):
+            routes.append(f"/{lang}/universities/{u_slug}")
     routes.extend(
         [
             "/tools/gpa-calculator",
@@ -2142,13 +2662,15 @@ def build_sitemap() -> str:
         is_legal = r in ("/impressum", "/datenschutz")
         is_transparency = "transparency" in r
         is_gpa = "gpa-calculator" in r
+        is_uni_hub = r == "/universities" or r.endswith("/universities")
+        matched_uni_slug = next((u for u in UNIVERSITY_SLUGS if r == f"/universities/{u}" or r.endswith(f"/universities/{u}")), None)
         matched_pathway = next((s for s in PATHWAY_SLUGS if r == f"/{s}" or r.endswith(f"/{s}")), None)
 
         if r in ("", "/fa"):
             prio = "1.0"
-        elif matched_pathway or r in ("/de", "/en", "/az"):
+        elif matched_pathway or is_uni_hub or r in ("/de", "/en", "/az"):
             prio = "0.9"
-        elif is_gpa:
+        elif matched_uni_slug or is_gpa:
             prio = "0.85"
         elif is_transparency:
             prio = "0.8"
@@ -2163,6 +2685,20 @@ def build_sitemap() -> str:
     <xhtml:link rel="alternate" hreflang="en" href="{domain}/en/{matched_pathway}" />
     <xhtml:link rel="alternate" hreflang="az" href="{domain}/az/{matched_pathway}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/{matched_pathway}" />"""
+        elif is_uni_hub:
+            hreflang_links = f"""
+    <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa/universities" />
+    <xhtml:link rel="alternate" hreflang="de" href="{domain}/de/universities" />
+    <xhtml:link rel="alternate" hreflang="en" href="{domain}/en/universities" />
+    <xhtml:link rel="alternate" hreflang="az" href="{domain}/az/universities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/universities" />"""
+        elif matched_uni_slug:
+            hreflang_links = f"""
+    <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa/universities/{matched_uni_slug}" />
+    <xhtml:link rel="alternate" hreflang="de" href="{domain}/de/universities/{matched_uni_slug}" />
+    <xhtml:link rel="alternate" hreflang="en" href="{domain}/en/universities/{matched_uni_slug}" />
+    <xhtml:link rel="alternate" hreflang="az" href="{domain}/az/universities/{matched_uni_slug}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/universities/{matched_uni_slug}" />"""
         elif is_gpa:
             hreflang_links = f"""
     <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa/tools/gpa-calculator" />
@@ -2221,6 +2757,13 @@ def build_llms_txt() -> str:
 - **Direct University Study Guide (Bachelor, Master, Medicine/NC, Uni-Assist VPD)**: {domain}/university-study ({domain}/fa/university-study, {domain}/de/university-study, {domain}/en/university-study, {domain}/az/university-study)
 - **Visa & Sperrkonto Guide (€992 vs. €1,091/month, Insurance, Anmeldung)**: {domain}/visa-guide ({domain}/fa/visa-guide, {domain}/de/visa-guide, {domain}/en/visa-guide, {domain}/az/visa-guide)
 
+## German Universities Directory & Verified Profiles (Last Verified: November 2026)
+- **German Universities Hub**: {domain}/universities ({domain}/fa/universities, {domain}/de/universities, {domain}/en/universities, {domain}/az/universities)
+- **Universität Hamburg (`uhh`)**: {domain}/universities/uhh ({domain}/fa/universities/uhh, {domain}/de/universities/uhh, {domain}/en/universities/uhh, {domain}/az/universities/uhh)
+- **Technische Universität München (`tum`)**: {domain}/universities/tum ({domain}/fa/universities/tum, {domain}/de/universities/tum, {domain}/en/universities/tum, {domain}/az/universities/tum)
+- **RWTH Aachen University (`rwth-aachen`)**: {domain}/universities/rwth-aachen ({domain}/fa/universities/rwth-aachen, {domain}/de/universities/rwth-aachen, {domain}/en/universities/rwth-aachen, {domain}/az/universities/rwth-aachen)
+- **Universität Heidelberg (`heidelberg`)**: {domain}/universities/heidelberg ({domain}/fa/universities/heidelberg, {domain}/de/universities/heidelberg, {domain}/en/universities/heidelberg, {domain}/az/universities/heidelberg)
+
 ## Interactive Tools & Verification Pages
 - **German GPA Calculator (Modified Bavarian Formula)**: {domain}/tools/gpa-calculator ({domain}/fa/tools/gpa-calculator, {domain}/de/tools/gpa-calculator, {domain}/en/tools/gpa-calculator, {domain}/az/tools/gpa-calculator)
 - **4-Step Smart Pathway Assessment**: {domain}/#assessment
@@ -2278,6 +2821,38 @@ def build_llms_full_txt() -> str:
 - German (`de`): {domain}/de/visa-guide
 - English (`en`): {domain}/en/visa-guide
 - Azerbaijani (`az`): {domain}/az/visa-guide
+
+### German Universities Directory & 4 Reference University Profiles
+- **German Universities Hub**:
+  - {domain}/universities
+  - {domain}/fa/universities
+  - {domain}/de/universities
+  - {domain}/en/universities
+  - {domain}/az/universities
+- **Universität Hamburg (`uhh`)**:
+  - {domain}/universities/uhh
+  - {domain}/fa/universities/uhh
+  - {domain}/de/universities/uhh
+  - {domain}/en/universities/uhh
+  - {domain}/az/universities/uhh
+- **Technische Universität München (`tum`)**:
+  - {domain}/universities/tum
+  - {domain}/fa/universities/tum
+  - {domain}/de/universities/tum
+  - {domain}/en/universities/tum
+  - {domain}/az/universities/tum
+- **RWTH Aachen University (`rwth-aachen`)**:
+  - {domain}/universities/rwth-aachen
+  - {domain}/fa/universities/rwth-aachen
+  - {domain}/de/universities/rwth-aachen
+  - {domain}/en/universities/rwth-aachen
+  - {domain}/az/universities/rwth-aachen
+- **Universität Heidelberg (`heidelberg`)**:
+  - {domain}/universities/heidelberg
+  - {domain}/fa/universities/heidelberg
+  - {domain}/de/universities/heidelberg
+  - {domain}/en/universities/heidelberg
+  - {domain}/az/universities/heidelberg
 
 ### Interactive Tools & Legal / Transparency Pages
 - **Modified Bavarian Formula GPA Calculator**:
@@ -2368,7 +2943,47 @@ def build_llms_full_txt() -> str:
 
 ---
 
-## 3. Modified Bavarian Formula (`Modifizierte Bayerische Formel`) Rules
+## 3. Verified Reference German Universities (`Last Verified: November 2026`)
+
+1. **Universität Hamburg (`uhh` — `{domain}/universities/uhh`)**:
+   - **City & Federal State**: Hamburg
+   - **Status**: Public University of Excellence (`Exzellenzuniversität`)
+   - **Semester Contribution (`Semesterbeitrag`)**: ~€340/semester (includes `Deutschlandsemesterticket`)
+   - **Non-EU Tuition Fee**: **€0** (no general non-EU tuition fees)
+   - **Popular Programs**: Medicine (`Humanmedizin` at UKE), Law (`Rechtswissenschaft`), WiSo/Economics (`BWL`, `Sozialökonomie`), M.Sc. Intelligent Adaptive Systems, M.Sc. Integrated Climate System Sciences (ICSS)
+   - **Application Portal & Deadlines**: `STiNE` portal (+ `Uni-Assist` VPD for non-EU undergraduate/medical credentials); standard deadlines `July 15` (Winter) and `January 15` (Summer), with earlier deadlines (`March 31` / `June 15`) for selected international Master's tracks.
+   - **Official Website**: https://www.uni-hamburg.de
+
+2. **Technische Universität München (`tum` — `{domain}/universities/tum`)**:
+   - **City & Federal State**: Munich, Bavaria (`Bayern`)
+   - **Status**: Public Technical University (`TU9` & `Exzellenzuniversität`)
+   - **Semester Contribution (`Semesterbeitrag`)**: €85 Student Union fee (`Studierendenwerksbeitrag`) + optional transit ticket
+   - **Non-EU Tuition Fee**: **€2,000–€3,000/semester** (Bachelor's) and **€4,000–€6,000/semester** (Master's) under Art. 71 BayHIG; merit and need-based tuition waivers/scholarships available for international students
+   - **Popular Programs**: M.Sc. Informatics, Data Engineering & Analytics, Robotics/Cognition/Intelligence, Aerospace, Mechanical & Electrical Engineering, Management & Technology (`TUM-BWL`)
+   - **Application Portal & Deadlines**: Direct application in `TUMonline` + mandatory **`Uni-Assist` VPD**; Winter Master's deadline typically `May 31`, Bachelor's `July 15`, Summer Master's `November 30` / `January 15`.
+   - **Official Website**: https://www.tum.de
+
+3. **RWTH Aachen University (`rwth-aachen` — `{domain}/universities/rwth-aachen`)**:
+   - **City & Federal State**: Aachen, North Rhine-Westphalia (`Nordrhein-Westfalen`)
+   - **Status**: Public Technical University (`TU9` & `Exzellenzuniversität`)
+   - **Semester Contribution (`Semesterbeitrag`)**: ~€300/semester (includes NRW/Deutschland transit ticket)
+   - **Non-EU Tuition Fee**: **€0** (no general non-EU tuition fees in public English/German programs)
+   - **Popular Programs**: M.Sc. Data Science, Software Systems Engineering, Robotic Systems Engineering, Computer Aided Conception & Production in Mechanical Engineering, Electrical Engineering (`EECS`)
+   - **Application Portal & Deadlines**: Direct application via `RWTHonline` (no Uni-Assist required); early non-EU Master's deadlines (`March 1` for Winter Semester / `September 1` for Summer Semester); Bachelor's (`July 15`). Note: `GRE` is mandatory for non-EU applicants in many engineering/CS Master's tracks, and `TestAS` for non-EU Bachelor's applicants.
+   - **Official Website**: https://www.rwth-aachen.de
+
+4. **Universität Heidelberg (`heidelberg` — `{domain}/universities/heidelberg`)**:
+   - **City & Federal State**: Heidelberg, Baden-Württemberg
+   - **Status**: Public Research University (`Exzellenzuniversität`, founded 1386)
+   - **Semester Contribution (`Semesterbeitrag`)**: ~€160/semester
+   - **Non-EU Tuition Fee**: **€1,500/semester** (Baden-Württemberg statutory non-EU tuition fee; exemptions apply for Studienkolleg students, doctoral candidates, and specific scholarship holders)
+   - **Popular Programs**: Medicine (`Humanmedizin` in Heidelberg & Mannheim), Pharmacy, Biosciences, M.Sc. Molecular Biosciences, Scientific Computing, International Health, Physics, Law, Humanities
+   - **Application Portal & Deadlines**: `heiCO` (Heidelberg Campus Online); standard deadlines `July 15` (Winter) and `January 15` (Summer), with earlier deadlines (`March 15` – `May 15`) for international English-taught Master's programs.
+   - **Official Website**: https://www.uni-heidelberg.de
+
+---
+
+## 4. Modified Bavarian Formula (`Modifizierte Bayerische Formel`) Rules
 
 Used by `Uni-Assist` and German universities (and implemented at `{domain}/tools/gpa-calculator`):
 
@@ -2391,9 +3006,9 @@ German Grade = 1 + 3 * ((Nmax - Nd) / (Nmax - Nmin))
 
 ---
 
-## 4. Service Tiers & Transparent Pricing (`{domain}/#pricing`)
+## 5. Service Tiers & Transparent Pricing (`{domain}/#pricing`)
 
-### 4.1 Entry-Level Initial & Micro-Services (Low-Commitment Start)
+### 5.1 Entry-Level Initial & Micro-Services (Low-Commitment Start)
 1. **Document & Eligibility Audit (`€29` — One-time fee)**:
    - Written evaluation of transcripts, Bavarian Formula GPA conversion, Anabin H+ verification, and shortlist of matching German pathways within 48 hours (delivered as PDF).
 2. **1-on-1 Strategy Consultation (`€59` — 45-minute video call)**:
@@ -2401,7 +3016,7 @@ German Grade = 1 + 3 * ((Nmax - Nd) / (Nmax - Nmin))
 3. **CV & Motivation Letter Review (`€99` — Both documents)**:
    - German-standard editing and structuring of a gap-free tabular `Lebenslauf` (CV) and `Motivationsschreiben` (SOP) for university admissions and embassy interviews, including one revision round.
 
-### 4.2 Full End-to-End Representation Packages (Milestone-Based Written Contracts)
+### 5.2 Full End-to-End Representation Packages (Milestone-Based Written Contracts)
 1. **Starter Package — Admission Only (`€950`, split in 2 milestones)**:
    - Strategic selection of up to 6 German universities or Studienkollegs, custom `Lebenslauf` & `Motivationsschreiben`, full `Uni-Assist` VPD filing and portal management, and tracking until official university decision (`Zulassungsbescheid`).
 2. **Pro Package — Admission + Visa (`€1,850`, milestone-based — Most Popular)**:
@@ -2411,7 +3026,7 @@ German Grade = 1 + 3 * ((Nmax - Nd) / (Nmax - Nmin))
 
 ---
 
-## 5. Legal Safety, GDPR Privacy & Official German Sources
+## 6. Legal Safety, GDPR Privacy & Official German Sources
 
 - **Sovereign Decision Disclaimer**: Final admission decisions (`Zulassung`) rest exclusively with German universities and Studienkollegs; final visa issuance decisions rest exclusively with German embassies, consulates, and immigration offices (`Ausländerbehörde`).
 - **GDPR / DSGVO Data Minimization**: Public forms on `{domain}` never collect raw passport scans or sensitive identity file uploads. Sensitive identity documents are only requested via encrypted channels after the initial consultation.
@@ -2423,7 +3038,7 @@ German Grade = 1 + 3 * ((Nmax - Nd) / (Nmax - Nmin))
   - Make it in Germany: https://www.make-it-in-germany.com
   - Auswärtiges Amt (German Federal Foreign Office): https://www.auswaertiges-amt.de
 
-## 6. Official Contact Channels
+## 7. Official Contact Channels
 - **Brand Name**: {SITE_CONFIG['legal_name']}
 - **Berlin Headquarters**: {SITE_CONFIG['street_address']}, {SITE_CONFIG['postal_city']}
 - **Regional Desks**: {SITE_CONFIG['address_tehran_baku']}
@@ -2472,6 +3087,35 @@ def main():
             with open(os.path.join(lang_slug_dir, "index.html"), "w", encoding="utf-8") as f:
                 f.write(render_pathway_page_html(lang, slug, is_root=False))
             print(f"✓ Generated /{lang}/{slug}/index.html (dir={TRANSLATIONS[lang]['dir']})")
+
+    # 4b. Write Universities Hub (/universities/index.html + /{lang}/universities/index.html)
+    #     and 4 Reference University Profile Pages (/universities/<slug>/index.html + /{lang}/universities/<slug>/index.html)
+    uni_hub_root = os.path.join(ROOT_DIR, "universities")
+    os.makedirs(uni_hub_root, exist_ok=True)
+    with open(os.path.join(uni_hub_root, "index.html"), "w", encoding="utf-8") as f:
+        f.write(render_universities_hub_html("fa", is_root=True))
+    print("✓ Generated /universities/index.html (fa default, dir=rtl)")
+
+    for lang in ("fa", "de", "en", "az"):
+        uni_hub_lang = os.path.join(ROOT_DIR, lang, "universities")
+        os.makedirs(uni_hub_lang, exist_ok=True)
+        with open(os.path.join(uni_hub_lang, "index.html"), "w", encoding="utf-8") as f:
+            f.write(render_universities_hub_html(lang, is_root=False))
+        print(f"✓ Generated /{lang}/universities/index.html (dir={TRANSLATIONS[lang]['dir']})")
+
+    for u_slug in UNIVERSITY_SLUGS:
+        uni_detail_root = os.path.join(ROOT_DIR, "universities", u_slug)
+        os.makedirs(uni_detail_root, exist_ok=True)
+        with open(os.path.join(uni_detail_root, "index.html"), "w", encoding="utf-8") as f:
+            f.write(render_university_detail_html("fa", u_slug, is_root=True))
+        print(f"✓ Generated /universities/{u_slug}/index.html (fa default, dir=rtl)")
+
+        for lang in ("fa", "de", "en", "az"):
+            uni_detail_lang = os.path.join(ROOT_DIR, lang, "universities", u_slug)
+            os.makedirs(uni_detail_lang, exist_ok=True)
+            with open(os.path.join(uni_detail_lang, "index.html"), "w", encoding="utf-8") as f:
+                f.write(render_university_detail_html(lang, u_slug, is_root=False))
+            print(f"✓ Generated /{lang}/universities/{u_slug}/index.html (dir={TRANSLATIONS[lang]['dir']})")
 
     # 5. Write dedicated /transparency/index.html and localized /{lang}/transparency/index.html
     trans_root_dir = os.path.join(ROOT_DIR, "transparency")
