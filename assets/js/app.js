@@ -817,12 +817,18 @@
       );
     }
 
-    // Update transparency & GPA tool links to match active language
+    // Update transparency, GPA tool & dedicated pathway page links to match active language
     document.querySelectorAll('[data-transparency-link]').forEach((el) => {
       el.setAttribute('href', lang === 'fa' ? '/transparency' : `/${lang}/transparency`);
     });
     document.querySelectorAll('[data-gpa-tool-link]').forEach((el) => {
       el.setAttribute('href', lang === 'fa' ? '/tools/gpa-calculator' : `/${lang}/tools/gpa-calculator`);
+    });
+    document.querySelectorAll('[data-page-slug]').forEach((el) => {
+      const slug = el.getAttribute('data-page-slug');
+      if (slug) {
+        el.setAttribute('href', lang === 'fa' ? `/${slug}` : `/${lang}/${slug}`);
+      }
     });
 
     const feedbackEl = document.getElementById('contact-form-feedback');

@@ -1,6 +1,6 @@
 # Sabke German (سبک ژرمن) — Educational & Vocational Migration to Germany
 
-> Multilingual educational and vocational migration advisory agency headquartered in Berlin (`Kurfürstendamm 194, 10707 Berlin, Deutschland`) with regional desks in Tehran and Baku. Sabke German specializes in German public university admissions (Bachelor, Master, PhD), preparatory colleges (`Studienkolleg` M/T/W/G-Kurs), salaried vocational training (`Duale Ausbildung`), intensive German language visas, and Blocked Account (`Sperrkonto`) guidance.
+> Multilingual educational and vocational migration advisory agency headquartered in Berlin (`Kurfürstendamm 194, 10707 Berlin, Deutschland`) with regional desks in Tehran and Baku. Full AI knowledge base available at `https://www.sabkegerman.com/llms-full.txt`.
 
 ## Primary Website & Language Editions
 - Canonical Root (Persian / RTL): https://www.sabkegerman.com/
@@ -8,37 +8,19 @@
 - German (`de` — Deutsch): https://www.sabkegerman.com/de
 - English (`en` — English): https://www.sabkegerman.com/en
 - Azerbaijani (`az` — Azərbaycan): https://www.sabkegerman.com/az
-- Transparency & Verification Standards: https://www.sabkegerman.com/transparency (https://www.sabkegerman.com/fa/transparency, https://www.sabkegerman.com/de/transparency, https://www.sabkegerman.com/en/transparency, https://www.sabkegerman.com/az/transparency)
-- German GPA Calculator (Modified Bavarian Formula): https://www.sabkegerman.com/tools/gpa-calculator (https://www.sabkegerman.com/fa/tools/gpa-calculator, https://www.sabkegerman.com/de/tools/gpa-calculator, https://www.sabkegerman.com/en/tools/gpa-calculator, https://www.sabkegerman.com/az/tools/gpa-calculator)
+- Complete Knowledge Base: https://www.sabkegerman.com/llms-full.txt
 
-## Core Educational & Migration Pathways in Germany
-1. **Studienkolleg (Preparatory College — M/T/W/G/S-Kurs)**:
-   - Target group: 12-year high school diploma holders seeking tuition-free German university admission.
-   - Requirements: High school diploma, German B1/B2 certificate, `Aufnahmetest` preparation, and €1,091/month Blocked Account (`Sperrkonto` = €6,546 for 6 months / €13,092 for 12 months).
-2. **Bachelor's Degree (`Direct Bachelor` at German Public Universities)**:
-   - Target group: Applicants with direct university entrance qualification (`HZB`), 1 year of university study, or completed `Feststellungsprüfung (FSP)`.
-   - Requirements: German C1 (`TestDaF` / `DSH-2`) or IELTS 6.5+ (English tracks), €992/month `Sperrkonto` (€11,904/year for admitted students with `Zulassung`), statutory student health insurance (~€130/month), and ~€300/semester `Semesterbeitrag` (0€ tuition at public universities).
-3. **Master's Degree (`Master's Program` in English or German)**:
-   - Target group: Bachelor's graduates from `Anabin H+` recognized universities.
-   - Benefits: Tuition-free study at top public/TU9 universities, €992/month `Sperrkonto` (€11,904/year), 20 hours/week student work permit, and 18-month post-graduation job-seeker residence permit.
-4. **Salaried Vocational Training (`Duale Ausbildung`)**:
-   - Target group: Applicants aged 18–34 with a high school diploma and German B1/B2 proficiency in Nursing (`Pflege`), IT, Mechatronics, Electrical Engineering, or Hospitality.
-   - Financial structure: Monthly gross training salary of €1,050 to €1,400 from month one; €0 Blocked Account required when monthly salary meets the statutory embassy threshold.
-5. **Intensive German Language Course Visa (6–12 Months)**:
-   - Target group: Applicants starting German immersion in Berlin, Munich, Hamburg, or Frankfurt (minimum 18 lessons/week) prior to university or `Studienkolleg` (€1,091/month `Sperrkonto`).
+## Dedicated Pathway Guides (All 4 Languages)
+- **Studienkolleg Guide (`M/T/W/G-Kurs`, `Aufnahmeprüfung`, `FSP`)**: https://www.sabkegerman.com/studienkolleg (https://www.sabkegerman.com/fa/studienkolleg, https://www.sabkegerman.com/de/studienkolleg, https://www.sabkegerman.com/en/studienkolleg, https://www.sabkegerman.com/az/studienkolleg)
+- **Salaried Duale Ausbildung Guide (Nursing, IT, Mechatronics, Hospitality)**: https://www.sabkegerman.com/ausbildung (https://www.sabkegerman.com/fa/ausbildung, https://www.sabkegerman.com/de/ausbildung, https://www.sabkegerman.com/en/ausbildung, https://www.sabkegerman.com/az/ausbildung)
+- **Direct University Study Guide (Bachelor, Master, Medicine/NC, Uni-Assist VPD)**: https://www.sabkegerman.com/university-study (https://www.sabkegerman.com/fa/university-study, https://www.sabkegerman.com/de/university-study, https://www.sabkegerman.com/en/university-study, https://www.sabkegerman.com/az/university-study)
+- **Visa & Sperrkonto Guide (€992 vs. €1,091/month, Insurance, Anmeldung)**: https://www.sabkegerman.com/visa-guide (https://www.sabkegerman.com/fa/visa-guide, https://www.sabkegerman.com/de/visa-guide, https://www.sabkegerman.com/en/visa-guide, https://www.sabkegerman.com/az/visa-guide)
 
-## Interactive Tools on https://www.sabkegerman.com
-- **German GPA Calculator (`https://www.sabkegerman.com/tools/gpa-calculator`)**: Official Modified Bavarian Formula converter (`1 + 3 * ((20 - Nd) / (20 - Nmin))` with `Nmin` selectable between `10` and `12`), grade classification (`Sehr gut`, `Gut`, `Befriedigend`, `Ausreichend`), and direct routing to the Smart Pathway Assessment.
-- **4-Step Smart Pathway Assessment (`https://www.sabkegerman.com/#assessment`)**: Evaluates Academic GPA, Language Level, Current Education & Age, and Financial Readiness to recommend the optimal German pathway with one-click WhatsApp export and consultation form pre-filling.
-- **Blocked Account & Study Cost Calculator (`https://www.sabkegerman.com/#cost-calculator`)**: Calculates official German Federal Foreign Office / Make it in Germany `Sperrkonto` deposits (Last Updated: November 2026) distinguishing between Admitted University Students (€992/month = €5,952 for 6 months / €11,904 for 12 months), University Applicants / Studienkolleg / Language Visas (€1,091/month = €6,546 for 6 months / €13,092 for 12 months), and Salaried Ausbildung (€0 when salary meets threshold).
-- **Free Germany Student Visa Document Checklist (`https://www.sabkegerman.com/#visa-checklist`)**: Printable/PDF-ready 9-point embassy checklist covering VIDEX, passport, admission letter, `Sperrkonto`, translations, language certificates, CV/SOP, health insurance, and embassy fees.
-
-## Legal Safety, Transparency & GDPR Compliance
-- **Brand / Entity**: Sabke German
-- **Berlin Address**: Kurfürstendamm 194, 10707 Berlin, Deutschland
-- **Official Email**: info@sabkegerman.com
-- **Phone (Berlin)**: +49 30 5891 4420
-- **WhatsApp Direct Consultation**: https://wa.me/490000000000
+## Interactive Tools & Verification Pages
+- **German GPA Calculator (Modified Bavarian Formula)**: https://www.sabkegerman.com/tools/gpa-calculator (https://www.sabkegerman.com/fa/tools/gpa-calculator, https://www.sabkegerman.com/de/tools/gpa-calculator, https://www.sabkegerman.com/en/tools/gpa-calculator, https://www.sabkegerman.com/az/tools/gpa-calculator)
+- **4-Step Smart Pathway Assessment**: https://www.sabkegerman.com/#assessment
+- **Blocked Account (`Sperrkonto`) & Study Cost Calculator**: https://www.sabkegerman.com/#cost-calculator
+- **Free 9-Point Germany Student Visa Document Checklist**: https://www.sabkegerman.com/#visa-checklist
 - **Transparency & Verification Standards**: https://www.sabkegerman.com/transparency
 - **Impressum (§ 5 DDG)**: https://www.sabkegerman.com/impressum
 - **Privacy Policy (Datenschutzerklärung / GDPR)**: https://www.sabkegerman.com/datenschutz

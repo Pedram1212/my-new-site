@@ -21,6 +21,60 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "https://www.sabkegerman.com/#organization",
+  "name": "Sabke German (سبک ژرمن)",
+  "legalName": "Sabke German",
+  "url": "https://www.sabkegerman.com/",
+  "logo": "https://www.sabkegerman.com/assets/images/favicon.svg",
+  "description": "محاسبه دقیق معادل نمره آلمانی با فرمول رسمی باواریا (Modifizierte Bayerische Formel) برای معدل‌های ۲۰ تایی (حداقل قبولی ۱۰ یا ۱۲) ویژه پذیرش دانشگاه‌های آلمان.",
+  "email": "info@sabkegerman.com",
+  "telephone": "+49 30 5891 4420",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kurfürstendamm 194",
+    "addressLocality": "Berlin",
+    "postalCode": "10707",
+    "addressCountry": "DE"
+  },
+  "areaServed": [
+    "DE",
+    "IR",
+    "AZ",
+    "AT",
+    "CH"
+  ],
+  "availableLanguage": [
+    "Persian",
+    "German",
+    "English",
+    "Azerbaijani"
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "سبک ژرمن",
+      "item": "https://www.sabkegerman.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "محاسبه‌گر معدل آلمانی",
+      "item": "https://www.sabkegerman.com/fa/tools/gpa-calculator"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
@@ -65,7 +119,35 @@
     }
   ]
 }
-  </script>
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "محاسبه‌گر رسمی تبدیل معدل به سیستم آلمان (فرمول باواریا)",
+  "description": "محاسبه دقیق معادل نمره آلمانی با فرمول رسمی باواریا (Modifizierte Bayerische Formel) برای معدل‌های ۲۰ تایی (حداقل قبولی ۱۰ یا ۱۲) ویژه پذیرش دانشگاه‌های آلمان.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "معدل کل شما (Nd از ۲۰):",
+      "text": "عددی بین 0.00 تا 20.00 وارد کنید (پیش‌فرض: 17.00)"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "حداقل نمره قبولی در مقطع شما (Nmin):",
+      "text": "۱۰.۰۰ — دبیرستان و کارشناسی (استاندارد ایران) / ۱۲.۰۰ — کارشناسی ارشد و برخی موسسات"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "معادل نمره آلمانی شما",
+      "text": "German Grade = 1 + 3 * ((20 - Nd) / (20 - Nmin))"
+    }
+  ]
+}
+</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -81,14 +163,14 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="/#pathways" class="nav-link">مسیرهای تحصیلی</a>
-        <a href="/#services" class="nav-link">خدمات صفر تا صد</a>
+        <a href="/studienkolleg" class="nav-link">کالج Studienkolleg</a>
+        <a href="/ausbildung" class="nav-link">آوسبیلدونگ (با حقوق)</a>
+        <a href="/university-study" class="nav-link">تحصیل دانشگاهی</a>
+        <a href="/visa-guide" class="nav-link">راهنمای ویزا و حساب بلوکه</a>
         <a href="/#assessment" class="nav-link">ارزیابی هوشمند</a>
-        <a href="/#roadmap" class="nav-link">نقشه راه</a>
         <a href="/#pricing" class="nav-link">پکیجها</a>
         <a href="/tools/gpa-calculator" class="nav-link">محاسبه‌گر معدل آلمانی</a>
-        <a href="/#faq" class="nav-link">سوالات متداول</a>
-        <a href="/#contact" class="nav-link">تماس و مشاوره</a>
+        <a href="/transparency" class="nav-link">اعتبار و شفافیت</a>
       </nav>
 
       <div class="header-controls">
@@ -132,6 +214,12 @@
   <main>
     <section class="section">
       <div class="container" style="max-width: 980px;">
+        <nav aria-label="Breadcrumb" class="breadcrumb-bar">
+          <a href="/">صفحه اصلی</a>
+          <span>/</span>
+          <span aria-current="page">محاسبه‌گر معدل آلمانی</span>
+        </nav>
+
         <div class="section-header" style="margin-bottom: 2.25rem;">
           <div class="eyebrow">ابزار رایگان محاسبه معدل • MODIFIZIERTE BAYERISCHE FORMEL</div>
           <h1 class="section-title">محاسبه‌گر رسمی تبدیل معدل به سیستم آلمان (فرمول باواریا)</h1>
@@ -255,18 +343,62 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom:1rem;">
+            <img src="/assets/images/favicon.svg" alt="Sabke German" class="brand-crest" width="40" height="40" />
+            <div class="brand-text">
+              <span class="brand-name" style="color:#FFFFFF;">سبک ژرمن</span>
+              <span class="brand-tagline">BERLIN • TEHRAN • BAKU</span>
+            </div>
+          </div>
+          <p style="font-size:0.9rem; line-height:1.7; color:#94A3B8; margin-bottom:1.25rem;">
+            موسسه «سبک ژرمن» (Sabke German)؛ مشاور تخصصی مهاجرت تحصیلی، دانش‌آموزی، کالج Studienkolleg و دوره‌های آوسبیلدونگ با دفاتر هماهنگی در برلین، تهران و باکو.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">مسیرهای مهاجرت</h3>
+          <div class="footer-links">
+            <a href="/studienkolleg">کالج Studienkolleg</a>
+            <a href="/ausbildung">آوسبیلدونگ (با حقوق)</a>
+            <a href="/university-study">تحصیل دانشگاهی</a>
+            <a href="/visa-guide">راهنمای ویزا و حساب بلوکه</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">دسترسی سریع</h3>
+          <div class="footer-links">
+            <a href="/tools/gpa-calculator">محاسبه‌گر معدل آلمانی</a>
+            <a href="/#assessment">ارزیابی هوشمند</a>
+            <a href="/#cost-calculator">ماشین‌حساب هوشمند حساب بلوکه (Sperrkonto) و هزینه‌های اولیه</a>
+            <a href="/#pricing">پکیجها</a>
+            <a href="/transparency">اعتبار و شفافیت سبک ژرمن</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">دفاتر و ارتباط مستقیم</h3>
+          <div class="footer-office-box">
+            <strong style="color:#FFFFFF;">🇩🇪 Berlin Headquarters:</strong><br />
+            Kurfürstendamm 194, 10707 Berlin, Deutschland<br />
+            Tel: <span dir="ltr">+49 30 5891 4420</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
         <div>© ۲۰۲۶ Sabke German (سبک ژرمن). تمامی حقوق محفوظ است.</div>
         <div class="footer-legal-links">
           <a href="/transparency">اعتبار و شفافیت سبک ژرمن</a>
           <a href="/impressum">Impressum (مشخصات حقوقی آلمان)</a>
           <a href="/datenschutz">Datenschutzerklärung (حریم خصوصی GDPR)</a>
-          <a href="/">سبک ژرمن</a>
+          <a href="/">صفحه اصلی</a>
         </div>
       </div>
     </div>
   </footer>
-
   <script src="/assets/js/i18n-data.js"></script>
   <script src="/assets/js/app.js"></script>
 </body>

@@ -21,6 +21,60 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "https://www.sabkegerman.com/#organization",
+  "name": "Sabke German (سبک ژرمن)",
+  "legalName": "Sabke German",
+  "url": "https://www.sabkegerman.com/de",
+  "logo": "https://www.sabkegerman.com/assets/images/favicon.svg",
+  "description": "Berechnen Sie Ihre deutsche Durchschnittsnote mit der offiziellen Modifizierten Bayerischen Formel (Notenskala 0–20 mit Nmin 10 oder 12) für Uni-Assist & Hochschulen.",
+  "email": "info@sabkegerman.com",
+  "telephone": "+49 30 5891 4420",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kurfürstendamm 194",
+    "addressLocality": "Berlin",
+    "postalCode": "10707",
+    "addressCountry": "DE"
+  },
+  "areaServed": [
+    "DE",
+    "IR",
+    "AZ",
+    "AT",
+    "CH"
+  ],
+  "availableLanguage": [
+    "Persian",
+    "German",
+    "English",
+    "Azerbaijani"
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sabke German",
+      "item": "https://www.sabkegerman.com/de"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Notenrechner (Bavarian)",
+      "item": "https://www.sabkegerman.com/de/tools/gpa-calculator"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
@@ -65,7 +119,35 @@
     }
   ]
 }
-  </script>
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Deutscher Notenrechner (Modifizierte Bayerische Formel)",
+  "description": "Berechnen Sie Ihre deutsche Durchschnittsnote mit der offiziellen Modifizierten Bayerischen Formel (Notenskala 0–20 mit Nmin 10 oder 12) für Uni-Assist & Hochschulen.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ihr aktueller Notendurchschnitt (Nd von 20):",
+      "text": "Wert zwischen 0.00 und 20.00 eingeben (Standard: 17.00)"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Mindestbestehensnote (Nmin):",
+      "text": "10.00 — Standard (Schule & Bachelor) / 12.00 — Master / spezifische Hochschulen"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Ihre umgerechnete deutsche Note",
+      "text": "German Grade = 1 + 3 * ((20 - Nd) / (20 - Nmin))"
+    }
+  ]
+}
+</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -81,14 +163,14 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="/de#pathways" class="nav-link">Bildungswege</a>
-        <a href="/de#services" class="nav-link">Rundum-Service</a>
+        <a href="/de/studienkolleg" class="nav-link">Studienkolleg</a>
+        <a href="/de/ausbildung" class="nav-link">Duale Ausbildung</a>
+        <a href="/de/university-study" class="nav-link">Hochschulstudium</a>
+        <a href="/de/visa-guide" class="nav-link">Visum &amp; Sperrkonto</a>
         <a href="/de#assessment" class="nav-link">Chancen-Rechner</a>
-        <a href="/de#roadmap" class="nav-link">Ablaufplan</a>
         <a href="/de#pricing" class="nav-link">Pakete</a>
         <a href="/de/tools/gpa-calculator" class="nav-link">Notenrechner (Bavarian)</a>
-        <a href="/de#faq" class="nav-link">FAQ</a>
-        <a href="/de#contact" class="nav-link">Kontakt &amp; Beratung</a>
+        <a href="/de/transparency" class="nav-link">Transparenz</a>
       </nav>
 
       <div class="header-controls">
@@ -132,6 +214,12 @@
   <main>
     <section class="section">
       <div class="container" style="max-width: 980px;">
+        <nav aria-label="Breadcrumb" class="breadcrumb-bar">
+          <a href="/de">Startseite</a>
+          <span>/</span>
+          <span aria-current="page">Notenrechner (Bavarian)</span>
+        </nav>
+
         <div class="section-header" style="margin-bottom: 2.25rem;">
           <div class="eyebrow">KOSTENLOSES WERKZEUG • MODIFIZIERTE BAYERISCHE FORMEL</div>
           <h1 class="section-title">Deutscher Notenrechner (Modifizierte Bayerische Formel)</h1>
@@ -255,18 +343,62 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom:1rem;">
+            <img src="/assets/images/favicon.svg" alt="Sabke German" class="brand-crest" width="40" height="40" />
+            <div class="brand-text">
+              <span class="brand-name" style="color:#FFFFFF;">Sabke German</span>
+              <span class="brand-tagline">BERLIN • TEHRAN • BAKU</span>
+            </div>
+          </div>
+          <p style="font-size:0.9rem; line-height:1.7; color:#94A3B8; margin-bottom:1.25rem;">
+            Sabke German Bildungs- &amp; Migrationsberatung — Ihr Partner für Studium, Internate, Studienkolleg und duale Ausbildung in Deutschland mit Standorten in Berlin, Teheran und Baku.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Bildungswege</h3>
+          <div class="footer-links">
+            <a href="/de/studienkolleg">Studienkolleg</a>
+            <a href="/de/ausbildung">Duale Ausbildung</a>
+            <a href="/de/university-study">Hochschulstudium</a>
+            <a href="/de/visa-guide">Visum &amp; Sperrkonto</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Navigation</h3>
+          <div class="footer-links">
+            <a href="/de/tools/gpa-calculator">Notenrechner (Bavarian)</a>
+            <a href="/de#assessment">Chancen-Rechner</a>
+            <a href="/de#cost-calculator">Interaktiver Finanzierungs- &amp; Sperrkonto-Rechner</a>
+            <a href="/de#pricing">Pakete</a>
+            <a href="/de/transparency">Transparenz &amp; Standards</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Standorte &amp; Kontakt</h3>
+          <div class="footer-office-box">
+            <strong style="color:#FFFFFF;">🇩🇪 Berlin Headquarters:</strong><br />
+            Kurfürstendamm 194, 10707 Berlin, Deutschland<br />
+            Tel: <span dir="ltr">+49 30 5891 4420</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
         <div>© 2026 Sabke German. Alle Rechte vorbehalten.</div>
         <div class="footer-legal-links">
           <a href="/de/transparency">Transparenz &amp; Standards</a>
           <a href="/impressum">Impressum (§ 5 DDG)</a>
           <a href="/datenschutz">Datenschutzerklärung (DSGVO)</a>
-          <a href="/de">Sabke German</a>
+          <a href="/de">Startseite</a>
         </div>
       </div>
     </div>
   </footer>
-
   <script src="/assets/js/i18n-data.js"></script>
   <script src="/assets/js/app.js"></script>
 </body>

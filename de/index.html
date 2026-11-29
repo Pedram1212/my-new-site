@@ -32,7 +32,8 @@
 
   <!-- Favicon & AI Discovery -->
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
-  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Guide" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Summary" />
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-Full.txt Complete AI Knowledge Base" />
 
   <!-- Google Fonts: Vazirmatn (Persian RTL) + Plus Jakarta Sans & Inter (DE/EN/AZ LTR) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,7 +43,7 @@
   <!-- Stylesheet -->
   <link rel="stylesheet" href="/assets/css/styles.css" />
 
-  <!-- JSON-LD Structured Data (EducationalOrganization + FAQPage) -->
+  <!-- JSON-LD Structured Data (EducationalOrganization + BreadcrumbList + FAQPage + HowTo) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,6 +85,20 @@
   "sameAs": [
     "https://t.me/SabkeGermanOfficial",
     "https://wa.me/490000000000"
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sabke German",
+      "item": "https://www.sabkegerman.com/de"
+    }
   ]
 }
 </script>
@@ -143,6 +158,52 @@
   ]
 }
 </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "In 6 klar strukturierten Schritten nach Deutschland",
+  "description": "Transparente Meilensteine von der Ersteinschätzung bis zur Immatrikulation vor Ort.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Erstberatung & Profilanalyse",
+      "text": "Prüfung Ihrer Zeugnisse, Sprachzertifikate und Ziele sowie Auswahl passender Universitäten, Schulen oder Ausbildungsbetriebe."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Beglaubigte Übersetzungen & Bewerbungsdossier",
+      "text": "Erstellung von Lebenslauf und Motivationsschreiben nach deutschem Standard sowie Dokumentenprüfung."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Offizieller Zulassungsbescheid oder Vertrag",
+      "text": "Einreichung über Uni-Assist bzw. Arbeitgeber-Interviews bis zum Erhalt der Zulassung oder des Ausbildungsvertrags."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Sperrkonto & Gesetzliche Krankenversicherung",
+      "text": "Einrichtung des Sperrkontos (Fintiba/Expatrio) und Aktivierung der Krankenkasse (TK, DAK, AOK) für die Botschaft."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Botschaftstermin & Visumerteilung",
+      "text": "Intensives Interview-Training, vollständige Videx-Akte und Erteilung Ihres nationalen D-Visums."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Flug, Abholung & Anmeldung in Deutschland",
+      "text": "Abholung am Flughafen, Einzug ins Wohnheim/WG, Bürgeramt-Anmeldung und Studien- bzw. Ausbildungsstart."
+    }
+  ]
+}
+</script>
 
   <!-- Vercel Web Analytics -->
   <script defer src="/_vercel/insights/script.js"></script>
@@ -165,14 +226,14 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="#pathways" class="nav-link" data-i18n="nav.pathways">Bildungswege</a>
-        <a href="#services" class="nav-link" data-i18n="nav.services">Rundum-Service</a>
+        <a href="/de/studienkolleg" class="nav-link" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">Studienkolleg</a>
+        <a href="/de/ausbildung" class="nav-link" data-page-slug="ausbildung" data-i18n="nav.ausbildung">Duale Ausbildung</a>
+        <a href="/de/university-study" class="nav-link" data-page-slug="university-study" data-i18n="nav.university_study">Hochschulstudium</a>
+        <a href="/de/visa-guide" class="nav-link" data-page-slug="visa-guide" data-i18n="nav.visa_guide">Visum &amp; Sperrkonto</a>
         <a href="#assessment" class="nav-link" data-i18n="nav.calculator">Chancen-Rechner</a>
-        <a href="#roadmap" class="nav-link" data-i18n="nav.roadmap">Ablaufplan</a>
         <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Pakete</a>
-        <a href="#stories" class="nav-link" data-i18n="nav.stories">Erfolgsgeschichten</a>
-        <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
-        <a href="#contact" class="nav-link" data-i18n="nav.contact">Kontakt &amp; Beratung</a>
+        <a href="/de/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">Notenrechner (Bavarian)</a>
+        <a href="/de/transparency" class="nav-link" data-transparency-link data-i18n="nav.transparency">Transparenz</a>
       </nav>
 
       <div class="header-controls">
@@ -316,7 +377,7 @@
     </section>
 
     <!-- ======================================================================
-         B. 5 CORE EDUCATIONAL & MIGRATION PATHWAYS (Interactive Tabs)
+         B. 5 CORE EDUCATIONAL & MIGRATION PATHWAYS (Interactive Tabs + Dedicated Guides)
          ====================================================================== -->
     <section class="section" id="pathways">
       <div class="container">
@@ -324,6 +385,12 @@
           <div class="eyebrow" data-i18n="pathways.eyebrow">Bildungswege nach Deutschland</div>
           <h2 class="section-title" data-i18n="pathways.title">Fünf strukturierte Wege in das deutsche Bildungs- und Ausbildungssystem</h2>
           <p class="section-subtitle" data-i18n="pathways.subtitle">Abgestimmt auf Ihr Alter, Ihren Abschluss, Ihr Sprachniveau und Ihr Budget entwickeln wir Ihre Bewerbungsstrategie. (Die finale Zulassungs- und Visumentscheidung liegt ausschließlich bei den deutschen Hochschulen und Auslandsvertretungen.)</p>
+          <div class="pathway-guides-bar" style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.6rem; margin-top:1.15rem;">
+            <a href="/de/studienkolleg" data-page-slug="studienkolleg" class="pathway-pill pathway-pill-gold">🏛 <span data-i18n="nav.studienkolleg">Studienkolleg</span> →</a>
+            <a href="/de/ausbildung" data-page-slug="ausbildung" class="pathway-pill pathway-pill-gold">⚙️ <span data-i18n="nav.ausbildung">Duale Ausbildung</span> →</a>
+            <a href="/de/university-study" data-page-slug="university-study" class="pathway-pill pathway-pill-gold">🎓 <span data-i18n="nav.university_study">Hochschulstudium</span> →</a>
+            <a href="/de/visa-guide" data-page-slug="visa-guide" class="pathway-pill pathway-pill-gold">🛂 <span data-i18n="nav.visa_guide">Visum &amp; Sperrkonto</span> →</a>
+          </div>
         </div>
 
         <div class="pathways-tabs-nav" id="pathways-tabs-nav" role="tablist">
@@ -1362,12 +1429,12 @@
         <div>
           <h3 class="footer-title" data-i18n="footer.col_pathways">Bildungswege</h3>
           <div class="footer-links">
-            <a href="#pathways">University (Bachelor / Master / PhD)</a>
-            <a href="#pathways">Gymnasium &amp; Boarding (Internat)</a>
-            <a href="#pathways">Studienkolleg (M / T / W / G-Kurs)</a>
-            <a href="#pathways">Duale Ausbildung (€1,050–€1,400/mo)</a>
-            <a href="#cost-calculator">Sperrkonto (€992 / €1,091 per mo)</a>
-            <a href="#visa-checklist">Free Visa Document Checklist</a>
+            <a href="/de/university-study" data-page-slug="university-study" data-i18n="nav.university_study">Hochschulstudium</a>
+            <a href="/de/studienkolleg" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">Studienkolleg</a>
+            <a href="/de/ausbildung" data-page-slug="ausbildung" data-i18n="nav.ausbildung">Duale Ausbildung</a>
+            <a href="/de/visa-guide" data-page-slug="visa-guide" data-i18n="nav.visa_guide">Visum &amp; Sperrkonto</a>
+            <a href="/de/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">Notenrechner (Bavarian)</a>
+            <a href="/de/transparency" data-transparency-link data-i18n="nav.transparency">Transparenz</a>
           </div>
         </div>
 

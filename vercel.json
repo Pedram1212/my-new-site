@@ -28,6 +28,86 @@
       "destination": "/az/index.html"
     },
     {
+      "source": "/studienkolleg",
+      "destination": "/studienkolleg/index.html"
+    },
+    {
+      "source": "/fa/studienkolleg",
+      "destination": "/fa/studienkolleg/index.html"
+    },
+    {
+      "source": "/de/studienkolleg",
+      "destination": "/de/studienkolleg/index.html"
+    },
+    {
+      "source": "/en/studienkolleg",
+      "destination": "/en/studienkolleg/index.html"
+    },
+    {
+      "source": "/az/studienkolleg",
+      "destination": "/az/studienkolleg/index.html"
+    },
+    {
+      "source": "/ausbildung",
+      "destination": "/ausbildung/index.html"
+    },
+    {
+      "source": "/fa/ausbildung",
+      "destination": "/fa/ausbildung/index.html"
+    },
+    {
+      "source": "/de/ausbildung",
+      "destination": "/de/ausbildung/index.html"
+    },
+    {
+      "source": "/en/ausbildung",
+      "destination": "/en/ausbildung/index.html"
+    },
+    {
+      "source": "/az/ausbildung",
+      "destination": "/az/ausbildung/index.html"
+    },
+    {
+      "source": "/university-study",
+      "destination": "/university-study/index.html"
+    },
+    {
+      "source": "/fa/university-study",
+      "destination": "/fa/university-study/index.html"
+    },
+    {
+      "source": "/de/university-study",
+      "destination": "/de/university-study/index.html"
+    },
+    {
+      "source": "/en/university-study",
+      "destination": "/en/university-study/index.html"
+    },
+    {
+      "source": "/az/university-study",
+      "destination": "/az/university-study/index.html"
+    },
+    {
+      "source": "/visa-guide",
+      "destination": "/visa-guide/index.html"
+    },
+    {
+      "source": "/fa/visa-guide",
+      "destination": "/fa/visa-guide/index.html"
+    },
+    {
+      "source": "/de/visa-guide",
+      "destination": "/de/visa-guide/index.html"
+    },
+    {
+      "source": "/en/visa-guide",
+      "destination": "/en/visa-guide/index.html"
+    },
+    {
+      "source": "/az/visa-guide",
+      "destination": "/az/visa-guide/index.html"
+    },
+    {
       "source": "/transparency",
       "destination": "/transparency/index.html"
     },

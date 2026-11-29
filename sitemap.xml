@@ -57,6 +57,226 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/" />
   </url>
   <url>
+    <loc>https://www.sabkegerman.com/studienkolleg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/studienkolleg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/studienkolleg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/studienkolleg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/studienkolleg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/studienkolleg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/studienkolleg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/studienkolleg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/studienkolleg</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/studienkolleg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/studienkolleg" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/ausbildung</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/ausbildung" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/ausbildung</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/ausbildung" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/ausbildung</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/ausbildung" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/ausbildung</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/ausbildung" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/ausbildung</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/ausbildung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/ausbildung" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/university-study</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/university-study" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/university-study" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/university-study" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/university-study" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/university-study" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/university-study</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/university-study" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/university-study" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/university-study" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/university-study" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/university-study" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/university-study</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/university-study" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/university-study" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/university-study" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/university-study" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/university-study" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/university-study</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/university-study" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/university-study" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/university-study" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/university-study" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/university-study" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/university-study</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/university-study" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/university-study" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/university-study" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/university-study" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/university-study" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/visa-guide</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/visa-guide" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/fa/visa-guide</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/visa-guide" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/de/visa-guide</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/visa-guide" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/en/visa-guide</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/visa-guide" />
+  </url>
+  <url>
+    <loc>https://www.sabkegerman.com/az/visa-guide</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/visa-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/visa-guide" />
+  </url>
+  <url>
     <loc>https://www.sabkegerman.com/tools/gpa-calculator</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>

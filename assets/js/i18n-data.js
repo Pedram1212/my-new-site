@@ -37,7 +37,13 @@ window.SABKE_I18N = {
       "faq": "سوالات متداول",
       "contact": "تماس و مشاوره",
       "cta_book": "رزرو وقت مشاوره",
-      "gpa_tool": "محاسبه‌گر معدل آلمانی"
+      "gpa_tool": "محاسبه‌گر معدل آلمانی",
+      "home": "صفحه اصلی",
+      "studienkolleg": "کالج Studienkolleg",
+      "ausbildung": "آوسبیلدونگ (با حقوق)",
+      "university_study": "تحصیل دانشگاهی",
+      "visa_guide": "راهنمای ویزا و حساب بلوکه",
+      "transparency": "اعتبار و شفافیت"
     },
     "hero": {
       "kicker": "دفتر رسمی مشاوره آموزشی در برلین، تهران و باکو",
@@ -186,7 +192,8 @@ window.SABKE_I18N = {
           "m4_val": "برلین، مونیخ، هامبورگ، کلن",
           "image": "/assets/images/boarding-school.jpg"
         }
-      ]
+      ],
+      "read_full_guide": "مطالعه راهنمای کامل این مسیر ←"
     },
     "services": {
       "eyebrow": "خدمات صفر تا صد سبک ژرمن",
@@ -1091,6 +1098,411 @@ window.SABKE_I18N = {
           "a": "شما می‌توانید برای رشته‌های NC-frei دانشگاه‌های دولتی، دانشگاه‌های علوم کاربردی (Hochschule) یا دوره‌های آوسبیلدونگ با حقوق ماهیانه اقدام کنید."
         }
       ]
+    },
+    "pathway_pages": {
+      "studienkolleg": {
+        "meta_title": "راهنمای کامل کالج‌های آلمان (Studienkolleg) — M, T, W, G Kurs | سبک ژرمن",
+        "meta_desc": "راهنمای جامع تحصیل در کالج‌های دولتی و خصوصی آلمان (Studienkolleg) برای دارندگان دیپلم ۱۲ ساله: رشته‌های M-Kurs، T-Kurs، W-Kurs، G-Kurs، آزمون ورودی Aufnahmeprüfung و امتحان نهایی FSP.",
+        "meta_keywords": "کالج آلمان, Studienkolleg, M-Kurs پزشکی آلمان, T-Kurs مهندسی, آزمون ورودی کالج آلمان, Aufnahmeprüfung, Feststellungsprüfung FSP",
+        "breadcrumb": "کالج‌های آماده‌سازی (Studienkolleg)",
+        "eyebrow": "راهنمای جامع کالج‌های آلمان • STUDIENKOLLEG (M / T / W / G-KURS)",
+        "title": "تحصیل در کالج‌های آلمان (Studienkolleg) — پل ورود دیپلمه‌های ۱۲ ساله به دانشگاه‌های آلمان",
+        "subtitle": "دارندگان دیپلم ۱۲ ساله دبیرستان (مانند نظام آموزشی ایران) برای ورود به دانشگاه‌های آلمان ابتدا یک دوره یک‌ساله (۲ ترم) را در کالج‌های دولتی یا خصوصی می‌گذرانند و پس از قبولی در آزمون FSP، مستقیماً وارد رشته‌های پزشکی، مهندسی، اقتصاد یا علوم انسانی می‌شوند.",
+        "stats": [
+          {
+            "label": "طول دوره کالج",
+            "val": "۲ ترم (۱ سال تحصیلی)"
+          },
+          {
+            "label": "سطح زبان مورد نیاز",
+            "val": "آلمانی B1 یا B2"
+          },
+          {
+            "label": "شهریه کالج دولتی",
+            "val": "رایگان (~۳۰۰ یورو هزینه ترم)"
+          },
+          {
+            "label": "حساب بلوکه (Sperrkonto)",
+            "val": "۱,۰۹۱ یورو در ماه (۱۳,۰۹۲ یورو/سال)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "۱. دوره Studienkolleg چیست و چه کسانی به آن نیاز دارند؟",
+            "body": "بر اساس سامانه رسمی ارزشیابی مدارک آلمان (Anabin)، دیپلم ۱۲ ساله دبیرستان به تنهایی معادل دیپلم ۱۳ ساله آلمان (Abitur) محسوب نمی‌شود. متقاضیانی که یک سال تحصیل دانشگاهی را به پایان نرسانده‌اند، از طریق دوره کالج (Studienkolleg) مدرک صلاحیت ورود به دانشگاه در رشته تخصصی خود (Fachgebundene Hochschulreife) را کسب می‌کنند.",
+            "bullets": [
+              "M-Kurs (پزشکی، دندانپزشکی، داروسازی و زیست‌شناسی): دروس آلمانی، زیست‌شناسی، شیمی، فیزیک و ریاضی.",
+              "T-Kurs (مهندسی، علوم کامپیوتر، ریاضی و علوم پایه): دروس آلمانی، ریاضی پیشرفته، فیزیک، شیمی و انفورماتیک.",
+              "W-Kurs (اقتصاد، مدیریت کسب‌وکار و علوم اجتماعی): دروس آلمانی، ریاضی، اقتصاد (VWL/BWL)، انگلیسی و تاریخ/جغرافیا.",
+              "G-Kurs و S-Kurs (علوم انسانی، حقوق، هنر و زبان‌شناسی): دروس آلمانی، تاریخ، ادبیات آلمان و جامعه‌شناسی."
+            ]
+          },
+          {
+            "title": "۲. آزمون ورودی (Aufnahmeprüfung) و آزمون نهایی (FSP)",
+            "body": "ورود به کالج‌های دولتی آلمان منوط به دریافت پذیرش مشروط دانشگاه (Bedingte Zulassung) و قبولی در آزمون ورودی حضوری (Aufnahmeprüfung) در آغاز ترم است.",
+            "bullets": [
+              "آزمون ورودی (Aufnahmeprüfung): شامل آزمون زبان آلمانی (سطح B1/B2 و تست C-Test) و آزمون ریاضی (برای T-Kurs و W-Kurs) یا علوم پایه.",
+              "امتحان نهایی (Feststellungsprüfung - FSP): در پایان ترم دوم برگزار می‌شود. میانگین نمره دیپلم دبیرستان و نمره FSP، معدل نهایی شما برای اپلای به دانشگاه‌های آلمان را تشکیل می‌دهد.",
+              "امکان شرکت در آزمون FSP به صورت داوطلب آزاد (Externe FSP) برای متقاضیانی که در کالج‌های خصوصی معتبر آماده می‌شوند."
+            ]
+          },
+          {
+            "title": "۳. مقایسه کالج‌های دولتی و کالج‌های خصوصی معتبر در آلمان",
+            "body": "کالج‌های دولتی آلمان هیچ شهریه‌ای ندارند و تنها هزینه خدمات دانشجویی و بلیط حمل‌ونقل (Semesterbeitrag حدود ۲۰۰ تا ۳۵۰ یورو در ترم) دریافت می‌کنند. در مقابل، کالج‌های خصوصی مورد تایید دولت (Staatlich anerkannt) بدون آزمون ورودی سنگین یا با ظرفیت بازتر دانشجو می‌پذیرند و شهریه آن‌ها بسته به شهر و رشته بین ۴,۵۰۰ تا ۸,۵۰۰ یورو است.",
+            "bullets": [
+              "کالج‌های دولتی: رایگان، نیازمند قبولی در آزمون ورودی رقابتی، اولویت با مدارک زبان B2 قوی.",
+              "کالج‌های خصوصی دارای مجوز رسمی: ورود سریع‌تر با مدرک B1، کلاس‌های آمادگی متمرکز برای آزمون نهایی FSP دولتی.",
+              "الزام تمکن مالی (Sperrkonto): طبق قانون وزارت خارجه آلمان، نرخ حساب بلوکه برای متقاضیان Studienkolleg ماهانه ۱,۰۹۱ یورو (۱۳,۰۹۲ یورو برای ۱۲ ماه) است."
+            ]
+          }
+        ],
+        "howto_title": "مراحل گام‌به‌گام اقدام برای کالج‌های آلمان (Studienkolleg)",
+        "howto_steps": [
+          {
+            "name": "اخذ مدرک زبان آلمانی B1 یا B2",
+            "text": "دریافت مدرک معتبر Goethe، telc یا ÖSD حداقل در سطح B1 (توصیه ما سطح B2 برای قبولی در آزمون ورودی)."
+          },
+          {
+            "name": "ترجمه رسمی مدارک و دریافت VPD از Uni-Assist",
+            "text": "ترجمه رسمی دیپلم، پیش‌دانشگاهی و ریزنمرات با تاییدیه دادگستری/خارجه و ثبت در پورتال Uni-Assist."
+          },
+          {
+            "name": "اخذ پذیرش مشروط و دعوت‌نامه آزمون ورودی (Einladung zum Aufnahmetest)",
+            "text": "دریافت نامه دعوت به آزمون ورودی از دانشگاه‌های همکار کالج در آلمان."
+          },
+          {
+            "name": "افتتاح حساب بلوکه (۱,۰۹۱ یورو در ماه) و اخذ ویزا",
+            "text": "مسدودسازی ۱۳,۰۹۲ یورو برای یک سال در Fintiba/Expatrio، بیمه درمانی و مصاحبه سفارت آلمان."
+          },
+          {
+            "name": "حضور در آلمان، قبولی در Aufnahmeprüfung و شروع تحصیل",
+            "text": "شرکت در آزمون ورودی در خاک آلمان، ثبت‌نام در کالج و گذراندن ۲ ترم تا آزمون FSP."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "حداقل مدرک زبان برای ویزای کالج آلمان چیست؟",
+            "a": "اکثر کالج‌های دولتی حداقل مدرک آلمانی B1 یا B2 رسمی (گوته، تلک یا ÖSD) را برای صدور دعوت‌نامه آزمون ورودی الزام می‌کنند."
+          },
+          {
+            "q": "مبلغ حساب بلوکه برای ویزای Studienkolleg چقدر است؟",
+            "a": "طبق قوانین وزارت امور خارجه آلمان، متقاضیان Studienkolleg در دسته Studienbewerber قرار گرفته و باید ماهانه ۱,۰۹۱ یورو (۶,۵۴۶ یورو برای ۶ ماه یا ۱۳,۰۹۲ یورو برای ۱۲ ماه) در حساب بلوکه قرار دهند."
+          },
+          {
+            "q": "آیا دانشجویان کالج اجازه کار دانشجویی دارند؟",
+            "a": "بله، طبق اصلاحیه جدید قانون مهاجرت کاری و تحصیلی آلمان، دانشجویان کالج نیز اجازه کار پاره وقت تا ۲۰ ساعت در هفته را دارند."
+          },
+          {
+            "q": "اگر در آزمون ورودی یک کالج دولتی قبول نشوم چه می‌شود؟",
+            "a": "ما همزمان برای ۳ تا ۵ کالج دولتی در ایالت‌های مختلف دعوت‌نامه آزمون می‌گیریم تا در چند آزمون شرکت کنید؛ همچنین امکان ثبت‌نام در کالج خصوصی یا کورس آمادگی ترم بعد در خاک آلمان وجود دارد."
+          }
+        ],
+        "cta_primary": "ارزیابی رایگان شانس کالج (۴ مرحله)",
+        "cta_gpa": "محاسبه معدل آلمانی با فرمول باواریا",
+        "cta_audit": "رزرو ارزیابی کتبی مدارک (€29)"
+      },
+      "ausbildung": {
+        "meta_title": "راهنمای کامل آوسبیلدونگ آلمان (Ausbildung) با حقوق ماهانه | سبک ژرمن",
+        "meta_desc": "همه چیز درباره دوره‌های کارآموزی دوگانه با حقوق در آلمان (Duale Ausbildung): رشته‌های پرستاری، IT، مکاترونیک، هتلداری، حقوق ماهانه ۱,۰۵۰ تا ۱,۴۰۰ یورو و شرایط ویزا بدون حساب بلوکه.",
+        "meta_keywords": "آوسبیلدونگ آلمان, Duale Ausbildung, آوسبیلدونگ پرستاری, آوسبیلدونگ IT, مهاجرت به آلمان بدون حساب بلوکه, حقوق آوسبیلدونگ",
+        "breadcrumb": "دوره‌های آوسبیلدونگ (Duale Ausbildung)",
+        "eyebrow": "آموزش دوگانه با حقوق در آلمان • DUALE AUSBILDUNG",
+        "title": "راهنمای جامع آوسبیلدونگ آلمان (Ausbildung) — تحصیل همزمان با کار و دریافت حقوق از ماه اول",
+        "subtitle": "سیستم آموزش دوگانه آلمان (Duale Ausbildung) ترکیبی از آموزش تئوری در مدارس حرفه‌ای (Berufsschule) و کار عملی در شرکت‌ها یا بیمارستان‌های آلمان است. کارآموزان از روز اول حقوق ماهانه دریافت می‌کنند و در صورت کافی بودن حقوق قرارداد، نیازی به حساب بلوکه ندارند.",
+        "stats": [
+          {
+            "label": "حقوق ماهانه ناخالص",
+            "val": "۱,۰۵۰ تا ۱,۴۲۰ یورو در ماه"
+          },
+          {
+            "label": "حساب بلوکه (Sperrkonto)",
+            "val": "۰ یورو (در صورت پوشش حد نصاب سفارت)"
+          },
+          {
+            "label": "مدرک زبان مورد نیاز",
+            "val": "آلمانی B1 یا B2"
+          },
+          {
+            "label": "طول دوره کارآموزی",
+            "val": "۲.۵ تا ۳.۵ سال"
+          }
+        ],
+        "sections": [
+          {
+            "title": "۱. پرتقاضاترین رشته‌های آوسبیلدونگ برای متقاضیان بین‌المللی",
+            "body": "آلمان با کمبود شدید نیروی متخصص در بخش‌های درمان، فناوری اطلاعات، صنعت و خدمات روبروست و کارفرمایان آلمانی مستقیماً از خارج از اتحادیه اروپا کارآموز جذب می‌کنند:",
+            "bullets": [
+              "پرستاری و کادر درمان (Pflegefachmann / Pflegefachfrau & قبیل MFA / ZFA): حقوق سال اول حدود ۱,۲۵۰ تا ۱,۴۰۰ یورو ناخالص، شانس بسیار بالای استخدام دائم پس از پایان دوره.",
+              "فناوری اطلاعات و شبکه (Fachinformatiker für Systemintegration / Anwendungsentwicklung): حقوق ماهانه ۱,۱۰۰ تا ۱,۳۵۰ یورو در شرکت‌های فناوری آلمان.",
+              "مکاترونیک، برق صنعتی و تکنسین فنی (Mechatroniker / Elektroniker): حقوق ماهانه ۱,۱۰۰ تا ۱,۳۸۰ یورو در صنایع تولیدی و مهندسی.",
+              "هتلداری، مدیریت رستوران و لجستیک (Hotelfachmann / Kaufmann für Spedition): حقوق ماهانه ۱,۰۰۰ تا ۱,۲۰۰ یورو، پذیرش سریع‌تر با مدرک زبان B1."
+            ]
+          },
+          {
+            "title": "۲. شرایط حقوق، معافیت از حساب بلوکه و بیمه درمانی",
+            "body": "برخلاف ویزای دانشجویی دانشگاه که نیازمند ۱۱,۹۰۴ یورو حساب بلوکه است، در ویزای آوسبیلدونگ قرارداد کاری شما (Ausbildungsvertrag) به عنوان منبع درآمد رسمی شناخته می‌شود.",
+            "bullets": [
+              "اگر حقوق ناخالص ماهانه مندرج در قرارداد شما حد نصاب تعیین‌شده سفارت (حدود ۹۵۰ تا ۹۹۲+ یورو ناخالص بسته به دستورالعمل کنسولی) را پوشش دهد، نیاز به افتتاح حساب بلوکه ۰ یورو است.",
+              "در صورتی که حقوق قرارداد کمتر از حد نصاب سفارت باشد، تنها مابه‌التفاوت ماهانه در حساب بلوکه قرار می‌گیرد.",
+              "بیمه سلامت دولتی (TK, AOK, DAK) و بیمه بازنشستگی از روز اول شروع کار روی حقوق شما فعال می‌شود."
+            ]
+          },
+          {
+            "title": "۳. پیش‌نیازهای سنی، تحصیلی و زبانی برای اخذ قرارداد",
+            "body": "اگرچه در قانون کار آلمان سقف سنی مطلقی برای Ausbildung وجود ندارد، اما کارفرمایان و سفارت معمولاً متقاضیان بین ۱۸ تا ۳۴ سال را در اولویت قرار می‌دهند.",
+            "bullets": [
+              "مدرک تحصیلی: حداقل دیپلم ۱۲ ساله دبیرستان (برای متقاضیان دارای مدرک کارشناسی، توجیه منطقی تغییر مسیر در انگیزه‌نامه ضروری است).",
+              "مدرک زبان: برای رشته‌های پرستاری و IT مدرک B2 رسمی، و برای برخی رشته‌های فنی و هتلداری مدرک B1 کامل مورد نیاز است.",
+              "تاییدیه اداره کار فدرال آلمان (ZAV Vorabzustimmung): کارفرمای آلمانی پیش از مصاحبه سفارت، تاییدیه ZAV را برای پرونده شما دریافت می‌کند."
+            ]
+          }
+        ],
+        "howto_title": "مراحل گام‌به‌گام اخذ قرارداد و ویزای آوسبیلدونگ",
+        "howto_steps": [
+          {
+            "name": "تکمیل زبان آلمانی در سطح B1 یا B2",
+            "text": "اخذ مدرک رسمی گوته، تلک یا ÖSD و تقویت مهارت مکالمه برای مصاحبه آنلاین با کارفرما."
+          },
+          {
+            "name": "نگارش پرونده استاندارد آلمانی (Bewerbungsmappe)",
+            "text": "تدوین رزومه Lebenslauf بدون گپ، انگیزه‌نامه اختصاصی هر رشته و ترجمه رسمی دیپلم."
+          },
+          {
+            "name": "مصاحبه آنلاین با کارفرمایان آلمانی و عقد قرارداد",
+            "text": "برگزاری جلسات شبیه‌سازی مصاحبه (Mock Interview) با تیم برلین و امضای قرارداد رسمی Ausbildungsvertrag."
+          },
+          {
+            "name": "اخذ تاییدیه اداره کار آلمان (ZAV) و نوبت سفارت",
+            "text": "دریافت نامه Vorabzustimmung از Bundesagentur für Arbeit توسط کارفرما و تکمیل فرم VIDEX."
+          },
+          {
+            "name": "صدور ویزای تایپ D و شروع کار در آلمان",
+            "text": "ورود به آلمان (معمولاً اول آگوست، سپتامبر یا اکتبر / آپریل)، ثبت آدرس Anmeldung و شروع دوره با حقوق."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "آیا برای آوسبیلدونگ واقعاً نیازی به حساب بلوکه نیست؟",
+            "a": "بله، اگر حقوق ناخالص ماهانه در قرارداد آوسبیلدونگ شما به حد نصاب تعیین‌شده سفارت آلمان برسد، نیازی به سپرده‌گذاری حساب بلوکه ندارید."
+          },
+          {
+            "q": "شروع دوره‌های آوسبیلدونگ در چه ماه‌هایی از سال است؟",
+            "a": "بیش از ۸۰٪ دوره‌های آوسبیلدونگ در اول آگوست یا اول سپتامبر آغاز می‌شوند. در رشته پرستاری، ورودی اول آپریل و اول اکتبر نیز وجود دارد."
+          },
+          {
+            "q": "با مدرک کارشناسی هم می‌توان برای آوسبیلدونگ اقدام کرد؟",
+            "a": "بله، بسیاری از متقاضیان دارای لیسانس برای ورود سریع‌تر به بازار کار پرستاری یا IT آلمان از طریق آوسبیلدونگ اقدام می‌کنند؛ مشروط بر اینکه انگیزه‌نامه (Motivationsschreiben) دلایل حرفه‌ای این انتخاب را به طور منطقی برای آفیسر سفارت توضیح دهد."
+          },
+          {
+            "q": "پس از اتمام ۳ سال آوسبیلدونگ چه نوع اقامتی می‌گیریم؟",
+            "a": "پس از قبولی در آزمون پایانی، قرارداد کار تمام‌وقت دریافت کرده و اقامت شما به اقامت کاری نیروی متخصص (فصل ۱۸ قانون اقامت آلمان) تبدیل می‌شود."
+          }
+        ],
+        "cta_primary": "ارزیابی رایگان شرایط آوسبیلدونگ",
+        "cta_gpa": "محاسبه‌گر تمکن مالی و هزینه‌ها",
+        "cta_audit": "مشاوره استراتژی ۱ به ۱ (€59)"
+      },
+      "university-study": {
+        "meta_title": "تحصیل در دانشگاه‌های آلمان (کارشناسی، ارشد، پزشکی و NC) | سبک ژرمن",
+        "meta_desc": "راهنمای کامل پذیرش مستقیم دانشگاه‌های دولتی آلمان در مقاطع کارشناسی (Bachelor)، کارشناسی ارشد (Master)، رشته‌های پزشکی (Numerus Clausus - NC)، سامانه Uni-Assist و VPD.",
+        "meta_keywords": "پذیرش دانشگاه آلمان, تحصیل رایگان در آلمان, کارشناسی ارشد آلمان به زبان انگلیسی, Uni-Assist VPD, رشته پزشکی در آلمان NC",
+        "breadcrumb": "تحصیل در دانشگاه‌های آلمان (Bachelor & Master)",
+        "eyebrow": "تحصیل رایگان در دانشگاه‌های دولتی • BACHELOR, MASTER & MEDICINE",
+        "title": "راهنمای کامل پذیرش دانشگاه‌های دولتی آلمان — کارشناسی، ارشد و رشته‌های پزشکی (NC)",
+        "subtitle": "دانشگاه‌های دولتی آلمان (شامل ائتلاف دانشگاه‌های صنعتی برتر TU9) از معتبرترین مراکز علمی جهان هستند که به دانشجویان بین‌المللی امکان تحصیل بدون شهریه (رایگان) به زبان انگلیسی یا آلمانی را می‌دهند.",
+        "stats": [
+          {
+            "label": "شهریه دانشگاه‌های دولتی",
+            "val": "۰ یورو (فقط ~۳۰۰ یورو هزینه ترم)"
+          },
+          {
+            "label": "حساب بلوکه دانشجویی",
+            "val": "۹۹۲ یورو در ماه (۱۱,۹۰۴ یورو/سال)"
+          },
+          {
+            "label": "حق کار دانشجویی",
+            "val": "۲۰ ساعت در هفته (۱۴۰ روز کامل/سال)"
+          },
+          {
+            "label": "اقامت کاریابی پس از تحصیل",
+            "val": "۱۸ ماه مجوز جستجوی کار تخصصی"
+          }
+        ],
+        "sections": [
+          {
+            "title": "۱. پذیرش مستقیم کارشناسی (Bachelor) و کارشناسی ارشد (Master)",
+            "body": "شرایط ورود مستقیم به دانشگاه‌های آلمان بر اساس سامانه Anabin و نوع مدرک قبلی شما تعیین می‌شود:",
+            "bullets": [
+              "کارشناسی مستقیم (Direct Bachelor): نیازمند گواهی HZB (مانند قبولی در آزمون FSP کالج، یا گذراندن حداقل ۱ سال/۳۵ واحد در دانشگاه مورد تایید Anabin H+ و قبولی کنکور سراسری) به همراه مدرک زبان آلمانی C1 (TestDaF / DSH-2) یا آیلتس ۶.۵+ برای رشته‌های انگلیسی‌زبان.",
+              "کارشناسی ارشد (Master's Degree): نیازمند مدرک کارشناسی از دانشگاه دارای رتبه H+ در سامانه Anabin، همخوانی واحدهای درسی (ECTS Match) و مدرک IELTS 6.5+ / TOEFL 90+ (برای بیش از ۱,۸۰۰ رشته انگلیسی‌زبان) یا آلمانی C1.",
+              "حساب بلوکه دانشجویان دارای پذیرش قطعی دانشگاه (Zulassung): طبق نرخ رسمی وزارت خارجه آلمان ماهانه ۹۹۲ یورو (۵,۹۵۲ یورو برای ۶ ماه یا ۱۱,۹۰۴ یورو برای ۱۲ ماه) است."
+            ]
+          },
+          {
+            "title": "۲. تفاوت رشته‌های دارای محدودیت ظرفیت (Numerus Clausus - NC) و NC-frei",
+            "body": "در سیستم آموزش عالی آلمان، رشته‌های دانشگاهی به دو گروه اصلی تقسیم می‌شوند:",
+            "bullets": [
+              "رشته‌های دارای محدودیت ظرفیت (Numerus Clausus - NC): رشته‌های پرمتقاضی مانند پزشکی عمومی (Humanmedizin)، دندانپزشکی (Zahnmedizin)، داروسازی (Pharmazie)، روانشناسی و برخی گرایش‌های مدیریت و هوش مصنوعی که پذیرش در آن‌ها بر اساس رقابت معدل آلمانی (اغلب بین 1.0 تا 1.5 برای پزشکی و ≤ 2.5 برای ارشد) انجام می‌شود.",
+              "رشته‌های بدون محدودیت ظرفیت (NC-frei / Zulassungsfrei): بسیاری از رشته‌های مهندسی مکانیک، برق، عمران، فیزیک، ریاضی و علوم کامپیوتر که در صورت احراز پیش‌نیازهای علمی و زبانی، تمامی متقاضیان واجد شرایط پذیرش می‌گیرند."
+            ]
+          },
+          {
+            "title": "۳. فرآیند ارزیابی مدارک در سامانه Uni-Assist و گواهی VPD",
+            "body": "بیش از ۱۷۰ دانشگاه دولتی آلمان بررسی اولیه مدارک بین‌المللی را به نهاد رسمی Uni-Assist e.V. واگذار کرده‌اند.",
+            "bullets": [
+              "گواهی VPD (Vorprüfungsdokumentation): سند رسمی صادرشده توسط Uni-Assist که اصالت مدارک شما و معادل نمره آلمانی‌تان را بر اساس فرمول باواریا تایید می‌کند.",
+              "هزینه بررسی Uni-Assist: برای اولین دانشگاه در هر ترم ۷۵ یورو و برای هر دانشگاه بعدی ۳۰ یورو است.",
+              "مهلت‌های ارسال اپلیکیشن (Deadlines): برای ترم زمستان معمولاً تا ۱۵ جولای (در برخی رشته‌های ارشد بین‌المللی تا مارس یا می) و برای ترم تابستان تا ۱۵ ژانویه."
+            ]
+          }
+        ],
+        "howto_title": "مراحل گام‌به‌گام اخذ پذیرش مستقیم دانشگاه‌های آلمان",
+        "howto_steps": [
+          {
+            "name": "بررسی اعتبار دانشگاه (Anabin H+) و تبدیل معدل",
+            "text": "استعلام وضعیت دانشگاه مبدا در پایگاه Anabin و محاسبه معدل آلمانی با فرمول باواریا."
+          },
+          {
+            "name": "انتخاب هوشمندانه ۶ رشته/دانشگاه و آماده‌سازی SOP",
+            "text": "تطبیق چارت درسی (Module Handbook) و نگارش رزومه آکادمیک و انگیزه‌نامه اختصاصی هر دانشگاه."
+          },
+          {
+            "name": "ثبت پرونده در Uni-Assist (اخذ VPD) و پورتال دانشگاه‌ها",
+            "text": "بارگذاری ترجمه‌های رسمی و مدارک زبان و پرداخت تعرفه ارزیابی Uni-Assist پیش از ددلاین."
+          },
+          {
+            "name": "دریافت نامه پذیرش رسمی (Zulassungsbescheid)",
+            "text": "اخذ پذیرش قطعی و ثبت‌نام اولیه دانشجویی."
+          },
+          {
+            "name": "افتتاح حساب بلوکه (۹۹۲ یورو/ماه)، بیمه دانشجویی و ویزا",
+            "text": "افتتاح حساب ۱۱,۹۰۴ یورویی در Fintiba/Expatrio، صدور بیمه دولتی TK/DAK و دریافت ویزای تحصیلی."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "آیا تحصیل در دانشگاه‌های دولتی آلمان واقعاً رایگان است؟",
+            "a": "بله، در ۱۴ ایالت از ۱۶ ایالت آلمان ( از جمله برلین، بایرن در اکثر دانشگاه‌ها، نوردراین-وستفالن، هامبورگ و هسن) تحصیل برای دانشجویان بین‌المللی کاملاً رایگان است و تنها حدود ۲۰۰ تا ۳۵۰ یورو هزینه خدمات ترم و بلیط حمل‌ونقل (Semesterbeitrag) پرداخت می‌شود. تنها ایالت بادن-وورتمبرگ و دانشگاه TUM شهریه دریافت می‌کنند."
+          },
+          {
+            "q": "برای تحصیل به زبان انگلیسی در مقطع ارشد چه مدرک زبانی لازم است؟",
+            "a": "مدرک IELTS Academic با نمره ۶.۰ یا ۶.۵ (یا TOEFL iBT بین ۸۰ تا ۹۵) بدون نیاز به مدرک زبان آلمانی برای رشته‌های انگلیسی‌زبان کافی است."
+          },
+          {
+            "q": "شانس پذیرش پزشکی و دندانپزشکی در آلمان چگونه است؟",
+            "a": "رشته‌های پزشکی دارای سهمیه ۵٪ برای دانشجویان غیراروپایی و رقابت بسیار سنگین معدل (معدل آلمانی 1.0 تا 1.3 معادل ۱۹.۲ تا ۲۰ ایران)، مدرک زبان آلمانی C1 و گاهی آزمون TestAS هستند."
+          },
+          {
+            "q": "آیا در مقطع کارشناسی ارشد امکان بردن همزمان همسر وجود دارد؟",
+            "a": "بله، در صورت تامین تمکن مالی و مسکن مناسب، متقاضیان کارشناسی ارشد و دکتری می‌توانند برای ویزای پیوست همسر اقدام کنند و همسر اجازه کار تمام‌وقت در آلمان خواهد داشت."
+          }
+        ],
+        "cta_primary": "ارزیابی رایگان شانس پذیرش دانشگاه",
+        "cta_gpa": "محاسبه معدل آلمانی (فرمول باواریا)",
+        "cta_audit": "بازبینی تخصصی رزومه و SOP (€99)"
+      },
+      "visa-guide": {
+        "meta_title": "راهنمای کامل ویزای تحصیلی آلمان، حساب بلوکه (Sperrkonto) و ملده | سبک ژرمن",
+        "meta_desc": "راهنمای صفر تا صد ویزای ملی آلمان (تایپ D): تفاوت نرخ حساب بلوکه ۹۹۲ یورو و ۱,۰۹۱ یورو در ماه، بیمه درمانی دانشجویی (~۱۳۰ یورو)، فرم VIDEX، مصاحبه سفارت و مراحل Anmeldung پس از ورود.",
+        "meta_keywords": "ویزای تحصیلی آلمان, حساب بلوکه آلمان ۲۰۲۶, Sperrkonto 992 1091, فرم ویدکس سفارت آلمان, بیمه دانشجویی آلمان TK, ملده در آلمان Anmeldung",
+        "breadcrumb": "راهنمای ویزا، حساب بلوکه و استقرار در آلمان",
+        "eyebrow": "راهنمای رسمی کنسولی و مالی • NATIONAL D-VISA & SPERRKONTO 2026",
+        "title": "راهنمای جامع ویزای تحصیلی آلمان، حساب بلوکه (Sperrkonto) و مراحل پس از ورود",
+        "subtitle": "از افتتاح حساب مسدودشده (Sperrkonto) بر اساس آخرین بخشنامه وزارت خارجه آلمان و اخذ بیمه درمانی دولتی تا چیدمان پرونده سفارت، فرم VIDEX و ثبت آدرس شهری (Anmeldung) پس از پرواز به آلمان.",
+        "stats": [
+          {
+            "label": "حساب بلوکه دانشجوی دارای پذیرش",
+            "val": "۹۹۲ یورو/ماه (۱۱,۹۰۴ یورو/سال)"
+          },
+          {
+            "label": "حساب بلوکه کالج / زبان / متقاضی",
+            "val": "۱,۰۹۱ یورو/ماه (۱۳,۰۹۲ یورو/سال)"
+          },
+          {
+            "label": "بیمه درمانی دانشجویی دولتی",
+            "val": "حدود ۱۳۰ یورو در ماه"
+          },
+          {
+            "label": "تعرفه رسمی ویزای ملی (نوع D)",
+            "val": "۷۵ یورو (نقدی در سفارت)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "۱. قوانین رسمی حساب بلوکه (Sperrkonto) — تفاوت نرخ ۹۹۲ یورو و ۱,۰۹۱ یورو",
+            "body": "طبق قوانین وزارت امور خارجه آلمان (Auswärtiges Amt) و پورتال رسمی Make it in Germany (آخرین بروزرسانی: نوامبر ۲۰۲۶)، اثبات تمکن مالی (Finanzierungsnachweis) بر اساس پایه قانون BAföG به دو نرخ رسمی تقسیم می‌شود:",
+            "bullets": [
+              "نرخ اول — دانشجویان دارای پذیرش قطعی دانشگاه (Bachelor / Master با Zulassung): ماهانه ۹۹۲ یورو (معادل ۵,۹۵۲ یورو برای ۶ ماه یا ۱۱,۹۰۴ یورو برای ۱۲ ماه).",
+              "نرخ دوم — متقاضیان کالج (Studienkolleg)، ویزای فشرده زبان و متقاضیان جستجوی تحصیل (Studienbewerber): مشمول قانون +۱۰٪ سفارت بوده و ملزم به تامین ماهانه ۱,۰۹۱ یورو (معادل ۶,۵۴۶ یورو برای ۶ ماه یا ۱۳,۰۹۲ یورو برای ۱۲ ماه) هستند.",
+              "نرخ سوم — آوسبیلدونگ با حقوق (Salaried Ausbildung): ۰ یورو حساب بلوکه در صورتی که حقوق ناخالص ماهانه مندرج در قرارداد کارآموزی حد نصاب سفارت را پوشش دهد.",
+              "تمامی مبالغ حساب بلوکه در حساب شخصی خود متقاضی (در موسسات مورد تایید مانند Fintiba، Expatrio یا Coracle) افتتاح شده و پس از ورود به آلمان ماهانه به حساب جاری خودتان بازگردانده می‌شود."
+            ]
+          },
+          {
+            "title": "۲. بیمه درمانی دانشجویی، فرم VIDEX و مصاحبه سفارت آلمان",
+            "body": "پرونده ویزای ملی آلمان (تایپ D بلندمدت) در سفارت یا کارگزاری رسمی (Visametric / TLScontact) با حساسیت بالا بررسی می‌شود:",
+            "bullets": [
+              "بیمه درمانی دوگانه (Health Insurance): برای صدور ویزا هم به بیمه مسافرتی ورود (Incoming Insurance با پوشش ۳۰,۰۰۰ یورو برای ۹۰ روز اول) و هم به گواهی ثبت‌نام بیمه دانشجویی دولتی آلمان (مانند TK، DAK یا AOK با هزینه حدود ۱۳۰ یورو در ماه برای افراد زیر ۳۰ سال) نیاز دارید.",
+              "فرم دیجیتال VIDEX و انگیزه‌نامه سفارتی: تکمیل دقیق فرم آنلاین VIDEX بدون مغایرت با تاریخ‌های رزومه و نگارش انگیزه‌نامه (SOP) که هدف تحصیلی و برنامه شغلی شما را شفاف توضیح دهد.",
+              "آمادگی مصاحبه کنسولی: آفیسر سفارت سوالات کلیدی درباره دلیل انتخاب شهر و دانشگاه، نام واحدهای درسی ترم اول، نحوه تامین مالی و برنامه پس از فارغ‌التحصیلی را به زبان انگلیسی یا آلمانی می‌پرسد."
+            ]
+          },
+          {
+            "title": "۳. چهار اقدام حیاتی در ۲ هفته اول پس از ورود به خاک آلمان",
+            "body": "پس از دریافت ویزا و پرواز به آلمان، برای فعال‌سازی دریافت ماهانه پول از حساب بلوکه و تبدیل ویزا به کارت اقامت باید این مراحل را انجام دهید:",
+            "bullets": [
+              "۱) ثبت آدرس محل سکونت در شهرداری (Anmeldung beim Bürgeramt): دریافت برگه Meldebescheinigung با ارائه قرارداد اجاره خوابگاه یا آپارتمان (Wohnungsgeberbestätigung).",
+              "۲) دریافت شماره مالیاتی (Steuer-ID) و افتتاح حساب بانکی جاری (Girokonto): افتتاح حساب در بانک‌های آلمان برای اتصال به حساب بلوکه Fintiba/Expatrio.",
+              "۳) فعال‌سازی نهایی بیمه سلامت و ثبت‌نام قطعی دانشگاه (Immatrikulation): دریافت کارت دانشجویی و بلیط Semesterticket.",
+              "۴) مراجعه به اداره مهاجرت (Ausländerbehörde): تبدیل ویزای اولیه پاسپورت به کارت اقامت الکترونیکی (eAT / Aufenthaltstitel)."
+            ]
+          }
+        ],
+        "howto_title": "مراحل گام‌به‌گام اخذ ویزای تحصیلی آلمان",
+        "howto_steps": [
+          {
+            "name": "دریافت نامه پذیرش (Zulassung) یا قرارداد آوسبیلدونگ",
+            "text": "اخذ نامه رسمی پذیرش دانشگاه/کالج و یا قرارداد امضاشده Ausbildungsvertrag به همراه تاییدیه ZAV."
+          },
+          {
+            "name": "افتتاح حساب بلوکه (Sperrkonto) و واریز وجه",
+            "text": "افتتاح حساب در Fintiba یا Expatrio و دریافت تاییدیه مسدودسازی رسمی (۱۱,۹۰۴ یورو برای دانشگاه یا ۱۳,۰۹۲ یورو برای کالج/زبان)."
+          },
+          {
+            "name": "صدور بیمه سلامت دولتی و بیمه مسافرتی (Bundle)",
+            "text": "دریافت گواهی بیمه TK/DAK/AOK به همراه بیمه Incoming مخصوص روزهای اول ورود."
+          },
+          {
+            "name": "تکمیل فرم VIDEX، چیدمان مدارک و حضور در سفارت",
+            "text": "آماده‌سازی اصل و دو سری کپی A4 مدارک طبق چک‌لیست سفارت، پرداخت ۷۵ یورو و انجام مصاحبه."
+          },
+          {
+            "name": "دریافت ویزا، پرواز به آلمان و انجام Anmeldung",
+            "text": "الصاق ویزای تایپ D در گذرنامه، ورود به آلمان، ثبت آدرس شهری و فعال‌سازی پرداخت ماهانه حساب بلوکه."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "چرا مبلغ حساب بلوکه کالج و ویزای زبان ۱,۰۹۱ یورو در ماه است ولی دانشگاه ۹۹۲ یورو؟",
+            "a": "طبق قانون وزارت خارجه آلمان، پایه تمکن مالی دانشجویی معادل حداکثر نرخ BAföG یعنی ۹۹۲ یورو در ماه است، اما برای متقاضیان کالج، ویزای زبان و Studienbewerber ده درصد بیشتر (+۱۰٪) یعنی ۱,۰۹۱ یورو در ماه الزام شده است."
+          },
+          {
+            "q": "آیا به جای حساب بلوکه می‌توان از تعهدنامه مالی رسمی (Verpflichtungserklärung) استفاده کرد؟",
+            "a": "بله، اگر فردی مقیم آلمان با درآمد و اعتبار مالی کافی در اداره مهاجرت شهر خود برگه رسمی Verpflichtungserklärung با ذکر هدف تحصیل برای شما صادر کند، جایگزین حساب بلوکه می‌شود."
+          },
+          {
+            "q": "مدت زمان صدور ویزای تحصیلی آلمان چقدر است؟",
+            "a": "پس از روز مصاحبه و تحویل مدارک کامل در سفارت یا کارگزاری، بررسی پرونده در اداره مهاجرت شهر مقصد معمولاً بین ۴ تا ۸ هفته کاری زمان می‌برد."
+          },
+          {
+            "q": "آیا پول حساب بلوکه قابل برداشت یک‌جا در آلمان است؟",
+            "a": "خیر، هدف حساب مسدودشده این است که هر ماه دقیقاً ۱/۱۲ مبلغ (۹۹۲ یورو یا ۱,۰۹۱ یورو) برای پوشش هزینه اجاره و زندگی به حساب جاری شما در آلمان واریز شود."
+          }
+        ],
+        "cta_primary": "محاسبه دقیق هزینه‌ها در ماشین‌حساب حساب بلوکه",
+        "cta_gpa": "دانلود رایگان چک‌لیست ۹ بندی سفارت",
+        "cta_audit": "مشاوره استراتژی ویزا ۱ به ۱ (€59)"
+      }
     }
   },
   "de": {
@@ -1115,7 +1527,13 @@ window.SABKE_I18N = {
       "faq": "FAQ",
       "contact": "Kontakt & Beratung",
       "cta_book": "Beratung buchen",
-      "gpa_tool": "Notenrechner (Bavarian)"
+      "gpa_tool": "Notenrechner (Bavarian)",
+      "home": "Startseite",
+      "studienkolleg": "Studienkolleg",
+      "ausbildung": "Duale Ausbildung",
+      "university_study": "Hochschulstudium",
+      "visa_guide": "Visum & Sperrkonto",
+      "transparency": "Transparenz"
     },
     "hero": {
       "kicker": "Offizielle Bildungs- & Migrationsberatung in Berlin, Teheran & Baku",
@@ -1264,7 +1682,8 @@ window.SABKE_I18N = {
           "m4_val": "Berlin, München, Hamburg, Köln",
           "image": "/assets/images/boarding-school.jpg"
         }
-      ]
+      ],
+      "read_full_guide": "Vollständigen Leitfaden lesen →"
     },
     "services": {
       "eyebrow": "End-to-End Visa & Settlement Services",
@@ -2169,6 +2588,411 @@ window.SABKE_I18N = {
           "a": "Zulassungsfreie Studiengänge (NC-frei), Fachhochschulen (HAW) oder eine vergütete duale Ausbildung bieten sehr gute Perspektiven."
         }
       ]
+    },
+    "pathway_pages": {
+      "studienkolleg": {
+        "meta_title": "Studienkolleg in Deutschland (M-, T-, W-, G-Kurs, Aufnahmetest & FSP) | Sabke German",
+        "meta_desc": "Umfassender Leitfaden zum Studienkolleg in Deutschland: Fachkurse (M-Kurs, T-Kurs, W-Kurs, G-Kurs), Aufnahmeprüfung, Feststellungsprüfung (FSP), staatliche vs. private Kollegs und Sperrkonto (1.091 €/Monat).",
+        "meta_keywords": "Studienkolleg Deutschland, M-Kurs Medizin, T-Kurs Technik, W-Kurs Wirtschaft, Aufnahmeprüfung Studienkolleg, Feststellungsprüfung FSP",
+        "breadcrumb": "Studienkolleg (M / T / W / G-Kurs)",
+        "eyebrow": "LEITFADEN STUDIENKOLLEG • M-, T-, W-, G-KURS & FSP",
+        "title": "Studienkolleg in Deutschland — Der offizielle Weg vom 12-jährigen Schulabschluss zum deutschen Studium",
+        "subtitle": "Internationale Bewerber mit einem 12-jährigen Schulabschluss (indirekte Hochschulzugangsberechtigung laut Anabin) absolvieren in Deutschland ein zweisemestriges Studienkolleg und schließen dieses mit der Feststellungsprüfung (FSP) ab.",
+        "stats": [
+          {
+            "label": "Dauer des Kollegs",
+            "val": "2 Semester (1 Studienjahr)"
+          },
+          {
+            "label": "Sprachvoraussetzung",
+            "val": "Deutsch B1 oder B2"
+          },
+          {
+            "label": "Staatliche Gebühren",
+            "val": "0 € Studiengebühr (~300 € Semesterbeitrag)"
+          },
+          {
+            "label": "Sperrkonto-Richtwert",
+            "val": "1.091 €/Monat (13.092 €/Jahr)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Fachkurse am Studienkolleg: M-Kurs, T-Kurs, W-Kurs & G-Kurs",
+            "body": "Je nach gewünschtem späteren Studiengang besuchen Sie am Studienkolleg einen spezialisierten Fachkurs:",
+            "bullets": [
+              "M-Kurs (Medizin, Zahnmedizin, Pharmazie, Biologie): Schwerpunkte Deutsch, Biologie, Chemie, Physik und Mathematik.",
+              "T-Kurs (Ingenieurwissenschaften, Informatik, Mathematik, Naturwissenschaften): Schwerpunkte Deutsch, Mathematik, Physik, Chemie und Informatik.",
+              "W-Kurs (Wirtschaftswissenschaften, BWL, VWL, Sozialwissenschaften): Schwerpunkte Deutsch, Mathematik, Volkswirtschaftslehre/BWL und Englisch.",
+              "G-Kurs / S-Kurs (Geisteswissenschaften, Jura, Germanistik, Kunst): Schwerpunkte Deutsch, Geschichte, deutsche Literatur und Sozialkunde."
+            ]
+          },
+          {
+            "title": "2. Aufnahmeprüfung (Aufnahmetest) & Feststellungsprüfung (FSP)",
+            "body": "Der Zugang zu staatlichen Studienkollegs erfolgt über eine bedingte Hochschulzulassung und das Bestehen der Aufnahmeprüfung vor Ort in Deutschland.",
+            "bullets": [
+              "Aufnahmeprüfung: Prüft Deutschkenntnisse (meist C-Test auf B1+/B2-Niveau) sowie Mathematik (für T- und W-Kurs) oder Naturwissenschaften.",
+              "Feststellungsprüfung (FSP): Staatliche Abschlussprüfung nach zwei Semestern. Die Gesamtnote aus Heimatzeugnis und FSP-Note gilt als offizielle Hochschulzugangsberechtigung in ganz Deutschland.",
+              "Externe FSP: Möglichkeit zur Ablegung der staatlichen FSP nach gezielter Vorbereitung an einem anerkannten privaten Studienkolleg."
+            ]
+          },
+          {
+            "title": "3. Staatliche vs. staatlich anerkannte private Studienkollegs",
+            "body": "Während staatliche Studienkollegs gebührenfrei sind (lediglich ca. 200–350 € Semesterbeitrag inkl. Semesterticket), bieten anerkannte private Studienkollegs oft garantierte Kursplätze ohne strengen Aufnahmetest gegen Studiengebühren (ca. 4.500–8.500 €).",
+            "bullets": [
+              "Staatliche Studienkollegs: Gebührenfrei, jedoch hohe Konkurrenz beim Aufnahmetest (solides B2-Niveau dringend empfohlen).",
+              "Private Studienkollegs: Planbarer Studienstart bereits ab B1-Niveau mit bundesweit anerkanntem FSP-Abschluss (bei staatlicher Anerkennung).",
+              "Finanzierungsnachweis (Sperrkonto): Für Studienkolleg-Bewerber gilt der offizielle Satz von 1.091 €/Monat (13.092 €/Jahr)."
+            ]
+          }
+        ],
+        "howto_title": "In 5 Schritten zum Studienkolleg in Deutschland",
+        "howto_steps": [
+          {
+            "name": "Deutschzertifikat B1 oder B2 erwerben",
+            "text": "Offizielles Zertifikat (Goethe, telc oder ÖSD) auf B1- oder B2-Niveau ablegen."
+          },
+          {
+            "name": "Zeugnisübersetzung & Uni-Assist VPD-Antrag",
+            "text": "Beglaubigte Übersetzung des Schulabschlusses und Einreichung über Uni-Assist bzw. Hochschulportale."
+          },
+          {
+            "name": "Einladung zur Aufnahmeprüfung erhalten",
+            "text": "Erhalt der bedingten Zulassung inkl. offizieller Einladung zum Aufnahmetest."
+          },
+          {
+            "name": "Sperrkonto (1.091 €/Monat) & Visumantrag",
+            "text": "Einzahlung von 13.092 € auf ein Fintiba/Expatrio-Sperrkonto, Krankenversicherung und Botschaftstermin."
+          },
+          {
+            "name": "Einreise, Aufnahmetest & Studienbeginn",
+            "text": "Teilnahme am Aufnahmetest in Deutschland, Immatrikulation am Studienkolleg und Vorbereitung auf die FSP."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Welches Sprachniveau benötige ich für das Studienkolleg?",
+            "a": "Mindestens ein anerkanntes B1-Zertifikat für die Bewerbung; für das Bestehen der Aufnahmeprüfung an staatlichen Kollegs empfehlen wir dringend B2."
+          },
+          {
+            "q": "Wie hoch ist das Sperrkonto für das Studienkolleg-Visum?",
+            "a": "Gemäß Auswärtigem Amt gilt für Studienkollegiaten und Studienbewerber der Satz von 1.091 €/Monat (6.546 € für 6 Monate bzw. 13.092 € für 12 Monate)."
+          },
+          {
+            "q": "Darf man während des Studienkollegs nebenbei arbeiten?",
+            "a": "Ja, nach dem aktuellen Fachkräfteeinwanderungsgesetz dürfen auch Teilnehmende an studienvorbereitenden Maßnahmen bis zu 20 Stunden pro Woche arbeiten."
+          },
+          {
+            "q": "Was passiert, wenn ich den Aufnahmetest nicht beim ersten Mal bestehe?",
+            "a": "Wir bewerben Sie parallel an mehreren Studienkollegs, sodass Sie mehrere Prüfungstermine wahrnehmen oder einen Vorbereitungskurs bis zum Folgesemester besuchen können."
+          }
+        ],
+        "cta_primary": "Kostenlosen 4-Schritte-Eignungscheck starten",
+        "cta_gpa": "Deutsche Note berechnen (Bayerische Formel)",
+        "cta_audit": "Dokumenten- & Eignungscheck buchen (€29)"
+      },
+      "ausbildung": {
+        "meta_title": "Duale Ausbildung in Deutschland (Pflege, IT, Technik & Gehalt) | Sabke German",
+        "meta_desc": "Kompletter Leitfaden zur vergüteten dualen Ausbildung in Deutschland: Pflege, Fachinformatiker (IT), Mechatronik, Hotellerie, monatliche Ausbildungsvergütung (1.050–1.400 €) und Visum ohne Sperrkonto.",
+        "meta_keywords": "Duale Ausbildung Deutschland, Ausbildung Pflege, Fachinformatiker Ausbildung, Ausbildungsvergütung, Visum Ausbildung ohne Sperrkonto",
+        "breadcrumb": "Duale Ausbildung (Vergütete Berufsausbildung)",
+        "eyebrow": "PRAXIS & GEHALT AB TAG EINS • DUALE AUSBILDUNG IN DEUTSCHLAND",
+        "title": "Duale Ausbildung in Deutschland — Berufsabschluss mit monatlicher Vergütung ab dem ersten Tag",
+        "subtitle": "Das deutsche System der dualen Berufsausbildung verbindet bezahlte Praxis im Ausbildungsbetrieb mit theoretischem Unterricht an der Berufsschule. Auszubildende erhalten ab dem ersten Monat ca. 1.050 € bis 1.400 € brutto und benötigen bei ausreichender Vergütung kein Sperrkonto.",
+        "stats": [
+          {
+            "label": "Monatliche Vergütung",
+            "val": "1.050 € – 1.420 € brutto/Monat"
+          },
+          {
+            "label": "Sperrkonto-Pflicht",
+            "val": "0 € (wenn Gehalt Botschaftsrichtwert deckt)"
+          },
+          {
+            "label": "Sprachniveau",
+            "val": "Deutsch B1 oder B2"
+          },
+          {
+            "label": "Ausbildungsdauer",
+            "val": "2,5 bis 3,5 Jahre"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Gefragte Ausbildungsberufe für internationale Bewerber",
+            "body": "Deutsche Kliniken, IT-Unternehmen, Industriebetriebe und Hotels suchen aktiv nach motivierten Auszubildenden aus dem Ausland:",
+            "bullets": [
+              "Pflegefachmann / Pflegefachfrau & Medizinische Fachangestellte (MFA/ZFA): ca. 1.250 € – 1.400 € brutto im 1. Lehrjahr, exzellente Übernahmegarantie nach Abschluss.",
+              "Fachinformatiker (Systemintegration / Anwendungsentwicklung): ca. 1.100 € – 1.350 € brutto monatlich in deutschen Technologieunternehmen.",
+              "Mechatroniker, Elektroniker & Industriemechaniker: ca. 1.100 € – 1.380 € brutto in Industrie- und Handwerksbetrieben.",
+              "Hotelfachleute, Gastronomie & Logistik: ca. 1.000 € – 1.200 € brutto, oft bereits mit solidem B1-Zertifikat zugänglich."
+            ]
+          },
+          {
+            "title": "2. Ausbildungsvergütung, Sozialversicherung & Befreiung vom Sperrkonto",
+            "body": "Da Sie während der Ausbildung ein festes monatliches Einkommen beziehen, dient Ihr unterschriebener Ausbildungsvertrag als Finanzierungsnachweis bei der Botschaft.",
+            "bullets": [
+              "Kein Sperrkonto (0 €): Erreicht Ihre vertragliche Bruttovergütung den von der Botschaft geforderten Mindestbetrag für Auszubildende, entfällt das 11.904 € Sperrkonto vollständig.",
+              "Volle Sozialversicherung: Kranken-, Pflege-, Renten- und Arbeitslosenversicherung sind direkt über den Arbeitgeber abgedeckt.",
+              "Mindestens 24 bis 30 bezahlte Urlaubstage pro Jahr gemäß Tarif- bzw. Ausbildungsvertrag."
+            ]
+          },
+          {
+            "title": "3. Voraussetzungen & Vorabzustimmung der Bundesagentur für Arbeit (ZAV)",
+            "body": "Für ein erfolgreiches Ausbildungsvisum (§ 16a AufenthG) müssen formale und sprachliche Kriterien erfüllt sein:",
+            "bullets": [
+              "Schulabschluss: Mindestens 12-jähriger Schulabschluss (bei vorhandenem Studienabschluss ist ein schlüssiges Motivationsschreiben für die Botschaft entscheidend).",
+              "Sprachzertifikat: Deutsch B2 (Goethe, telc, ÖSD) für Pflege und IT; Deutsch B1 für ausgewählte technische und gastronomische Berufe.",
+              "ZAV-Vorabzustimmung: Der deutsche Ausbildungsbetrieb beantragt vor Ihrem Visumtermin die Zustimmung der Bundesagentur für Arbeit."
+            ]
+          }
+        ],
+        "howto_title": "In 5 Schritten zum Ausbildungsvertrag & Visum",
+        "howto_steps": [
+          {
+            "name": "Deutschzertifikat B1/B2 abschließen",
+            "text": "Sprachprüfung bestehen und fachsprachliche Kommunikation für Vorstellungsgespräche trainieren."
+          },
+          {
+            "name": "Deutsche Bewerbungsmappe erstellen",
+            "text": "Tabellarischer Lebenslauf, individuelles Anschreiben und beglaubigte Zeugnisübersetzungen vorbereiten."
+          },
+          {
+            "name": "Online-Interviews & Ausbildungsvertrag",
+            "text": "Interview-Training mit unserem Berliner Team, Vorstellungsgespräche mit Arbeitgebern und Vertragsunterzeichnung."
+          },
+          {
+            "name": "IHK-/HWK-Eintragung & ZAV-Vorabzustimmung",
+            "text": "Registrierung des Vertrags bei der Kammer und Einholung der ZAV-Vorabzustimmung durch den Betrieb."
+          },
+          {
+            "name": "Visumerteilung & Ausbildungsstart in Deutschland",
+            "text": "Botschaftstermin wahrnehmen, D-Visum erhalten und zum Ausbildungsbeginn (meist August/September) einreisen."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Brauche ich für eine duale Ausbildung ein Sperrkonto?",
+            "a": "Nein, sofern die monatliche Bruttovergütung in Ihrem Ausbildungsvertrag den aktuellen Mindestrichtwert der deutschen Botschaft erreicht."
+          },
+          {
+            "q": "Wann beginnt das Ausbildungsjahr in Deutschland?",
+            "a": "Der klassische Ausbildungsstart ist der 1. August oder 1. September. In der Pflege gibt es zusätzlich Starts zum 1. April und 1. Oktober."
+          },
+          {
+            "q": "Kann ich mich auch mit einem Bachelorabschluss für eine Ausbildung bewerben?",
+            "a": "Ja, das ist rechtlich möglich. Wichtig ist eine überzeugende schriftliche Begründung im Motivationsschreiben, warum die praxisnahe Ausbildung in Deutschland Ihr nächster Karriereschritt ist."
+          },
+          {
+            "q": "Wie geht es nach dem Ende der Ausbildung weiter?",
+            "a": "Nach bestandener Abschlussprüfung werden die meisten Auszubildenden direkt übernommen und erhalten eine Aufenthaltserlaubnis als Fachkraft (§ 18a AufenthG)."
+          }
+        ],
+        "cta_primary": "Eignung für Duale Ausbildung prüfen",
+        "cta_gpa": "Zum Finanzierungs- & Sperrkonto-Rechner",
+        "cta_audit": "1:1-Strategieberatung buchen (€59)"
+      },
+      "university-study": {
+        "meta_title": "Studium in Deutschland (Bachelor, Master, Medizin/NC & Uni-Assist) | Sabke German",
+        "meta_desc": "Leitfaden zum Direktstudium an deutschen Universitäten und Hochschulen: Bachelor, Master (Englisch & Deutsch), Numerus Clausus (NC) für Medizin, Uni-Assist VPD und Sperrkonto (992 €/Monat).",
+        "meta_keywords": "Studium in Deutschland, Master in Deutschland Englisch, Bachelor Deutschland, Numerus Clausus Medizin, Uni-Assist VPD, TU9 Universitäten",
+        "breadcrumb": "Hochschulstudium (Bachelor, Master & Medizin)",
+        "eyebrow": "GEBÜHRENFREIE STAATLICHE HOCHSCHULEN • BACHELOR, MASTER & NC",
+        "title": "Studium an deutschen Universitäten — Direktzulassung für Bachelor, Master & NC-Studiengänge",
+        "subtitle": "Staatliche deutsche Universitäten (darunter die renommierten TU9-Hochschulen) erheben in fast allen Bundesländern keine Studiengebühren und bieten hunderte deutsch- und englischsprachige Bachelor- und Masterprogramme.",
+        "stats": [
+          {
+            "label": "Studiengebühren (staatlich)",
+            "val": "0 € (nur ~300 € Semesterbeitrag)"
+          },
+          {
+            "label": "Sperrkonto mit Zulassung",
+            "val": "992 €/Monat (11.904 €/Jahr)"
+          },
+          {
+            "label": "Werkstudenten-Regelung",
+            "val": "20 Std./Woche (140 volle Tage/Jahr)"
+          },
+          {
+            "label": "Jobsuche nach Abschluss",
+            "val": "18 Monate Aufenthaltstitel zur Arbeitsplatzsuche"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Direktzulassung zum Bachelor- und Masterstudium",
+            "body": "Ob Sie direkt an einer deutschen Universität starten können, richtet sich nach Ihrem Vorabschluss in der Anabin-Datenbank:",
+            "bullets": [
+              "Direktes Bachelorstudium: Möglich mit direkter Hochschulzugangsberechtigung (HZB), z. B. nach bestandener FSP am Studienkolleg oder nach mindestens 1 erfolgreichen Studienjahr an einer Anabin-H+-Universität, kombiniert mit Deutsch C1 (TestDaF/DSH-2) oder IELTS 6.5+ (für englischsprachige Studiengänge).",
+              "Masterstudium: Setzt einen anerkannten Bachelorabschluss einer H+-Hochschule, passende ECTS-Fachmodule sowie IELTS 6.5+ / TOEFL 90+ (Englisch) oder Deutsch C1 voraus.",
+              "Sperrkonto für zugelassene Studierende: Mit offiziellem Zulassungsbescheid beträgt der Sperrkonto-Satz 992 €/Monat (11.904 €/Jahr)."
+            ]
+          },
+          {
+            "title": "2. Numerus Clausus (NC) vs. zulassungsfreie Studiengänge (NC-frei)",
+            "body": "Bei der strategischen Hochschulauswahl kombinieren wir zielgerichtet NC-Studiengänge und zulassungsfreie Programme:",
+            "bullets": [
+              "Zulassungsbeschränkte Studiengänge (NC): Medizin, Zahnmedizin, Pharmazie, Psychologie sowie stark nachgefragte Masterprogramme wählen nach deutscher Durchschnittsnote (oft 1.0–1.5 für Medizin bzw. ≤ 2.5 für Master) und Auswahltests (z. B. TestAS) aus.",
+              "Zulassungsfreie Studiengänge (NC-frei): Viele MINT- und Ingenieurstudiengänge garantieren einen Studienplatz, sobald alle formalen und sprachlichen Voraussetzungen fristgerecht erfüllt sind."
+            ]
+          },
+          {
+            "title": "3. Uni-Assist, Vorprüfungsdokumentation (VPD) & Bewerbungsfristen",
+            "body": "Über 170 deutsche Hochschulen nutzen Uni-Assist e.V. zur formalen Vorprüfung internationaler Bewerbungen:",
+            "bullets": [
+              "VPD (Vorprüfungsdokumentation): Offizielles Zertifikat von Uni-Assist, das Ihre Hochschulzugangsberechtigung und Ihre nach der Bayerischen Formel umgerechnete deutsche Note bestätigt.",
+              "Prüfgebühren bei Uni-Assist: 75 € für den ersten Studienwunsch pro Semester, 30 € für jede weitere Hochschule.",
+              "Bewerbungsfristen: In der Regel 15. Juli für das Wintersemester (bei internationalen Masterprogrammen oft schon März bis Mai) und 15. Januar für das Sommersemester."
+            ]
+          }
+        ],
+        "howto_title": "In 5 Schritten zum Studienplatz an einer deutschen Universität",
+        "howto_steps": [
+          {
+            "name": "Anabin-H+-Status & deutsche Note prüfen",
+            "text": "Anerkennung Ihrer Hochschule in Anabin verifizieren und den Notenschnitt nach der Bayerischen Formel umrechnen."
+          },
+          {
+            "name": "Hochschul-Shortlist & Motivationsschreiben",
+            "text": "Bis zu 6 passende Studiengänge auswählen und Lebenslauf sowie Motivationsschreiben nach deutschem Standard verfassen."
+          },
+          {
+            "name": "Uni-Assist VPD & Portalbewerbung einreichen",
+            "text": "Beglaubigte Dokumente fristgerecht bei Uni-Assist und in den hochschuleigenen Bewerbungsportalen hochladen."
+          },
+          {
+            "name": "Offiziellen Zulassungsbescheid erhalten",
+            "text": "Studienplatzangebot annehmen und Immatrikulationsunterlagen vorbereiten."
+          },
+          {
+            "name": "Sperrkonto (992 €/Monat), Krankenversicherung & Visum",
+            "text": "11.904 € auf das Sperrkonto einzahlen, gesetzliche Krankenversicherung (TK/DAK) abschließen und das Studienvisum beantragen."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Sind staatliche Universitäten in Deutschland wirklich gebührenfrei?",
+            "a": "Ja, in 14 von 16 Bundesländern zahlen auch internationale Studierende 0 € Studiengebühren (lediglich ca. 200–350 € Semesterbeitrag inkl. ÖPNV-Ticket). Ausnahmen gelten in Baden-Württemberg und an einzelnen Hochschulen wie der TU München."
+          },
+          {
+            "q": "Kann ich meinen Master komplett auf Englisch studieren?",
+            "a": "Ja, es gibt über 1.800 englischsprachige Masterprogramme an deutschen Universitäten, für die ein IELTS- (6.0–6.5+) oder TOEFL-Zertifikat ohne Deutschkenntnisse ausreicht."
+          },
+          {
+            "q": "Wie stehen die Chancen auf einen Medizinstudienplatz?",
+            "a": "Für Nicht-EU-Bewerber sind ca. 5 % der Medizinstudienplätze reserviert. Voraussetzung sind ein exzellenter Notenschnitt (1.0–1.3 auf der deutschen Skala), Deutsch C1 und häufig ein sehr gutes TestAS-Ergebnis."
+          },
+          {
+            "q": "Ist ein Ehegattennachzug während des Masterstudiums möglich?",
+            "a": "Ja, bei ausreichendem Wohnraum und gesichertem Lebensunterhalt können Ehepartner ein Visum zum Familiennachzug erhalten und in Deutschland uneingeschränkt arbeiten."
+          }
+        ],
+        "cta_primary": "Kostenlosen 4-Schritte-Studien-Check starten",
+        "cta_gpa": "Zum deutschen Notenrechner (Bayerische Formel)",
+        "cta_audit": "Lebenslauf- & Motivationsschreiben-Check (€99)"
+      },
+      "visa-guide": {
+        "meta_title": "Deutsches Studentenvisum, Sperrkonto (992 € / 1.091 €) & Anmeldung | Sabke German",
+        "meta_desc": "Schritt-für-Schritt-Leitfaden zum nationalen deutschen Studienvisum (Typ D): Offizielle Sperrkonto-Sätze 2026 (992 €/Monat mit Zulassung vs. 1.091 €/Monat für Studienbewerber/Studienkolleg), Krankenversicherung (~130 €), Botschaftsinterview & Anmeldung.",
+        "meta_keywords": "Studentenvisum Deutschland, Sperrkonto 2026 992 1091, Visum Studienbewerber, Krankenversicherung Studenten TK, Anmeldung Bürgeramt Aufenthaltstitel",
+        "breadcrumb": "Visum-Leitfaden & Sperrkonto (2026)",
+        "eyebrow": "OFFIZIELLER VISUM- & FINANZIERUNGSLEITFADEN • STAND NOVEMBER 2026",
+        "title": "Deutsches Studienvisum & Sperrkonto-Leitfaden — Vom Botschaftstermin bis zum Aufenthaltstitel",
+        "subtitle": "Alle aktuellen Vorgaben des Auswärtigen Amts und von Make it in Germany zum Finanzierungsnachweis (992 €/Monat vs. 1.091 €/Monat), zur studentischen Krankenversicherung, zum VIDEX-Antrag und zu den Behördengängen nach der Ankunft.",
+        "stats": [
+          {
+            "label": "Sperrkonto (mit Zulassung)",
+            "val": "992 €/Monat (11.904 €/Jahr)"
+          },
+          {
+            "label": "Sperrkonto (Studienkolleg/Bewerber)",
+            "val": "1.091 €/Monat (13.092 €/Jahr)"
+          },
+          {
+            "label": "Studentische Krankenversicherung",
+            "val": "ca. 130 €/Monat (gesetzlich)"
+          },
+          {
+            "label": "Botschaftsgebühr (D-Visum)",
+            "val": "75 € (einmalige Antragsgebühr)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Offizielle Sperrkonto-Sätze: 992 €/Monat vs. 1.091 €/Monat",
+            "body": "Für das nationale Visum zu Studienzwecken verlangen die deutschen Auslandsvertretungen einen gesicherten Finanzierungsnachweis (orientiert am aktuellen BAföG-Höchstsatz). Dabei gilt eine wichtige gesetzliche Unterscheidung:",
+            "bullets": [
+              "Zugelassene Hochschulstudierende (Bachelor / Master mit Zulassungsbescheid): 992 €/Monat (5.952 € für 6 Monate / 11.904 € für 12 Monate).",
+              "Studienbewerber, Studienkolleg & Intensivsprachkurse: Hier schreiben die Visastellen einen um 10 % erhöhten Satz von 1.091 €/Monat vor (6.546 € für 6 Monate / 13.092 € für 12 Monate).",
+              "Vergütete Duale Ausbildung: 0 € Sperrkonto erforderlich, sofern das monatliche Ausbildungsgehalt im Vertrag den Mindestrichtwert der Botschaft abdeckt.",
+              "Das Guthaben wird auf Ihrem persönlichen Sperrkonto (z. B. bei Fintiba, Expatrio oder Coracle) hinterlegt und nach Ihrer Einreise in 12 gleichen Monatsraten auf Ihr deutsches Girokonto ausgezahlt."
+            ]
+          },
+          {
+            "title": "2. Studentische Krankenversicherung, VIDEX & Botschaftsinterview",
+            "body": "Ein vollständiges Visumdossier verhindert Rückfragen und Nachforderungen der Ausländerbehörde:",
+            "bullets": [
+              "Kombiniertes Versicherungspaket: Für die Visumerteilung benötigen Sie sowohl eine Reisekrankenversicherung für die Einreise (Incoming-Versicherung für die ersten 90 Tage) als auch die Mitgliedsbescheinigung einer deutschen gesetzlichen Krankenkasse (TK, DAK, AOK — ca. 130 €/Monat für Studierende unter 30 Jahren).",
+              "VIDEX-Formular & lückenloser Lebenslauf: Alle Zeitangaben im elektronischen VIDEX-Antrag müssen exakt mit Ihren Zeugnissen und Ihrem Motivationsschreiben übereinstimmen.",
+              "Vorbereitung auf das Konsularinterview: Im Gespräch prüft die Botschaft Ihre Studienmotivation, Kenntnisse über Studienort und Studieninhalte sowie die Plausibilität Ihrer Finanzierung."
+            ]
+          },
+          {
+            "title": "3. Die ersten 14 Tage in Deutschland: Anmeldung, Girokonto & Aufenthaltstitel",
+            "body": "Nach Ihrer Landung in Deutschland stehen vier behördliche Schritte an, bei denen unser Berliner Team Sie unterstützt:",
+            "bullets": [
+              "1) Wohnsitzanmeldung beim Bürgeramt (Anmeldung): Mit Mietvertrag und Wohnungsgeberbestätigung erhalten Sie Ihre Meldebescheinigung.",
+              "2) Deutsches Girokonto eröffnen & Sperrkonto aktivieren: Verknüpfung Ihres deutschen IBAN-Kontos mit Fintiba/Expatrio zur Freigabe der monatlichen Auszahlungen.",
+              "3) Finale Immatrikulation & Krankenkassen-Aktivierung: Einreichung der Versicherungsnummer (M10-Meldung) bei der Hochschule.",
+              "4) Aufenthaltstitel bei der Ausländerbehörde beantragen: Umwandlung des Einreisevisums in den elektronischen Aufenthaltstitel (eAT nach § 16b AufenthG)."
+            ]
+          }
+        ],
+        "howto_title": "In 5 Schritten zum deutschen Studienvisum (Typ D)",
+        "howto_steps": [
+          {
+            "name": "Zulassungsbescheid oder Einladung sichern",
+            "text": "Offizielle Hochschulzulassung, Studienkolleg-Einladung oder Ausbildungsvertrag erhalten."
+          },
+          {
+            "name": "Sperrkonto eröffnen & Betrag überweisen",
+            "text": "Konto bei Fintiba oder Expatrio eröffnen und die offizielle Sperrbestätigung (11.904 € bzw. 13.092 €) herunterladen."
+          },
+          {
+            "name": "Studentische & Incoming-Krankenversicherung abschließen",
+            "text": "Gesetzliche Krankenversicherung (TK/DAK/AOK) plus Reisekrankenversicherung für den Visumantrag buchen."
+          },
+          {
+            "name": "VIDEX ausfüllen & Botschaftstermin wahrnehmen",
+            "text": "Antragsmappe in zweifacher Ausfertigung sortieren, 75 € Visumgebühr bereithalten und das Interview absolvieren."
+          },
+          {
+            "name": "Einreise, Anmeldung & Ausenthaltstitel",
+            "text": "Nach Deutschland fliegen, Wohnsitz beim Bürgeramt anmelden und das Sperrkonto für die monatliche Auszahlung freischalten."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Warum benötigen Studienkolleg-Bewerber 1.091 €/Monat statt 992 €/Monat?",
+            "a": "Für direkte Studierende gilt der reguläre BAföG-Satz von 992 €/Monat. Für Studienbewerber ohne finale Vollzulassung, Studienkollegiaten und Sprachkursteilnehmer verlangen die deutschen Auslandsvertretungen 10 % mehr (1.091 €/Monat)."
+          },
+          {
+            "q": "Kann eine Verpflichtungserklärung das Sperrkonto ersetzen?",
+            "a": "Ja, wenn eine in Deutschland lebende Person mit ausreichender Bonität bei der zuständigen Ausländerbehörde eine offizielle Verpflichtungserklärung (§ 68 AufenthG) für Ihr Studium abgibt."
+          },
+          {
+            "q": "Wie lange dauert die Bearbeitung des Studienvisums?",
+            "a": "Ab dem Termin bei der Botschaft bzw. beim Dienstleister (Visametric/TLScontact) dauert die Bearbeitung in der Regel 4 bis 8 Wochen."
+          },
+          {
+            "q": "Kann ich das Geld auf dem Sperrkonto nach der Ankunft auf einmal abheben?",
+            "a": "Nein, das Sperrkonto gibt gesetzlich festgelegt jeden Monat genau 1/12 des Jahresbetrags (992 € bzw. 1.091 €) auf Ihr deutsches Girokonto frei."
+          }
+        ],
+        "cta_primary": "Sperrkonto-Betrag jetzt im Rechner prüfen",
+        "cta_gpa": "Kostenlose 9-Punkte-Visum-Checkliste öffnen",
+        "cta_audit": "1:1-Visum-Strategieberatung buchen (€59)"
+      }
     }
   },
   "en": {
@@ -2193,7 +3017,13 @@ window.SABKE_I18N = {
       "faq": "FAQ",
       "contact": "Contact & Consult",
       "cta_book": "Book Consultation",
-      "gpa_tool": "German GPA Calculator"
+      "gpa_tool": "German GPA Calculator",
+      "home": "Home",
+      "studienkolleg": "Studienkolleg",
+      "ausbildung": "Ausbildung",
+      "university_study": "University Study",
+      "visa_guide": "Visa & Sperrkonto",
+      "transparency": "Transparency"
     },
     "hero": {
       "kicker": "Official Academic & Vocational Migration Offices in Berlin, Tehran & Baku",
@@ -2342,7 +3172,8 @@ window.SABKE_I18N = {
           "m4_val": "Berlin, Munich, Hamburg, Cologne",
           "image": "/assets/images/boarding-school.jpg"
         }
-      ]
+      ],
+      "read_full_guide": "Read Full Pathway Guide →"
     },
     "services": {
       "eyebrow": "End-to-End Visa & Settlement Services",
@@ -3247,6 +4078,411 @@ window.SABKE_I18N = {
           "a": "You still have strong options in NC-frei public university programs, Universities of Applied Sciences (Hochschulen), or salaried Duale Ausbildung."
         }
       ]
+    },
+    "pathway_pages": {
+      "studienkolleg": {
+        "meta_title": "Studienkolleg in Germany Guide (M, T, W, G-Kurs, Aufnahmetest & FSP) | Sabke German",
+        "meta_desc": "Complete guide to German preparatory colleges (Studienkolleg) for 12-year high school graduates: M-Kurs, T-Kurs, W-Kurs, G-Kurs, Aufnahmeprüfung entrance exam, Feststellungsprüfung (FSP), public vs. private colleges, and €1,091/mo Sperrkonto.",
+        "meta_keywords": "Studienkolleg Germany, M-Kurs Medicine Germany, T-Kurs Engineering, W-Kurs Business, Aufnahmeprüfung exam, Feststellungsprüfung FSP",
+        "breadcrumb": "Studienkolleg (Preparatory College)",
+        "eyebrow": "COMPLETE STUDIENKOLLEG GUIDE • M / T / W / G-KURS & FSP",
+        "title": "Studienkolleg in Germany — The Foundation Year Bridge to Tuition-Free German Universities",
+        "subtitle": "Applicants holding a 12-year high school diploma (classified as indirect university entrance in the Anabin database) complete a two-semester preparatory college (Studienkolleg) and pass the Feststellungsprüfung (FSP) to unlock direct Bachelor's & Medicine degrees across Germany.",
+        "stats": [
+          {
+            "label": "Program Duration",
+            "val": "2 Semesters (1 Academic Year)"
+          },
+          {
+            "label": "Language Requirement",
+            "val": "German B1 or B2 Certificate"
+          },
+          {
+            "label": "Public Tuition Fee",
+            "val": "€0 Tuition (~€300 Semester Fee)"
+          },
+          {
+            "label": "Sperrkonto Requirement",
+            "val": "€1,091/month (€13,092/year)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Specialized Studienkolleg Tracks: M-Kurs, T-Kurs, W-Kurs & G-Kurs",
+            "body": "Your Studienkolleg track is selected based on your intended university degree in Germany:",
+            "bullets": [
+              "M-Kurs (Medicine, Dentistry, Pharmacy, Biology & Life Sciences): Covers German, Biology, Chemistry, Physics, and Mathematics.",
+              "T-Kurs (Engineering, Computer Science, Mathematics & Physical Sciences): Covers German, Advanced Mathematics, Physics, Chemistry, and Informatics.",
+              "W-Kurs (Economics, Business Administration & Social Sciences): Covers German, Mathematics, Economics/Business (VWL/BWL), and English.",
+              "G-Kurs & S-Kurs (Humanities, Law, German Studies, Arts & Languages): Covers German, History, German Literature, and Sociology."
+            ]
+          },
+          {
+            "title": "2. Entrance Exam (Aufnahmeprüfung) & Final Assessment Exam (FSP)",
+            "body": "Admission to public German Studienkollegs requires a conditional university admission letter (Bedingte Zulassung) and passing an on-site entrance test in Germany.",
+            "bullets": [
+              "Aufnahmeprüfung (Entrance Exam): Tests German proficiency (B1+/B2 level and C-Test format) plus Mathematics (for T-Kurs and W-Kurs) or Natural Sciences.",
+              "Feststellungsprüfung (FSP): Official state graduation exam at the end of semester two. Your final university application grade combines your high school GPA (50%) and your FSP score (50%).",
+              "Externe FSP: Students attending state-recognized private Studienkollegs can also sit for the accredited FSP exam to qualify for all German public universities."
+            ]
+          },
+          {
+            "title": "3. Public vs. State-Recognized Private Studienkollegs",
+            "body": "Public Studienkollegs charge zero tuition fees (only a ~€200–€350 semester contribution including a public transit pass). State-recognized private Studienkollegs charge tuition (€4,500–€8,500) but offer guaranteed seating without a competitive entrance exam.",
+            "bullets": [
+              "Public Studienkollegs: Tuition-free, highly competitive entrance exams (strong B2 German strongly recommended).",
+              "Private Accredited Studienkollegs: Faster admission with B1 German and intensive preparation for the official FSP exam.",
+              "Blocked Account Rate: Under German Federal Foreign Office rules, Studienkolleg applicants require €1,091/month (€13,092/year) in their Sperrkonto."
+            ]
+          }
+        ],
+        "howto_title": "5-Step Roadmap to Studienkolleg in Germany",
+        "howto_steps": [
+          {
+            "name": "Earn Your German B1 or B2 Certificate",
+            "text": "Obtain an accredited Goethe, telc, or ÖSD German certificate (B2 recommended for public entrance exams)."
+          },
+          {
+            "name": "Translate Transcripts & Apply via Uni-Assist (VPD)",
+            "text": "Submit legalized translations of your 12-year high school diploma through Uni-Assist and university portals."
+          },
+          {
+            "name": "Receive Conditional Admission & Entrance Test Invitation",
+            "text": "Secure your official Einladung zur Aufnahmeprüfung from German partner universities."
+          },
+          {
+            "name": "Fund Your Sperrkonto (€1,091/mo) & Apply for the D-Visa",
+            "text": "Deposit €13,092 in a personal Fintiba/Expatrio blocked account, arrange health insurance, and attend your embassy interview."
+          },
+          {
+            "name": "Arrive in Germany, Pass the Aufnahmetest & Start Classes",
+            "text": "Sit the entrance exam on-site in Germany, enroll in your M/T/W/G-Kurs, and complete two semesters toward the FSP."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "What German language level is required for Studienkolleg?",
+            "a": "A minimum certified German B1 level is required by some colleges, while B2 is required by many public Studienkollegs and strongly recommended to pass the Aufnahmeprüfung."
+          },
+          {
+            "q": "How much is the Blocked Account (Sperrkonto) for a Studienkolleg visa?",
+            "a": "Under official German Federal Foreign Office rules, Studienkolleg applicants fall under the €1,091/month rate (€6,546 for 6 months / €13,092 for 12 months)."
+          },
+          {
+            "q": "Can Studienkolleg students work part-time in Germany?",
+            "a": "Yes, under Germany's updated Skilled Immigration Act, students in preparatory Studienkolleg courses are permitted to work up to 20 hours per week."
+          },
+          {
+            "q": "What if I do not pass the public Aufnahmeprüfung on my first try?",
+            "a": "We secure invitations to multiple Studienkolleg exams across different states so you have several attempts, plus backup enrollment options at recognized colleges."
+          }
+        ],
+        "cta_primary": "Take Free 4-Step Eligibility Assessment",
+        "cta_gpa": "Convert Your GPA (Modified Bavarian Formula)",
+        "cta_audit": "Book 48h Document & Eligibility Audit (€29)"
+      },
+      "ausbildung": {
+        "meta_title": "Paid Duale Ausbildung in Germany (Nursing, IT, Salary & Visa) | Sabke German",
+        "meta_desc": "Complete guide to salaried Duale Ausbildung (vocational training) in Germany: Nursing (Pflege), IT (Fachinformatiker), Mechatronics, Hospitality, €1,050–€1,400 monthly training allowance, and €0 Blocked Account rule.",
+        "meta_keywords": "Duale Ausbildung Germany, Nursing Ausbildung salary, IT Ausbildung Germany, Vocational training Germany visa, No blocked account Germany",
+        "breadcrumb": "Duale Ausbildung (Salaried Vocational Training)",
+        "eyebrow": "EARN WHILE YOU LEARN • SALARIED DUALE AUSBILDUNG IN GERMANY",
+        "title": "Duale Ausbildung in Germany — Salaried Vocational Training with €1,050–€1,400/Month from Day One",
+        "subtitle": "Germany's dual vocational training system combines paid practical work at a German company or hospital with theoretical classes at a vocational academy (Berufsschule). Because you receive a monthly salary from month one, no €11,904 blocked account is required when your salary meets the embassy threshold.",
+        "stats": [
+          {
+            "label": "Gross Monthly Salary",
+            "val": "€1,050 – €1,420 / month"
+          },
+          {
+            "label": "Blocked Account (Sperrkonto)",
+            "val": "€0 (when salary meets embassy threshold)"
+          },
+          {
+            "label": "Required German Level",
+            "val": "German B1 or B2 Certificate"
+          },
+          {
+            "label": "Program Duration",
+            "val": "2.5 to 3.5 Years"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. High-Demand Ausbildung Fields for International Applicants",
+            "body": "German employers actively recruit international trainees in sectors experiencing severe skilled labor shortages:",
+            "bullets": [
+              "Nursing & Healthcare (Pflegefachmann / Pflegefachfrau, MFA, ZFA): €1,250–€1,400/month gross in year one, rising each year with near-certain full-time job placement after graduation.",
+              "IT & Software/Network Engineering (Fachinformatiker): €1,100–€1,350/month gross in German tech and enterprise IT departments.",
+              "Mechatronics, Industrial Electronics & Mechanics: €1,100–€1,380/month gross across Germany's manufacturing and engineering hubs.",
+              "Hospitality, Hotel Management & Logistics: €1,000–€1,200/month gross, often accessible with a solid B1 German certificate."
+            ]
+          },
+          {
+            "title": "2. Training Allowance (Ausbildungsvergütung) & €0 Blocked Account Rule",
+            "body": "Unlike university study visas, your signed training contract (Ausbildungsvertrag) serves as your primary proof of financial means (Finanzierungsnachweis).",
+            "bullets": [
+              "€0 Blocked Account Requirement: When your gross monthly training salary meets the statutory embassy living-cost threshold, you do not need to open a Sperrkonto.",
+              "Full German Social Security: Statutory health insurance (TK, AOK, DAK), pension contributions, and unemployment insurance are automatically covered via payroll.",
+              "Paid Annual Leave: 24 to 30 paid vacation days per year under German labor law."
+            ]
+          },
+          {
+            "title": "3. Eligibility Requirements & Federal Employment Agency (ZAV) Approval",
+            "body": "To qualify for a German vocational training visa (§ 16a AufenthG), applicants must meet key academic and language criteria:",
+            "bullets": [
+              "Academic Qualification: Recognized 12-year high school diploma (university graduates may also apply with a well-structured motivation letter explaining their practical career transition).",
+              "German Language Proficiency: Certified B2 German (Goethe, telc, ÖSD) for Nursing and IT; B1 German for selected technical and hospitality tracks.",
+              "ZAV Pre-Approval (Vorabzustimmung): Your German employer obtains pre-approval from the Federal Employment Agency (Bundesagentur für Arbeit) before your embassy appointment."
+            ]
+          }
+        ],
+        "howto_title": "5-Step Roadmap to a Salaried Ausbildung Contract & Visa",
+        "howto_steps": [
+          {
+            "name": "Achieve German B1 or B2 Certification",
+            "text": "Pass your official Goethe, telc, or ÖSD exam and practice spoken German for employer interviews."
+          },
+          {
+            "name": "Prepare a German-Standard Application Dossier",
+            "text": "Draft a gap-free tabular Lebenslauf (CV), tailored Motivationsschreiben, and certified diploma translations."
+          },
+          {
+            "name": "Complete Employer Interviews & Sign Your Contract",
+            "text": "Practice with our Berlin mentors in mock interviews, interview directly with German employers, and sign your Ausbildungsvertrag."
+          },
+          {
+            "name": "Obtain Chamber Registration & ZAV Pre-Approval",
+            "text": "Your employer registers the contract with the IHK/HWK chamber and secures the ZAV Vorabzustimmung."
+          },
+          {
+            "name": "Receive Your National D-Visa & Start Training",
+            "text": "Attend your embassy appointment, fly to Germany for the August/September (or April/October) intake, and begin earning from month one."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Do I really not need a Blocked Account (Sperrkonto) for Duale Ausbildung?",
+            "a": "Correct — when your monthly gross training salary in your signed Ausbildungsvertrag meets the German embassy's living-expense threshold, no blocked account deposit is required."
+          },
+          {
+            "q": "When do Duale Ausbildung programs start each year?",
+            "a": "Most programs start on August 1 or September 1. Nursing (Pflege) programs also offer additional intakes on April 1 and October 1."
+          },
+          {
+            "q": "Can I apply for an Ausbildung if I already hold a Bachelor's degree?",
+            "a": "Yes. Many Bachelor's graduates choose Nursing or IT Ausbildung for paid entry into the German labor market, provided their motivation letter clearly justifies the practical career focus."
+          },
+          {
+            "q": "What happens after I complete my 3-year Ausbildung?",
+            "a": "Upon passing your final state/chamber exam, you transition directly into a full-time skilled worker residence permit (§ 18a AufenthG) leading toward permanent residency."
+          }
+        ],
+        "cta_primary": "Check Your Ausbildung Eligibility Now",
+        "cta_gpa": "Open Study & Cost Calculator",
+        "cta_audit": "Book 1-on-1 Strategy Session (€59)"
+      },
+      "university-study": {
+        "meta_title": "Study at German Universities (Bachelor's, Master's, Medicine/NC & Uni-Assist) | Sabke German",
+        "meta_desc": "Complete guide to direct Bachelor's and Master's admission at tuition-free German public universities: English vs. German tracks, Numerus Clausus (NC) for Medicine/Dentistry/Pharmacy, Uni-Assist VPD evaluation, and €992/mo Sperrkonto.",
+        "meta_keywords": "Study in Germany, Tuition free universities Germany, Master in Germany in English, Numerus Clausus Medicine Germany, Uni-Assist VPD guide",
+        "breadcrumb": "University Study (Bachelor's, Master's & Medicine)",
+        "eyebrow": "TUITION-FREE PUBLIC UNIVERSITIES • BACHELOR'S, MASTER'S & NC",
+        "title": "Direct University Study in Germany — Bachelor's, Master's & Numerus Clausus (NC) Guide",
+        "subtitle": "Germany's public universities (including the elite TU9 technical institutes) charge €0 tuition fees in 14 of 16 federal states, offering world-class Bachelor's and Master's degrees in English and German alongside an 18-month post-study work visa.",
+        "stats": [
+          {
+            "label": "Public University Tuition",
+            "val": "€0 (~€300 Semester Contribution)"
+          },
+          {
+            "label": "Sperrkonto (Admitted Student)",
+            "val": "€992/month (€11,904/year)"
+          },
+          {
+            "label": "Student Work Permit",
+            "val": "20 hrs/week (140 full days/year)"
+          },
+          {
+            "label": "Post-Study Job Seeker Visa",
+            "val": "18 Months Full Work Authorization"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Direct Bachelor's & Master's Admission Requirements",
+            "body": "Eligibility for direct enrollment at a German public university is governed by the official Anabin database:",
+            "bullets": [
+              "Direct Bachelor's Degree: Requires a direct university entrance qualification (HZB — e.g., passing the Studienkolleg FSP exam, holding an IB/A-Level diploma, or completing 1 full year at an Anabin H+ accredited university) plus German C1 (TestDaF/DSH-2) or IELTS 6.5+ for English-taught programs.",
+              "Master's Degree: Requires a recognized Bachelor's degree from an Anabin H+ institution, matching credit modules (ECTS alignment), and IELTS 6.5+ / TOEFL 90+ (for 1,800+ English-taught programs) or German C1.",
+              "Admitted Student Blocked Account: Holders of an official university admission letter (Zulassung) qualify for the €992/month (€11,904/year) Sperrkonto rate."
+            ]
+          },
+          {
+            "title": "2. Numerus Clausus (NC) vs. Open-Admission (NC-frei) Programs",
+            "body": "German degree programs are divided into restricted-capacity (NC) and open-capacity (NC-frei) tracks:",
+            "bullets": [
+              "Numerus Clausus (NC) Programs: Highly competitive fields such as Medicine (Humanmedizin), Dentistry (Zahnmedizin), Pharmacy (Pharmazie), Psychology, and top Data Science/MBA tracks rank applicants by converted German GPA (typically 1.00–1.50 for Medicine and ≤ 2.50 for Master's) plus aptitude exams like TestAS.",
+              "Open-Admission (NC-frei) Programs: Hundreds of Engineering, Computer Science, Physics, Mathematics, and Economics programs guarantee admission to every applicant who fulfills the formal academic and language prerequisites before the deadline."
+            ]
+          },
+          {
+            "title": "3. Uni-Assist & VPD (Vorprüfungsdokumentation) Evaluation",
+            "body": "Over 170 German universities use Uni-Assist e.V. to verify international transcripts and convert GPAs:",
+            "bullets": [
+              "VPD Certificate: An official pre-review document issued by Uni-Assist confirming your eligibility and your converted German GPA under the Modified Bavarian Formula.",
+              "Uni-Assist Processing Fees: €75 for your first university application in a semester and €30 for each additional university.",
+              "Application Deadlines: Typically July 15 for the Winter Semester (March–May for many international Master's tracks) and January 15 for the Summer Semester."
+            ]
+          }
+        ],
+        "howto_title": "5-Step Roadmap to German University Admission",
+        "howto_steps": [
+          {
+            "name": "Verify Anabin H+ Status & Convert Your GPA",
+            "text": "Check your university's H+ accreditation in Anabin and convert your GPA using our Modified Bavarian Formula Calculator."
+          },
+          {
+            "name": "Shortlist 6 Universities & Draft Your German CV/SOP",
+            "text": "Match your completed ECTS credits against program module handbooks and craft tailored motivation letters."
+          },
+          {
+            "name": "Submit Uni-Assist VPD & University Portal Applications",
+            "text": "Upload certified transcripts and language certificates ahead of winter or summer intake deadlines."
+          },
+          {
+            "name": "Receive Your Official Admission Letter (Zulassungsbescheid)",
+            "text": "Accept your university offer and prepare your enrollment documents."
+          },
+          {
+            "name": "Open Your €992/mo Sperrkonto, Health Insurance & Visa",
+            "text": "Deposit €11,904 in Fintiba/Expatrio, obtain statutory student health insurance (TK/DAK), and apply for your student visa."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Are German public universities truly tuition-free for international students?",
+            "a": "Yes. In 14 out of 16 German federal states, public universities charge €0 tuition fees to international students—only a ~€200–€350 semester contribution covering administration and public transit. Only Baden-Württemberg and specific universities like TUM charge non-EU tuition."
+          },
+          {
+            "q": "Can I study a Master's degree in Germany entirely in English?",
+            "a": "Yes. Germany offers over 1,800 English-taught Master's programs where IELTS (6.0–6.5+) or TOEFL is accepted without any German language certificate required for admission."
+          },
+          {
+            "q": "How competitive is Medicine or Dentistry (NC) admission in Germany?",
+            "a": "Public medical faculties allocate roughly 5% of seats to non-EU applicants. Successful candidates typically need a converted German GPA of 1.00–1.30, German C1 proficiency, and a strong TestAS score."
+          },
+          {
+            "q": "Can my spouse join me during my Master's degree in Germany?",
+            "a": "Yes. Master's and PhD students with sufficient living space and financial proof can apply for a spouse family reunion visa, granting the spouse full work authorization in Germany."
+          }
+        ],
+        "cta_primary": "Start Free 4-Step University Assessment",
+        "cta_gpa": "Calculate Your German GPA (Bavarian Formula)",
+        "cta_audit": "Book CV & Motivation Letter Review (€99)"
+      },
+      "visa-guide": {
+        "meta_title": "Germany Student Visa & Sperrkonto Guide (€992 vs. €1,091/mo) | Sabke German",
+        "meta_desc": "Step-by-step guide to the German National D-Visa: Official November 2026 Blocked Account (Sperrkonto) rates (€992/mo admitted students vs. €1,091/mo Studienbewerber/Studienkolleg/language courses), statutory health insurance (~€130/mo), embassy interview, and Anmeldung.",
+        "meta_keywords": "Germany student visa guide, Sperrkonto 2026 992 1091, German blocked account rates, Student health insurance Germany TK, Anmeldung residence permit Germany",
+        "breadcrumb": "Visa & Sperrkonto Guide (2026)",
+        "eyebrow": "OFFICIAL CONSULAR & FINANCIAL GUIDE • LAST UPDATED NOVEMBER 2026",
+        "title": "Germany Student Visa & Blocked Account (Sperrkonto) Guide — From Embassy Interview to Residence Permit",
+        "subtitle": "Everything you need to navigate the German National D-Visa: official Sperrkonto thresholds (€992/month vs. €1,091/month), statutory student health insurance (~€130/month), VIDEX dossier preparation, and post-arrival Anmeldung & Aufenthaltstitel.",
+        "stats": [
+          {
+            "label": "Sperrkonto (Admitted Student)",
+            "val": "€992/month (€11,904/year)"
+          },
+          {
+            "label": "Sperrkonto (Applicant / Kolleg)",
+            "val": "€1,091/month (€13,092/year)"
+          },
+          {
+            "label": "Student Health Insurance",
+            "val": "~€130/month (Statutory Public)"
+          },
+          {
+            "label": "National D-Visa Embassy Fee",
+            "val": "€75 (One-Time Consular Fee)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Official Blocked Account (Sperrkonto) Thresholds: €992/mo vs. €1,091/mo",
+            "body": "Under German Federal Foreign Office (Auswärtiges Amt) and Make it in Germany regulations (Last Updated: November 2026), proof of financial means (Finanzierungsnachweis) is tied to the federal BAföG rate and distinguishes between two visa categories:",
+            "bullets": [
+              "Admitted University Students (Bachelor's / Master's holding an official Zulassung): €992/month (€5,952 for 6 months / €11,904 for 12 months).",
+              "University Applicants (Studienbewerber), Studienkolleg & Intensive Language Visas: Subject to the statutory +10% embassy rule, requiring €1,091/month (€6,546 for 6 months / €13,092 for 12 months).",
+              "Salaried Duale Ausbildung: €0 blocked account required when your monthly gross training salary meets the embassy threshold.",
+              "Your funds are held in your own name at an approved provider (Fintiba, Expatrio, or Coracle) and paid out to your German checking account in equal monthly installments after arrival."
+            ]
+          },
+          {
+            "title": "2. Statutory Student Health Insurance (~€130/mo), VIDEX & Embassy Interview",
+            "body": "A complete, error-free consular application prevents costly visa delays:",
+            "bullets": [
+              "Combined Health Insurance (Incoming + Statutory): Embassies require both travel health insurance covering your initial arrival (first 90 days, €30,000 coverage) and enrollment confirmation in German statutory student health insurance (TK, DAK, or AOK at ~€130/month for students under 30).",
+              "VIDEX Application & Study Gap Explanation: Every date on your digital VIDEX form must align seamlessly with your tabular CV and Statement of Purpose (SOP).",
+              "Embassy Interview Preparation: Consular officers evaluate your academic motivation, familiarity with your university's curriculum, language readiness, and post-graduation career plan."
+            ]
+          },
+          {
+            "title": "3. Post-Arrival Steps in Germany: Anmeldung, Bank Account & Aufenthaltstitel",
+            "body": "During your first two weeks in Germany, four administrative steps unlock your monthly blocked account payouts and student status:",
+            "bullets": [
+              "1) City Registration (Anmeldung beim Bürgeramt): Register your dormitory or apartment address using your landlord confirmation (Wohnungsgeberbestätigung) to receive your Meldebescheinigung.",
+              "2) Open a German Checking Account (Girokonto): Link your German IBAN to Fintiba/Expatrio to activate your monthly €992 or €1,091 payouts.",
+              "3) Final University Enrollment (Immatrikulation) & Insurance Activation: Submit your electronic health insurance notification (M10) to receive your student ID and Semesterticket.",
+              "4) Residence Permit (Aufenthaltstitel): Book your appointment at the local Foreigners' Authority (Ausländerbehörde) to receive your electronic residence card (eAT)."
+            ]
+          }
+        ],
+        "howto_title": "5-Step Roadmap to Your German Student Visa",
+        "howto_steps": [
+          {
+            "name": "Secure Your Admission Letter or Training Contract",
+            "text": "Obtain your unconditional/conditional Zulassungsbescheid, Studienkolleg invitation, or signed Ausbildungsvertrag."
+          },
+          {
+            "name": "Open & Fund Your Blocked Account (Sperrkonto)",
+            "text": "Open an account via Fintiba or Expatrio, transfer €11,904 (university) or €13,092 (Studienkolleg/language), and download your blocking confirmation."
+          },
+          {
+            "name": "Arrange Statutory Student & Incoming Health Insurance",
+            "text": "Obtain your TK/DAK/AOK student insurance certificate bundled with initial incoming travel coverage."
+          },
+          {
+            "name": "Complete VIDEX, Sort Your Dossier & Attend the Interview",
+            "text": "Prepare originals plus two unstapled A4 copy sets, pay the €75 embassy fee, and complete your consular interview."
+          },
+          {
+            "name": "Fly to Germany, Complete Anmeldung & Activate Payouts",
+            "text": "Enter Germany on your National D-Visa, register your address at the Bürgeramt, and activate monthly Sperrkonto transfers."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Why do Studienkolleg and Language Visa applicants need €1,091/month instead of €992/month?",
+            "a": "Admitted university students require the standard BAföG maximum rate of €992/month. For applicants without final university enrollment (Studienbewerber, Studienkolleg, and non-degree language courses), German embassies require 10% above the BAföG rate, which equals €1,091/month."
+          },
+          {
+            "q": "Can a formal sponsorship (Verpflichtungserklärung) replace the Blocked Account?",
+            "a": "Yes. A resident in Germany with verified sufficient income can issue an official Verpflichtungserklärung (§ 68 AufenthG) at their local Ausländerbehörde to sponsor your living costs."
+          },
+          {
+            "q": "How long does German student visa processing take?",
+            "a": "After your biometric appointment at the German embassy or service provider (Visametric / TLScontact), processing typically takes 4 to 8 weeks."
+          },
+          {
+            "q": "Can I withdraw the entire Sperrkonto balance at once in Germany?",
+            "a": "No. By law, a blocked account releases exactly 1/12 of the annual deposit (€992 or €1,091) each month into your German checking account."
+          }
+        ],
+        "cta_primary": "Calculate Your Exact Budget in the Cost Calculator",
+        "cta_gpa": "Unlock Free 9-Point Embassy Visa Checklist",
+        "cta_audit": "Book 1-on-1 Visa Strategy Session (€59)"
+      }
     }
   },
   "az": {
@@ -3271,7 +4507,13 @@ window.SABKE_I18N = {
       "faq": "Suallar (FAQ)",
       "contact": "Əlaqə və Konsultasiya",
       "cta_book": "Konsultasiya Bron Et",
-      "gpa_tool": "Alman GPA Kalkulyatoru"
+      "gpa_tool": "Alman GPA Kalkulyatoru",
+      "home": "Ana Səhifə",
+      "studienkolleg": "Studienkolleg",
+      "ausbildung": "Ausbildung",
+      "university_study": "Universitet Təhsili",
+      "visa_guide": "Viza və Sperrkonto",
+      "transparency": "Şəffaflıq"
     },
     "hero": {
       "kicker": "Berlin, Bakı və Tehranda Rəsmi Təhsil və Miqrasiya Nümayəndəliyi",
@@ -3420,7 +4662,8 @@ window.SABKE_I18N = {
           "m4_val": "Berlin, Münhen, Hamburq, Köln",
           "image": "/assets/images/boarding-school.jpg"
         }
-      ]
+      ],
+      "read_full_guide": "Bu İstiqamət Üzrə Tam Bələdçini Oxu →"
     },
     "services": {
       "eyebrow": "Sıfırdan Almaniyaya Tam Xidmət",
@@ -4325,6 +5568,411 @@ window.SABKE_I18N = {
           "a": "NC-frei dövlət universitetləri, Hochschule proqramları və ya maaşlı Duale Ausbildung sizin üçün əla alternativlərdir."
         }
       ]
+    },
+    "pathway_pages": {
+      "studienkolleg": {
+        "meta_title": "Almaniyada Studienkolleg Bələdçisi (M, T, W, G-Kurs, Aufnahmetest & FSP) | Sabke German",
+        "meta_desc": "11/12 illik orta məktəb məzunları üçün Almaniya hazırlıq kollecləri (Studienkolleg) üzrə tam bələdçi: M-Kurs, T-Kurs, W-Kurs, G-Kurs, Aufnahmeprüfung qəbul imtahanı, FSP və €1,091/ay Sperrkonto.",
+        "meta_keywords": "Studienkolleg Almaniya, M-Kurs Tibb Almaniya, T-Kurs Mühəndislik, Aufnahmeprüfung imtahanı, Feststellungsprüfung FSP",
+        "breadcrumb": "Studienkolleg (Hazırlıq Kolleci)",
+        "eyebrow": "TAM STUDIENKOLLEG BƏLƏDÇİSİ • M / T / W / G-KURS VƏ FSP",
+        "title": "Almaniyada Studienkolleg — Orta Məktəb Məzunları Üçün Alman Universitetlərinə Rəsmi Körpü",
+        "subtitle": "Orta məktəb attestatı birbaşa Alman Abitur-una bərabər tutulmayan (Anabin bazasında dolayı qəbul hüququ olan) namizədlər Almaniyada 1 illik (2 semestr) Studienkolleg oxuyur və FSP imtahanını keçərək ödənişsiz dövlət universitetlərinə daxil olurlar.",
+        "stats": [
+          {
+            "label": "Təhsil Müddəti",
+            "val": "2 Semestr (1 Tədris İli)"
+          },
+          {
+            "label": "Dil Tələbi",
+            "val": "Alman Dili B1 və ya B2"
+          },
+          {
+            "label": "Dövlət Kolleci Təhsil Haqqı",
+            "val": "€0 (~€300 Semestr Rüsumu)"
+          },
+          {
+            "label": "Sperrkonto Tələbi",
+            "val": "€1,091/ay (€13,092/il)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Studienkolleg İxtisas Kursları: M-Kurs, T-Kurs, W-Kurs və G-Kurs",
+            "body": "Universitetdə oxumaq istədiyiniz ixtisasdan asılı olaraq uyğun Studienkolleg kursunda təhsil alırsınız:",
+            "bullets": [
+              "M-Kurs (Tibb, Stomatologiya, Əczaçılıq və Biologiya): Alman dili, Biologiya, Kimya, Fizika və Riyaziyyat fənləri.",
+              "T-Kurs (Mühəndislik, İnformatika, Riyaziyyat və Təbiət Elmləri): Alman dili, Ali Riyaziyyat, Fizika, Kimya və İnformatika.",
+              "W-Kurs (İqtisadiyyat, Biznesin İdarə Edilməsi və Sosial Elmlər): Alman dili, Riyaziyyat, İqtisadiyyat (BWL/VWL) və İngilis dili.",
+              "G-Kurs və S-Kurs (Humanitar Elmlər, Hüquq, İncəsənət və Dilçilik): Alman dili, Tarix, Alman Ədəbiyyatı və Sosiologiya."
+            ]
+          },
+          {
+            "title": "2. Qəbul İmtahanı (Aufnahmeprüfung) və Yekun İmtahan (FSP)",
+            "body": "Dövlət Studienkolleg-lərinə qəbul şərti universitet qəbulu (Bedingte Zulassung) və Almaniyada keçirilən qəbul imtahanından (Aufnahmeprüfung) keçməkdir.",
+            "bullets": [
+              "Aufnahmeprüfung (Giriş İmtahanı): Alman dili (B1+/B2 səviyyəsi və C-Test) və Riyaziyyat (T və W-Kurs üçün) biliklərini yoxlayır.",
+              "Feststellungsprüfung (FSP): 2-ci semestrin sonunda keçirilən dövlət buraxılış imtahanıdır. Attestat balınız ilə FSP balınızın ortalaması universitetə müraciət balınızı formalaşdırır.",
+              "Özəl Dövlət Tanınmış Kolleclər: Rəqabətli giriş imtahanı olmadan qəbul və rəsmi FSP imtahanına hazırlıq imkanı."
+            ]
+          },
+          {
+            "title": "3. Dövlət və Özəl Studienkolleg-lərin Müqayisəsi",
+            "body": "Dövlət Studienkolleg-ləri tam ödənişsizdir (yalnız ~€200–€350 semestr və nəqliyyat bileti ödənişi). Özəl tanınmış kolleclər isə €4,500–€8,500 təhsil haqqı müqabilində birbaşa yer təklif edir.",
+            "bullets": [
+              "Dövlət Studienkolleg-ləri: €0 təhsil haqqı, giriş imtahanında yüksək rəqabət (B2 səviyyəsi tövsiyə olunur).",
+              "Özəl Tanınmış Kolleclər: B1 sertifikatı ilə sürətli qəbul və dövlət FSP diplomu.",
+              "Bloklanmış Hesab (Sperrkonto): Almaniya XİN qaydalarına əsasən Studienkolleg müraciətçiləri üçün aylıq məbləğ €1,091 (€13,092/il) təşkil edir."
+            ]
+          }
+        ],
+        "howto_title": "5 Addımda Almaniyada Studienkolleg Qəbulu",
+        "howto_steps": [
+          {
+            "name": "Alman Dili B1 və ya B2 Sertifikatı Əldə Edin",
+            "text": "Goethe, telc və ya ÖSD imtahanından rəsmi B1/B2 sertifikatı alın."
+          },
+          {
+            "name": "Sənədlərin Tərcüməsi və Uni-Assist (VPD) Müraciəti",
+            "text": "Attestat və qiymət cədvəlini təsdiqli tərcümə edərək Uni-Assist və universitet portallarına yükləyin."
+          },
+          {
+            "name": "Şərti Qəbul və İmtahan Dəvətnaməsi (Einladung) Alın",
+            "text": "Almaniya universitetindən Aufnahmeprüfung imtahanına rəsmi dəvət məktubu əldə edin."
+          },
+          {
+            "name": "Sperrkonto (€1,091/ay) Açın və Viza Müraciəti Edin",
+            "text": "Fintiba/Expatrio hesabına €13,092 yatırın, sığorta alın və səfirlik müsahibəsindən keçin."
+          },
+          {
+            "name": "Almaniyaya Gəlin, İmtahanı Keçin və Dərsə Başlayın",
+            "text": "Almaniyada giriş imtahanında iştirak edin, kollecdə qeydiyyatdan keçin və 2 semestr oxuyun."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Studienkolleg üçün hansı dil səviyyəsi lazımdır?",
+            "a": "Minimum rəsmi B1 sertifikatı tələb olunur; dövlət kolleclərinin giriş imtahanından uğurla keçmək üçün B2 səviyyəsi tövsiyə edilir."
+          },
+          {
+            "q": "Studienkolleg vizası üçün Sperrkonto məbləği nə qədərdir?",
+            "a": "Almaniya XİN qaydalarına görə Studienkolleg namizədləri üçün aylıq bloklanmış hesab tələbi €1,091 (6 ay üçün €6,546 / 12 ay üçün €13,092) təşkil edir."
+          },
+          {
+            "q": "Studienkolleg tələbələri işləyə bilərmi?",
+            "a": "Bəli, yeni miqrasiya qanununa əsasən Studienkolleg tələbələri də həftədə 20 saata qədər part-time işləyə bilərlər."
+          },
+          {
+            "q": "Giriş imtahanından keçməsəm nə baş verir?",
+            "a": "Biz eyni anda bir neçə Studienkolleg-dən imtahan dəvəti alırıq ki, bir neçə şansınız olsun və ya növbəti semestrə hazırlıq kursuna keçə biləsiniz."
+          }
+        ],
+        "cta_primary": "4 Addımlıq Pulsuz Uyğunluq Testini Başlat",
+        "cta_gpa": "Alman GPA Balınızı Hesablayın (Bavariya Formulu)",
+        "cta_audit": "48 Saatlıq Sənəd Yoxlanışı Sifariş Et (€29)"
+      },
+      "ausbildung": {
+        "meta_title": "Almaniyada Maaşlı Duale Ausbildung (Tibb Bacısı, IT, Maaş və Viza) | Sabke German",
+        "meta_desc": "Almaniyada aylıq maaşlı Duale Ausbildung (peşə təhsili) üzrə tam bələdçi: Tibb bacısı (Pflege), IT (Fachinformatiker), Mexatronika, Otelçilik, aylıq €1,050–€1,400 maaş və €0 Bloklanmış Hesab qaydası.",
+        "meta_keywords": "Ausbildung Almaniya, Maaşlı peşə təhsili Almaniya, Pflege Ausbildung, IT Ausbildung, Bloklanmış hesabsız Almaniya vizası",
+        "breadcrumb": "Duale Ausbildung (Maaşlı Peşə Təhsili)",
+        "eyebrow": "İLK GÜNDƏN MAAŞ VƏ TƏCRÜBƏ • DUALE AUSBILDUNG ALMANİYA",
+        "title": "Almaniyada Duale Ausbildung — İlk Aydan €1,050–€1,400 Maaşla Peşə Təhsili və İş",
+        "subtitle": "Almaniyanın ikili peşə təhsili sistemi (Duale Ausbildung) Alman şirkətlərində və ya xəstəxanalarında ödənişli praktiki işi peşə məktəbindəki (Berufsschule) nəzəri dərslərlə birləşdirir. Müqavilə maaşınız səfirlik həddini qarşıladıqda bloklanmış hesab (€0) tələb olunmur.",
+        "stats": [
+          {
+            "label": "Aylıq Brutto Maaş",
+            "val": "€1,050 – €1,420 / ay"
+          },
+          {
+            "label": "Bloklanmış Hesab (Sperrkonto)",
+            "val": "€0 (maaş səfirlik normasını ödədikdə)"
+          },
+          {
+            "label": "Dil Tələbi",
+            "val": "Alman Dili B1 və ya B2"
+          },
+          {
+            "label": "Proqram Müddəti",
+            "val": "2.5 – 3.5 İl"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Xarici Namizədlər Üçün Ən Çox Tələb Olunan Ausbildung Sahələri",
+            "body": "Almaniya işəgötürənləri kadr çatışmazlığı olan sahələr üzrə xarici ölkələrdən birbaşa təcrübəçilər qəbul edir:",
+            "bullets": [
+              "Tibb Bacısı və Səhiyyə (Pflegefachmann / Pflegefachfrau, MFA, ZFA): 1-ci ildən ayda €1,250–€1,400 brutto maaş və məzun olduqdan sonra daimi iş təminatı.",
+              "İT və Şəbəkə/Proqramlaşdırma (Fachinformatiker): Alman texnologiya şirkətlərində ayda €1,100–€1,350 brutto maaş.",
+              "Mexatronika, Elektronika və Sənaye Texnikası: Alman sənaye müəssisələrində ayda €1,100–€1,380 brutto maaş.",
+              "Otelçilik, Restoran İdarəetməsi və Logistika: Ayda €1,000–€1,200 brutto maaş, B1 dil sertifikatı ilə müraciət imkanı."
+            ]
+          },
+          {
+            "title": "2. Aylıq Maaş (Ausbildungsvergütung) və €0 Sperrkonto Qaydası",
+            "body": "Universitet vizasından fərqli olaraq, imzalanmış Ausbildung müqaviləniz səfirlikdə rəsmi maliyyə təminatı hesab olunur:",
+            "bullets": [
+              "€0 Bloklanmış Hesab: Müqavilədəki aylıq maaş səfirliyin minimum yaşayış normasını ödədikdə €11,904 bloklanmış hesab açmağa ehtiyac qalmır.",
+              "Tam Sosial Sığorta: Dövlət tibbi sığortası (TK, AOK, DAK) və pensiya fondu birbaşa maaş üzərindən ödənilir.",
+              "Ödənişli Məzuniyyət: Alman əmək qanunvericiliyinə uyğun olaraq ildə 24–30 iş günü ödənişli məzuniyyət."
+            ]
+          },
+          {
+            "title": "3. Qəbul Şərtləri və Federal Məşğulluq Agentliyinin (ZAV) Təsdiqi",
+            "body": "Ausbildung vizası (§ 16a AufenthG) üçün əsas meyarlar bunlardır:",
+            "bullets": [
+              "Təhsil Sənədi: 11/12 illik tam orta təhsil attestatı (bakalavr məzunları da peşəkar motivasiya məktubu ilə müraciət edə bilər).",
+              "Dil Sertifikatı: Tibb və İT üçün B2, bəzi texniki və otelçilik sahələri üçün B1 sertifikatı (Goethe, telc, ÖSD).",
+              "ZAV Ön Təsdiqi (Vorabzustimmung): Alman işəgötürən viza görüşünüzdən əvvəl Federal Məşğulluq Agentliyindən rəsmi razılıq alır."
+            ]
+          }
+        ],
+        "howto_title": "5 Addımda Ausbildung Müqaviləsi və Vizası",
+        "howto_steps": [
+          {
+            "name": "Alman Dili B1 və ya B2 Sertifikatı Alın",
+            "text": "Rəsmi dil imtahanını verin və işəgötürən müsahibəsi üçün danışıq bacarığınızı gücləndirin."
+          },
+          {
+            "name": "Alman Standartlı Müraciət Paketi Hazırlayın",
+            "text": "Boşluqsuz Lebenslauf (CV), Motivationsschreiben və təsdiqli attestat tərcüməsini hazırlayın."
+          },
+          {
+            "name": "İşəgötürənlərlə Onlayn Müsahibə və Müqavilə",
+            "text": "Berlin komandamızla sınaq müsahibələrindən keçin və rəsmi Ausbildungsvertrag imzalayın."
+          },
+          {
+            "name": "Palata Qeydiyyatı və ZAV Təsdiqi",
+            "text": "İşəgötürən müqaviləni IHK/HWK palatasında qeydiyyata alır və ZAV təsdiqini əldə edir."
+          },
+          {
+            "name": "Milli D-Viza Alın və Almaniyada İşə Başlayın",
+            "text": "Səfirlik görüşündən keçin, Avqust/Sentyabr (və ya Aprel/Oktyabr) başlanğıcı üçün Almaniyaya uçun."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Ausbildung üçün doğurdan da bloklanmış hesab lazım deyil?",
+            "a": "Bəli, müqavilədə göstərilən aylıq brutto maaş səfirliyin minimum həddini qarşıladıqda bloklanmış hesab tələb olunmur."
+          },
+          {
+            "q": "Ausbildung dərsləri hansı aylarda başlayır?",
+            "a": "Proqramların əksəriyyəti 1 Avqust və ya 1 Sentyabr tarixində başlayır. Tibb bacısı (Pflege) üzrə 1 Aprel və 1 Oktyabr qəbulları da mövcuddur."
+          },
+          {
+            "q": "Bakalavr diplomum varsa Ausbildung-a müraciət edə bilərəm?",
+            "a": "Bəli, motivasiya məktubunda praktiki peşə seçiminizi əsaslandıraraq müraciət edə bilərsiniz."
+          },
+          {
+            "q": "3 illik Ausbildung bitdikdən sonra nə olur?",
+            "a": "Buraxılış imtahanını keçdikdən sonra birbaşa tam ştatlı ixtisaslı işçi oturumu (§ 18a AufenthG) alırsınız."
+          }
+        ],
+        "cta_primary": "Ausbildung Uyğunluğunuzu İndi Yoxlayın",
+        "cta_gpa": "Büdcə və Sperrkonto Kalkulyatoruna Keç",
+        "cta_audit": "1-ə-1 Strategiya Konsultasiyası Bron Et (€59)"
+      },
+      "university-study": {
+        "meta_title": "Almaniya Universitetlərində Təhsil (Bakalavr, Magistratura, Tibb/NC & Uni-Assist) | Sabke German",
+        "meta_desc": "Almaniyanın ödənişsiz dövlət universitetlərinə birbaşa Bakalavr və Magistratura qəbulu: İngilis və Alman dilli proqramlar, Tibb (Numerus Clausus - NC), Uni-Assist VPD və €992/ay Sperrkonto.",
+        "meta_keywords": "Almaniyada universitet təhsili, Almaniyada ödənişsiz magistratura, İngilis dilində təhsil Almaniya, Numerus Clausus Tibb, Uni-Assist VPD",
+        "breadcrumb": "Universitet Təhsili (Bakalavr, Magistr və Tibb)",
+        "eyebrow": "ÖDƏNİŞSİZ DÖVLƏT UNİVERSİTETLƏRİ • BAKALAVR, MAGİSTR VƏ NC",
+        "title": "Almaniya Dövlət Universitetlərində Təhsil — Bakalavr, Magistratura və Tibb (NC) Bələdçisi",
+        "subtitle": "Almaniyanın dövlət universitetləri (TU9 texniki universitetləri daxil olmaqla) 16 əyalətin 14-də xarici tələbələr üçün €0 təhsil haqqı təklif edir və məzuniyyətdən sonra 18 aylıq iş axtarma vizası verir.",
+        "stats": [
+          {
+            "label": "Dövlət Universiteti Təhsil Haqqı",
+            "val": "€0 (~€300 Semestr Rüsumu)"
+          },
+          {
+            "label": "Sperrkonto (Qəbul ilə)",
+            "val": "€992/ay (€11,904/il)"
+          },
+          {
+            "label": "Tələbə İş İcazəsi",
+            "val": "Həftədə 20 saat (ildə 140 tam gün)"
+          },
+          {
+            "label": "Məzuniyyət Sonrası İş Vizası",
+            "val": "18 Ay Tam İş İcazəsi"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Birbaşa Bakalavr və Magistratura Qəbulu Şərtləri",
+            "body": "Almaniya dövlət universitetlərinə birbaşa qəbul Anabin bazasındakı akkreditasiya qaydalarına əsaslanır:",
+            "bullets": [
+              "Birbaşa Bakalavr (Direct Bachelor): Birbaşa universitetə giriş hüququ (HZB — məsələn, Studienkolleg FSP məzuniyyəti və ya Anabin H+ universitetində 1 tam tədris ili) və Alman dili C1 (TestDaF/DSH-2) və ya IELTS 6.5+ tələb edir.",
+              "Magistratura (Master's Program): Anabin H+ statuslu universitetdən Bakalavr diplomu, uyğun ECTS fənn kreditləri və IELTS 6.5+ / TOEFL 90+ (1,800+ İngilis dilli proqram üçün) və ya Alman dili C1 tələb edir.",
+              "Qəbul Məktubu Olan Tələbələr Üçün Sperrkonto: Rəsmi Zulassung ilə bloklanmış hesab məbləği ayda €992 (€11,904/il) təşkil edir."
+            ]
+          },
+          {
+            "title": "2. Numerus Clausus (NC) və Kvotasız (NC-frei) İxtisaslar",
+            "body": "Alman universitetlərində ixtisaslar qəbul kvotasına görə iki qrupa bölünür:",
+            "bullets": [
+              "Numerus Clausus (NC — Məhdud Yerli) İxtisaslar: Tibb (Humanmedizin), Stomatologiya, Əczaçılıq, Psixologiya və bəzi Biznes/İnformatika ixtisaslarında seçim Alman GPA balı (Tibbdə 1.00–1.50, Magistraturada ≤ 2.50) və TestAS nəticəsi ilə aparılır.",
+              "NC-frei (Kvotasız) İxtisaslar: Yüzlərlə Mühəndislik, İT, Fizika, Riyaziyyat və İqtisadiyyat proqramlarında rəsmi şərtləri ödəyən hər bir namizədə qəbul verilir."
+            ]
+          },
+          {
+            "title": "3. Uni-Assist və VPD (Vorprüfungsdokumentation) Prosesi",
+            "body": "170-dən çox Alman dövlət universiteti xarici diplomların ilkin yoxlanılmasını Uni-Assist e.V. qurumuna həvalə edib:",
+            "bullets": [
+              "VPD Sertifikatı: Uni-Assist tərəfindən verilən və diplomunuzun uyğunluğunu, həmçinin Bavariya Formulu ilə hesablanmış Alman GPA balınızı təsdiqləyən rəsmi sənəddir.",
+              "Uni-Assist Rüsumu: Hər semestrdə ilk universitet üçün €75, hər növbəti universitet üçün €30.",
+              "Son Müraciət Tarixləri (Deadlines): Qış semestri üçün adətən 15 İyul (beynəlxalq Magistr proqramlarında Mart–May), Yay semestri üçün 15 Yanvar."
+            ]
+          }
+        ],
+        "howto_title": "5 Addımda Almaniya Universitetinə Qəbul",
+        "howto_steps": [
+          {
+            "name": "Anabin H+ Statusunu Yoxlayın və GPA-nı Çevirin",
+            "text": "Universitetinizin H+ statusunu Anabin-də yoxlayın və Bavariya Formulu Kalkulyatoru ilə Alman balınızı hesablayın."
+          },
+          {
+            "name": "6 Universitet Seçin və CV/SOP Hazırlayın",
+            "text": "Kreditlərinizi (ECTS) proqram tələbləri ilə uyğunlaşdırın və peşəkar Lebenslauf və Motivationsschreiben yazın."
+          },
+          {
+            "name": "Uni-Assist VPD və Universitet Portallarına Müraciət Edin",
+            "text": "Təsdiqli tərcümələri və dil sertifikatlarını son tarixdən əvvəl yükləyin."
+          },
+          {
+            "name": "Rəsmi Qəbul Məktubunu (Zulassungsbescheid) Alın",
+            "text": "Universitetin qəbul təklifini təsdiqləyin və qeydiyyat sənədlərini hazırlayın."
+          },
+          {
+            "name": "€992/ay Sperrkonto, Tibbi Sığorta və Viza",
+            "text": "Fintiba/Expatrio-da €11,904 bloklayın, dövlət tələbə sığortası (TK/DAK) alın və tələbə vizasına müraciət edin."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Almaniyanın dövlət universitetləri xarici tələbələr üçün həqiqətən ödənişsizdir?",
+            "a": "Bəli, 16 əyalətin 14-də təhsil haqqı €0-dır; tələbələr yalnız ictimai nəqliyyat biletini də əhatə edən ~€200–€350 semestr rüsumu (Semesterbeitrag) ödəyirlər."
+          },
+          {
+            "q": "Alman dilini bilmədən İngilis dilində Magistratura oxuya bilərəm?",
+            "a": "Bəli, 1,800-dən çox İngilis dilli proqram üçün yalnız IELTS (6.0–6.5+) və ya TOEFL sertifikatı kifayətdir."
+          },
+          {
+            "q": "Almaniyada Tibb təhsili (NC) üçün hansı göstəricilər tələb olunur?",
+            "a": "Qeyri-Aİ vətəndaşları üçün yerlərin ~5%-i ayrılır; Alman şkalası ilə 1.00–1.30 GPA, Alman dili C1 və yüksək TestAS balı tələb olunur."
+          },
+          {
+            "q": "Magistratura oxuyarkən həyat yoldaşımı apara bilərəm?",
+            "a": "Bəli, maliyyə təminatı və uyğun mənzil şəraiti olduqda ailə birləşməsi vizası ilə həyat yoldaşınız Almaniyada tam iş icazəsi əldə edir."
+          }
+        ],
+        "cta_primary": "4 Addımlıq Pulsuz Universitet Testini Başlat",
+        "cta_gpa": "Alman GPA Balınızı Hesablayın (Bavariya Formulu)",
+        "cta_audit": "CV və Motivasiya Məktubu Yoxlanışı (€99)"
+      },
+      "visa-guide": {
+        "meta_title": "Almaniya Tələbə Vizası və Sperrkonto Bələdçisi (€992 və €1,091/ay) | Sabke German",
+        "meta_desc": "Almaniya Milli D-Vizası üzrə addım-addım bələdçi: Rəsmi Noyabr 2026 Bloklanmış Hesab (Sperrkonto) tarifləri (€992/ay qəbulu olan tələbələr və €1,091/ay Studienkolleg/dil/namizədlər), tibbi sığorta (~€130/ay), səfirlik müsahibəsi və Anmeldung.",
+        "meta_keywords": "Almaniya tələbə vizası, Sperrkonto 2026 992 1091, Bloklanmış hesab Almaniya, Almaniya tələbə sığortası TK, Anmeldung Aufenthaltstitel",
+        "breadcrumb": "Viza və Sperrkonto Bələdçisi (2026)",
+        "eyebrow": "RƏSMİ KONSULLUQ VƏ MALİYYƏ BƏLƏDÇİSİ • YENİLƏNMƏ: NOYABR 2026",
+        "title": "Almaniya Tələbə Vizası və Bloklanmış Hesab (Sperrkonto) Bələdçisi — Səfirlikdən Oturum Kartına Qədər",
+        "subtitle": "Almaniya Xarici İşlər Nazirliyi (Auswärtiges Amt) və Make it in Germany qaydalarına uyğun olaraq rəsmi Sperrkonto məbləğləri (€992/ay və €1,091/ay), dövlət tələbə tibbi sığortası (~€130/ay), VIDEX анketi və Almaniyaya çatdıqdan sonra Anmeldung prosesi.",
+        "stats": [
+          {
+            "label": "Sperrkonto (Universitet Qəbulu)",
+            "val": "€992/ay (€11,904/il)"
+          },
+          {
+            "label": "Sperrkonto (Kollec / Dil / Namizəd)",
+            "val": "€1,091/ay (€13,092/il)"
+          },
+          {
+            "label": "Tələbə Tibbi Sığortası",
+            "val": "~€130/ay (Dövlət Sığortası)"
+          },
+          {
+            "label": "Milli D-Viza Rüsumu",
+            "val": "€75 (Birdəfəlik Səfirlik Rüsumu)"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Rəsmi Bloklanmış Hesab (Sperrkonto) Tarifləri: €992/ay və €1,091/ay",
+            "body": "Almaniya Xarici İşlər Nazirliyi və Make it in Germany qaydalarına əsasən (Son yenilənmə: Noyabr 2026), maliyyə təminatı (Finanzierungsnachweis) iki rəsmi kateqoriyaya bölünür:",
+            "bullets": [
+              "Birbaşa Universitet Qəbulu Olan Tələbələr (Zulassung ilə Bakalavr / Magistratura): ayda €992 (6 ay üçün €5,952 / 12 ay üçün €11,904).",
+              "Studienkolleg, Dil Kursu Vizası və Universitet Namizədləri (Studienbewerber): Səfirliyin +10% qaydasına əsasən ayda €1,091 (6 ay üçün €6,546 / 12 ay üçün €13,092).",
+              "Maaşlı Duale Ausbildung: Müqavilə maaşı səfirliyin minimum həddini ödədikdə €0 bloklanmış hesab.",
+              "Məbləğ Fintiba, Expatrio və ya Coracle vasitəsilə şəxsi adınıza açılan hesabda saxlanılır və Almaniyaya çatdıqdan sonra hər ay bank hesabınıza köçürülür."
+            ]
+          },
+          {
+            "title": "2. Dövlət Tələbə Tibbi Sığortası (~€130/ay), VIDEX və Səfirlik Müsahibəsi",
+            "body": "Səfirlik və ya viza mərkəzində (Visametric / TLScontact) sənədlərin düzgün təqdimatı viza müddətini sürətləndirir:",
+            "bullets": [
+              "İkili Tibbi Sığorta Paketi: Viza üçün həm ilk 90 günü əhatə edən səyahət sığortası (Incoming), həm də Alman dövlət tələbə sığortası (TK, DAK, AOK — 30 yaşdan aşağı tələbələr üçün ayda ~€130) tələb olunur.",
+              "VIDEX Forması və Motivasiya Məktubu: Onlayn VIDEX anketindəki bütün tarixlər CV və təhsil sənədlərinizlə tam üst-üstə düşməlidir.",
+              "Konsulluq Müsahibəsinə Hazırlıq: Viza zabiti universitet və şəhər seçiminizi, dərs proqramını və məzuniyyət sonrası planlarınızı yoxlayır."
+            ]
+          },
+          {
+            "title": "3. Almaniyaya Çatdıqdan Sonra İlk 14 Gündə 4 Vacib Addım",
+            "body": "Almaniyaya uçduqdan sonra bloklanmış hesabdan aylıq ödənişləri almaq və oturum kartı əldə etmək üçün bu addımlar icra edilir:",
+            "bullets": [
+              "1) Şəhər Qeydiyyatı (Anmeldung beim Bürgeramt): Kirayə müqaviləsi (Wohnungsgeberbestätigung) ilə bələdiyyədə ünvan qeydiyyatı və Meldebescheinigung alınması.",
+              "2) Alman Bank Hesabı (Girokonto) Açılması: Alman IBAN hesabınızın Fintiba/Expatrio tətbiqinə qoşulması.",
+              "3) Universitet Qeydiyyatı (Immatrikulation) və Sığorta Aktivasiyası: Тələbə biletinin və Semesterticket-in təhvil alınması.",
+              "4) Oturum İcazəsi (Aufenthaltstitel): Miqrasiya İdarəsinə (Ausländerbehörde) müraciət edərək elektron oturum kartının (eAT) alınması."
+            ]
+          }
+        ],
+        "howto_title": "5 Addımda Almaniya Tələbə Vizası (Milli D-Viza)",
+        "howto_steps": [
+          {
+            "name": "Qəbul Məktubu və ya Müqavilə Əldə Edin",
+            "text": "Universitet/Studienkolleg Zulassung məktubunu və ya ZAV təsdiqli Ausbildungsvertrag müqaviləsini alın."
+          },
+          {
+            "name": "Sperrkonto Açın və Məbləği Köçürün",
+            "text": "Fintiba və ya Expatrio hesabı açaraq €11,904 (universitet) və ya €13,092 (kollec/dil) yatırın və rəsmi təsdiq sənədini yükləyin."
+          },
+          {
+            "name": "Tələbə və Incoming Tibbi Sığortasını Rəsmiləşdirin",
+            "text": "TK/DAK/AOK dövlət tələbə sığortası və ilk günlər üçün Incoming sığorta paketini əldə edin."
+          },
+          {
+            "name": "VIDEX Doldurun və Səfirlik Müsahibəsindən Keçin",
+            "text": "Əsl sənədləri və 2 dəst A4 surətləri hazırlayın, €75 rüsumu ödəyin və müsahibədən keçin."
+          },
+          {
+            "name": "Almaniyaya Uçun, Anmeldung Edin və Hesabı Aktivləşdirin",
+            "text": "Milli D-Viza ilə Almaniyaya daxil olun, ünvan qeydiyyatı edin və aylıq Sperrkonto ödənişlərini aktivləşdirin."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Niyə Studienkolleg və Dil Vizası üçün €1,091/ay, universitet üçün isə €992/ay tələb olunur?",
+            "a": "Birbaşa universitet qəbulu olan tələbələr üçün standart BAföG norması (€992/ay) tətbiq edilir. Studienkolleg, dil kursu və Studienbewerber müraciətçiləri üçün isə Almaniya XİN +10% qaydası ilə ayda €1,091 tələb edir."
+          },
+          {
+            "q": "Rəsmi Zaminlik Sənədi (Verpflichtungserklärung) Sperrkonto-nu əvəz edə bilərmi?",
+            "a": "Bəli, Almaniyada yaşayan və kifayət qədər rəsmi gəliri olan şəxs Ausländerbehörde-dən təhsil məqsədli Verpflichtungserklärung alarsa, bloklanmış hesab tələb olunmur."
+          },
+          {
+            "q": "Almaniya tələbə vizası neçə müddətə çıxır?",
+            "a": "Səfirlik və ya viza mərkəzində barmaq izi və sənəd təqdimatından sonra proses adətən 4–8 həftə çəkir."
+          },
+          {
+            "q": "Sperrkonto-dakı pulu Almaniyada birdəfəyə çıxarmaq mümkündürmü?",
+            "a": "Xeyr, qanunvericiliyə əsasən bloklanmış hesab hər ay yalnız illik məbləğin 1/12 hissəsini (€992 və ya €1,091) cari hesabınıza köçürür."
+          }
+        ],
+        "cta_primary": "Sperrkonto Kalkulyatorunda Büdcənizi Hesablayın",
+        "cta_gpa": "9 Bəndlik Pulsuz Səfirlik Çek-listini Aç",
+        "cta_audit": "1-ə-1 Viza Strategiyası Sessiyası (€59)"
+      }
     }
   }
 };

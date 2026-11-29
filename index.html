@@ -32,7 +32,8 @@
 
   <!-- Favicon & AI Discovery -->
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
-  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Guide" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Summary" />
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-Full.txt Complete AI Knowledge Base" />
 
   <!-- Google Fonts: Vazirmatn (Persian RTL) + Plus Jakarta Sans & Inter (DE/EN/AZ LTR) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,7 +43,7 @@
   <!-- Stylesheet -->
   <link rel="stylesheet" href="/assets/css/styles.css" />
 
-  <!-- JSON-LD Structured Data (EducationalOrganization + FAQPage) -->
+  <!-- JSON-LD Structured Data (EducationalOrganization + BreadcrumbList + FAQPage + HowTo) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,7 +56,7 @@
     "سبک ژرمن",
     "Sabke German Bildungsberatung"
   ],
-  "url": "https://www.sabkegerman.com",
+  "url": "https://www.sabkegerman.com/",
   "logo": "https://www.sabkegerman.com/assets/images/favicon.svg",
   "image": "https://www.sabkegerman.com/assets/images/hero-campus.jpg",
   "description": "موسسه سبک ژرمن (Sabke German)؛ مرجع تخصصی پذیرش دانشگاه‌های آلمان، دبیرستان‌های شبانه‌روزی، کالج Studienkolleg، آوسبیلدونگ با حقوق ماهیانه و خدمات ویزا و اسکان در برلین و مونیخ.",
@@ -84,6 +85,20 @@
   "sameAs": [
     "https://t.me/SabkeGermanOfficial",
     "https://wa.me/490000000000"
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "سبک ژرمن",
+      "item": "https://www.sabkegerman.com/"
+    }
   ]
 }
 </script>
@@ -143,6 +158,52 @@
   ]
 }
 </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "۶ گام شفاف تا نشستن در کلاس درس یا محیط کار در آلمان",
+  "description": "فرآیند مهاجرت شما در پورتال اختصاصی سبک ژرمن مرحله به مرحله قابل پیگیری است.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "مشاوره اولیه و آنالیز تخصصی پرونده",
+      "text": "بررسی دقیق ریزنمرات، سوابق، سن و بودجه و انتخاب بهترین دانشگاه‌ها، مدارس یا کارفرمایان آوسبیلدونگ."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "ترجمه رسمی مدارک و نگارش رزومه و SOP",
+      "text": "آماده‌سازی ترجمه‌های رسمی، نگارش Lebenslauf و انگیزه‌نامه استاندارد آلمان و تایید مدارک."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "اخذ نامه پذیرش رسمی (Zulassung) یا قرارداد",
+      "text": "ارسال اپلیکیشن‌ها از طریق Uni-Assist و پورتال دانشگاه‌ها و دریافت نامه پذیرش یا قرارداد آوسبیلدونگ."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "افتتاح حساب بلوکه (Sperrkonto) و بیمه سلامت",
+      "text": "راه‌اندازی حساب Fintiba/Expatrio و صدور بیمه درمانی دولتی آلمان (TK / DAK / AOK) جهت ارائه به سفارت."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "مصاحبه سفارت و صدور ویزای ملی آلمان",
+      "text": "برگزاری جلسات شبیه‌سازی مصاحبه، تکمیل فرم Videx، حضور در سفارت و دریافت ویزای تایپ D آلمان."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "پرواز، استقبال فرودگاهی و ثبت‌نام در آلمان",
+      "text": "استقبال تیم ما در فرودگاه آلمان، تحویل اتاق خوابگاه، ثبت آدرس شهری (Anmeldung) و شروع تحصیل."
+    }
+  ]
+}
+</script>
 
   <!-- Vercel Web Analytics -->
   <script defer src="/_vercel/insights/script.js"></script>
@@ -165,14 +226,14 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="#pathways" class="nav-link" data-i18n="nav.pathways">مسیرهای تحصیلی</a>
-        <a href="#services" class="nav-link" data-i18n="nav.services">خدمات صفر تا صد</a>
+        <a href="/studienkolleg" class="nav-link" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">کالج Studienkolleg</a>
+        <a href="/ausbildung" class="nav-link" data-page-slug="ausbildung" data-i18n="nav.ausbildung">آوسبیلدونگ (با حقوق)</a>
+        <a href="/university-study" class="nav-link" data-page-slug="university-study" data-i18n="nav.university_study">تحصیل دانشگاهی</a>
+        <a href="/visa-guide" class="nav-link" data-page-slug="visa-guide" data-i18n="nav.visa_guide">راهنمای ویزا و حساب بلوکه</a>
         <a href="#assessment" class="nav-link" data-i18n="nav.calculator">ارزیابی هوشمند</a>
-        <a href="#roadmap" class="nav-link" data-i18n="nav.roadmap">نقشه راه</a>
         <a href="#pricing" class="nav-link" data-i18n="nav.pricing">پکیجها</a>
-        <a href="#stories" class="nav-link" data-i18n="nav.stories">پروندههای موفق</a>
-        <a href="#faq" class="nav-link" data-i18n="nav.faq">سوالات متداول</a>
-        <a href="#contact" class="nav-link" data-i18n="nav.contact">تماس و مشاوره</a>
+        <a href="/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">محاسبه‌گر معدل آلمانی</a>
+        <a href="/transparency" class="nav-link" data-transparency-link data-i18n="nav.transparency">اعتبار و شفافیت</a>
       </nav>
 
       <div class="header-controls">
@@ -316,7 +377,7 @@
     </section>
 
     <!-- ======================================================================
-         B. 5 CORE EDUCATIONAL & MIGRATION PATHWAYS (Interactive Tabs)
+         B. 5 CORE EDUCATIONAL & MIGRATION PATHWAYS (Interactive Tabs + Dedicated Guides)
          ====================================================================== -->
     <section class="section" id="pathways">
       <div class="container">
@@ -324,6 +385,12 @@
           <div class="eyebrow" data-i18n="pathways.eyebrow">مسیرهای مهاجرت تحصیلی به آلمان</div>
           <h2 class="section-title" data-i18n="pathways.title">پنج مسیر اصلی برای ورود قانونی و ساختارمند به سیستم آموزشی آلمان</h2>
           <p class="section-subtitle" data-i18n="pathways.subtitle">متناسب با سن، مدرک تحصیلی، سطح زبان و بودجه شما، بهترین استراتژی ورود به آلمان را طراحی می‌کنیم. (تصمیم نهایی پذیرش و صدور ویزا منحصراً بر عهده دانشگاه‌ها و سفارت آلمان است.)</p>
+          <div class="pathway-guides-bar" style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.6rem; margin-top:1.15rem;">
+            <a href="/studienkolleg" data-page-slug="studienkolleg" class="pathway-pill pathway-pill-gold">🏛 <span data-i18n="nav.studienkolleg">کالج Studienkolleg</span> →</a>
+            <a href="/ausbildung" data-page-slug="ausbildung" class="pathway-pill pathway-pill-gold">⚙️ <span data-i18n="nav.ausbildung">آوسبیلدونگ (با حقوق)</span> →</a>
+            <a href="/university-study" data-page-slug="university-study" class="pathway-pill pathway-pill-gold">🎓 <span data-i18n="nav.university_study">تحصیل دانشگاهی</span> →</a>
+            <a href="/visa-guide" data-page-slug="visa-guide" class="pathway-pill pathway-pill-gold">🛂 <span data-i18n="nav.visa_guide">راهنمای ویزا و حساب بلوکه</span> →</a>
+          </div>
         </div>
 
         <div class="pathways-tabs-nav" id="pathways-tabs-nav" role="tablist">
@@ -1362,12 +1429,12 @@
         <div>
           <h3 class="footer-title" data-i18n="footer.col_pathways">مسیرهای مهاجرت</h3>
           <div class="footer-links">
-            <a href="#pathways">University (Bachelor / Master / PhD)</a>
-            <a href="#pathways">Gymnasium &amp; Boarding (Internat)</a>
-            <a href="#pathways">Studienkolleg (M / T / W / G-Kurs)</a>
-            <a href="#pathways">Duale Ausbildung (€1,050–€1,400/mo)</a>
-            <a href="#cost-calculator">Sperrkonto (€992 / €1,091 per mo)</a>
-            <a href="#visa-checklist">Free Visa Document Checklist</a>
+            <a href="/university-study" data-page-slug="university-study" data-i18n="nav.university_study">تحصیل دانشگاهی</a>
+            <a href="/studienkolleg" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">کالج Studienkolleg</a>
+            <a href="/ausbildung" data-page-slug="ausbildung" data-i18n="nav.ausbildung">آوسبیلدونگ (با حقوق)</a>
+            <a href="/visa-guide" data-page-slug="visa-guide" data-i18n="nav.visa_guide">راهنمای ویزا و حساب بلوکه</a>
+            <a href="/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">محاسبه‌گر معدل آلمانی</a>
+            <a href="/transparency" data-transparency-link data-i18n="nav.transparency">اعتبار و شفافیت</a>
           </div>
         </div>
 
