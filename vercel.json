@@ -48,6 +48,26 @@
       "destination": "/az/transparency/index.html"
     },
     {
+      "source": "/tools/gpa-calculator",
+      "destination": "/tools/gpa-calculator/index.html"
+    },
+    {
+      "source": "/fa/tools/gpa-calculator",
+      "destination": "/fa/tools/gpa-calculator/index.html"
+    },
+    {
+      "source": "/de/tools/gpa-calculator",
+      "destination": "/de/tools/gpa-calculator/index.html"
+    },
+    {
+      "source": "/en/tools/gpa-calculator",
+      "destination": "/en/tools/gpa-calculator/index.html"
+    },
+    {
+      "source": "/az/tools/gpa-calculator",
+      "destination": "/az/tools/gpa-calculator/index.html"
+    },
+    {
       "source": "/impressum",
       "destination": "/impressum/index.html"
     },

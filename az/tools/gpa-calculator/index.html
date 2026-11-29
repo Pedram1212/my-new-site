@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="az" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alman GPA Kalkulyatoru (Bavariya Formulu) | Sabke German</title>
+  <meta name="description" content="20 ballıq ortalama balınızı rəsmi Almaniya qiymətləndirmə sisteminə (1.00–4.00) Modifizierte Bayerische Formel (Nmin 10 və ya 12) ilə dəqiq çevirin." />
+  <meta name="keywords" content="Alman GPA Kalkulyatoru, Bavariya Formulu, Bayerische Formel, Uni-Assist bal çevirmə, Almaniya universitet balı" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.sabkegerman.com/az/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/tools/gpa-calculator" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Modifikasiya olunmuş Bavariya Formulu nədir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almaniya Təhsil Nazirləri Konfransı (KMK) tərəfindən təsdiqlənmiş və Uni-Assist tərəfindən xarici balları Almaniyanın 1.0–4.0 şkalasına çevirmək üçün istifadə olunan rəsmi düsturdur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nmin = 10 yoxsa Nmin = 12 seçməliyəm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standart orta məktəb və Bakalavr diplomları üçün adətən 10.00 seçilir. Magistratura və ya xüsusi tələbi olan universitetlər üçün 12.00 seçilə bilər."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Almaniyada Magistratura üçün hansı Alman balı tələb olunur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bir çox rəqabətli proqramlar 2.50 və ya daha yaxşı bal tələb edir, lakin NC-frei proqramlar 2.60–3.50 aralığında da qəbul verir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uni-Assist balı yuvarlaqlaşdırırmı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uni-Assist adətən VPD sənədində çevrilmiş balı vergüldən sonra bir rəqəmlə göstərir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Balım 2.50-dən yuxarı (pis) çıxarsa nə edə bilərəm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NC-frei dövlət universitetləri, Hochschule proqramları və ya maaşlı Duale Ausbildung sizin üçün əla alternativlərdir."
+      }
+    }
+  ]
+}
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="german-tricolor-bar" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/az" class="brand-logo" aria-label="Sabke German Home">
+        <img src="/assets/images/favicon.svg" alt="Sabke German Crest" class="brand-crest" width="42" height="42" />
+        <div class="brand-text">
+          <span class="brand-name">Sabke German</span>
+          <span class="brand-tagline">TƏHSİL VƏ MİQRASİYA • BERLİN</span>
+        </div>
+      </a>
+
+      <nav class="main-nav nav-links" aria-label="Primary Navigation">
+        <a href="/az#pathways" class="nav-link">Təhsil İstiqamətləri</a>
+        <a href="/az#services" class="nav-link">Tam Xidmətlər</a>
+        <a href="/az#assessment" class="nav-link">Şans Hesablayıcısı</a>
+        <a href="/az#roadmap" class="nav-link">Yol Xəritəsi</a>
+        <a href="/az#pricing" class="nav-link">Paketlər</a>
+        <a href="/az/tools/gpa-calculator" class="nav-link">Alman GPA Kalkulyatoru</a>
+        <a href="/az#faq" class="nav-link">Suallar (FAQ)</a>
+        <a href="/az#contact" class="nav-link">Əlaqə və Konsultasiya</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <a href="/fa/tools/gpa-calculator" class="lang-btn " title="فارسی"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
+          <a href="/de/tools/gpa-calculator" class="lang-btn " title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
+          <a href="/en/tools/gpa-calculator" class="lang-btn " title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
+          <a href="/az/tools/gpa-calculator" class="lang-btn active" title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark or Light Mode">
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="/az#contact" class="btn btn-primary header-cta">Konsultasiya Bron Et</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container" style="max-width: 980px;">
+        <div class="section-header" style="margin-bottom: 2.25rem;">
+          <div class="eyebrow">PULSUZ QƏBUL ALƏTİ • MODIFIZIERTE BAYERISCHE FORMEL</div>
+          <h1 class="section-title">Alman GPA Kalkulyatoru (Bavariya Formulu)</h1>
+          <p class="section-subtitle">20 ballıq sistemdəki ortalama balınızı (Nd) daxil edin və minimum keçid balını (10 və ya 12) seçərək Almaniya qiymət ekvivalentinizi dərhal hesablayın.</p>
+        </div>
+
+        <!-- Interactive Modified Bavarian Formula Card -->
+        <div class="gpa-tool-card" id="gpa-calculator-tool">
+          <div class="gpa-tool-grid">
+            <div class="gpa-input-panel">
+              <div class="contact-field-group">
+                <label class="contact-label" for="gpa-nd-input">Ortalama Balınız (Nd — 20 üzərindən):</label>
+                <input type="number" id="gpa-nd-input" class="contact-input gpa-number-input" min="0" max="20" step="0.01" value="17.00" dir="ltr" />
+                <input type="range" id="gpa-nd-slider" class="range-slider" min="0" max="20" step="0.05" value="17.00" aria-label="GPA Slider" />
+                <span class="contact-privacy-note">0.00 ilə 20.00 arasında rəqəm daxil edin (standart: 17.00)</span>
+              </div>
+
+              <div class="contact-field-group" style="margin-top: 1.25rem;">
+                <label class="contact-label">Minimum Keçid Balı (Nmin):</label>
+                <div class="gpa-nmin-pills">
+                  <button type="button" class="cost-pill-btn active" data-nmin="10">10.00 — Standart (Orta məktəb və Bakalavr)</button>
+                  <button type="button" class="cost-pill-btn" data-nmin="12">12.00 — Magistratura / Xüsusi qurumlar</button>
+                </div>
+              </div>
+
+              <div class="gpa-formula-box">
+                <div class="gpa-formula-label">Rəsmi Modifikasiya Olunmuş Bavariya Formulu:</div>
+                <code class="gpa-formula-code" id="gpa-formula-preview" dir="ltr">1 + 3 × ((20.00 − 17.00) / (20.00 − 10.00)) = 1.90</code>
+                <div class="gpa-nmax-note">Maksimum Bal (Nmax): 20.00</div>
+              </div>
+            </div>
+
+            <div class="gpa-result-panel">
+              <div>
+                <div class="cost-total-caption">Almaniya Sistemindəki Balınız</div>
+                <div class="gpa-result-number" id="gpa-german-value" dir="ltr">1.90</div>
+                <div class="gpa-grade-badge" id="gpa-grade-badge">Gut (Yaxşı • 1.51 – 2.50)</div>
+                <p class="gpa-grade-tip" id="gpa-grade-tip">Güclü nəticə! Almaniyanın ödənişsiz dövlət universitetlərində əksər Magistratura proqramlarının (≤ 2.50) tələblərinə cavab verir.</p>
+              </div>
+
+              <div class="gpa-result-actions">
+                <a href="/az#assessment&gpa=17.00" id="gpa-to-assessment-cta" data-assessment-base="/az#assessment" class="btn btn-primary" style="width:100%; justify-content:center;">
+                  <span>Bu GPA ilə Uyğun İstiqamətləri Yoxla →</span>
+                </a>
+                <a href="/az#contact" class="btn hero-btn-secondary" style="width:100%; justify-content:center;">
+                  <span>Yazılı Sənəd Yoxlanışı Sifariş Et (€29)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cost-source-note" style="margin-top: 1.5rem;">
+            ⚖️ Rəsmi Qeyd: Bu kalkulyator standart Bavariya Formulu əsasında ilkin təxmin təqdim edir. Yekun və rəsmi bal çevrilməsi yalnız Uni-Assist və ya qəbul edən Almaniya universiteti tərəfindən müəyyən edilir.
+          </div>
+        </div>
+
+        <!-- SEO Educational Guide -->
+        <article class="legal-page-card gpa-guide-card" style="margin-top: 2.25rem;">
+          <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.9rem; color: var(--text-primary);">Almaniya Universitetlərinin Qiymətləndirmə Sistemi Necə İşləyir?</h2>
+          <div class="legal-prose">
+          <p>Əksər ölkələrdən fərqli olaraq Almaniyada qiymət şkalası tərsinədir: 1.00 ən yüksək bal (Sehr gut), 4.00 isə minimum keçid balıdır (Ausreichend).</p>
+          <p>Almaniya universitetləri və Uni-Assist xarici qiymətləri rəsmi Bavariya Formulu (Modifizierte Bayerische Formel) ilə çevirir: Alman Balı = 1 + 3 × ((Nmax − Nd) / (Nmax − Nmin)).</p>
+          <p>Burada Nmax şkalanın maksimum balı (20.00), Nd sizin orta balınız, Nmin isə diplom almaq üçün tələb olunan minimum keçid balıdır (10.00 və ya 12.00).</p>
+          </div>
+        </article>
+
+        <!-- Localized 5-Question FAQ -->
+        <div style="margin-top: 2.5rem;">
+          <h2 class="section-title" style="font-size: 1.5rem; text-align: center; margin-bottom: 1.5rem;">Almaniya Bal Çevirməsi Haqqında Tez-Tez Verilən Suallar</h2>
+          <div class="faq-container" id="gpa-faq-accordion">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Modifikasiya olunmuş Bavariya Formulu nədir?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Almaniya Təhsil Nazirləri Konfransı (KMK) tərəfindən təsdiqlənmiş və Uni-Assist tərəfindən xarici balları Almaniyanın 1.0–4.0 şkalasına çevirmək üçün istifadə olunan rəsmi düsturdur.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Nmin = 10 yoxsa Nmin = 12 seçməliyəm?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Standart orta məktəb və Bakalavr diplomları üçün adətən 10.00 seçilir. Magistratura və ya xüsusi tələbi olan universitetlər üçün 12.00 seçilə bilər.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Almaniyada Magistratura üçün hansı Alman balı tələb olunur?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Bir çox rəqabətli proqramlar 2.50 və ya daha yaxşı bal tələb edir, lakin NC-frei proqramlar 2.60–3.50 aralığında da qəbul verir.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Uni-Assist balı yuvarlaqlaşdırırmı?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Uni-Assist adətən VPD sənədində çevrilmiş balı vergüldən sonra bir rəqəmlə göstərir.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Balım 2.50-dən yuxarı (pis) çıxarsa nə edə bilərəm?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>NC-frei dövlət universitetləri, Hochschule proqramları və ya maaşlı Duale Ausbildung sizin üçün əla alternativlərdir.</p>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <div>© 2026 Sabke German. Bütün hüquqlar qorunur.</div>
+        <div class="footer-legal-links">
+          <a href="/az/transparency">Şəffaflıq və Standartlar</a>
+          <a href="/impressum">Impressum (Hüquqi Məlumat)</a>
+          <a href="/datenschutz">Datenschutzerklärung (GDPR Məxfilik)</a>
+          <a href="/az">Sabke German</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/i18n-data.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>

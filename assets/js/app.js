@@ -817,9 +817,12 @@
       );
     }
 
-    // Update transparency page links to match active language
+    // Update transparency & GPA tool links to match active language
     document.querySelectorAll('[data-transparency-link]').forEach((el) => {
       el.setAttribute('href', lang === 'fa' ? '/transparency' : `/${lang}/transparency`);
+    });
+    document.querySelectorAll('[data-gpa-tool-link]').forEach((el) => {
+      el.setAttribute('href', lang === 'fa' ? '/tools/gpa-calculator' : `/${lang}/tools/gpa-calculator`);
     });
 
     const feedbackEl = document.getElementById('contact-form-feedback');
@@ -1289,6 +1292,124 @@
     }
   }
 
+  /* --------------------------------------------------------------------------
+     10. STANDALONE GERMAN GPA CALCULATOR (Modifizierte Bayerische Formel)
+     -------------------------------------------------------------------------- */
+  function initGpaCalculator() {
+    const toolRoot = document.getElementById('gpa-calculator-tool');
+    if (!toolRoot) return;
+
+    const ndInput = document.getElementById('gpa-nd-input');
+    const ndSlider = document.getElementById('gpa-nd-slider');
+    const nminBtns = document.querySelectorAll('[data-nmin]');
+    const valEl = document.getElementById('gpa-german-value');
+    const badgeEl = document.getElementById('gpa-grade-badge');
+    const tipEl = document.getElementById('gpa-grade-tip');
+    const formulaEl = document.getElementById('gpa-formula-preview');
+    const ctaEl = document.getElementById('gpa-to-assessment-cta');
+
+    let nMin = 10;
+    const nMax = 20;
+
+    function updateGpaOutput(rawVal) {
+      const dict = getDict();
+      const g = dict && dict.gpa_tool ? dict.gpa_tool : null;
+      let nd = parseFloat(rawVal);
+      if (Number.isNaN(nd)) nd = 17.0;
+      nd = Math.max(0, Math.min(20, nd));
+
+      if (ndInput && document.activeElement !== ndInput) {
+        ndInput.value = nd.toFixed(2);
+      }
+      if (ndSlider) {
+        ndSlider.value = nd.toFixed(2);
+      }
+
+      if (ctaEl) {
+        const base = ctaEl.getAttribute('data-assessment-base') || '/#assessment';
+        const parts = base.split('#');
+        const path = parts[0] || '/';
+        const hash = parts[1] ? `#${parts[1]}` : '#assessment';
+        ctaEl.setAttribute('href', `${path}?gpa=${nd.toFixed(2)}${hash}`);
+      }
+
+      if (nd < nMin) {
+        if (valEl) valEl.textContent = '> 4.00';
+        if (formulaEl) {
+          formulaEl.textContent = `Nd (${nd.toFixed(2)}) < Nmin (${nMin.toFixed(2)}) → > 4.00`;
+        }
+        if (badgeEl && g) {
+          badgeEl.textContent = g.below_min_badge;
+          badgeEl.className = 'gpa-grade-badge below-min';
+        }
+        if (tipEl && g) {
+          tipEl.textContent = g.below_min_tip;
+        }
+        return;
+      }
+
+      // Official Modified Bavarian Formula: 1 + 3 * ((Nmax - Nd) / (Nmax - Nmin))
+      const rawGerman = 1 + 3 * ((nMax - nd) / (nMax - nMin));
+      const clampedGerman = Math.max(1.0, Math.min(4.0, rawGerman));
+      const formattedGerman = clampedGerman.toFixed(2);
+
+      if (valEl) valEl.textContent = formattedGerman;
+      if (formulaEl) {
+        formulaEl.textContent = `1 + 3 × ((20.00 − ${nd.toFixed(2)}) / (20.00 − ${nMin.toFixed(2)})) = ${formattedGerman}`;
+      }
+
+      if (g && g.grades) {
+        let tier = g.grades.ausreichend;
+        let cls = 'ausreichend';
+        if (clampedGerman <= 1.5) {
+          tier = g.grades.sehr_gut;
+          cls = 'sehr-gut';
+        } else if (clampedGerman <= 2.5) {
+          tier = g.grades.gut;
+          cls = 'gut';
+        } else if (clampedGerman <= 3.5) {
+          tier = g.grades.befriedigend;
+          cls = 'befriedigend';
+        }
+        if (badgeEl) {
+          badgeEl.textContent = tier.badge;
+          badgeEl.className = `gpa-grade-badge ${cls}`;
+        }
+        if (tipEl) {
+          tipEl.textContent = tier.tip;
+        }
+      }
+    }
+
+    if (ndInput) {
+      ndInput.addEventListener('input', () => updateGpaOutput(ndInput.value));
+      ndInput.addEventListener('blur', () => {
+        let v = parseFloat(ndInput.value);
+        if (Number.isNaN(v)) v = 17.0;
+        v = Math.max(0, Math.min(20, v));
+        ndInput.value = v.toFixed(2);
+        updateGpaOutput(v);
+      });
+    }
+
+    if (ndSlider) {
+      ndSlider.addEventListener('input', () => {
+        if (ndInput) ndInput.value = parseFloat(ndSlider.value).toFixed(2);
+        updateGpaOutput(ndSlider.value);
+      });
+    }
+
+    nminBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        nMin = parseInt(btn.getAttribute('data-nmin'), 10) || 10;
+        nminBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        updateGpaOutput(ndInput ? ndInput.value : 17.0);
+      });
+    });
+
+    updateGpaOutput(ndInput ? ndInput.value : 17.0);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     applyTheme(state.theme);
 
@@ -1300,8 +1421,18 @@
         ? queryLang
         : document.documentElement.lang || 'fa';
 
+    // If arriving from GPA Calculator (?gpa=...), pre-select matching GPA option in #assessment
+    const queryGpa = parseFloat(params.get('gpa'));
+    if (!Number.isNaN(queryGpa)) {
+      if (queryGpa >= 18) state.wizard.gpa = 'above_18';
+      else if (queryGpa >= 16) state.wizard.gpa = '16_18';
+      else if (queryGpa >= 14) state.wizard.gpa = '14_16';
+      else state.wizard.gpa = 'below_14';
+    }
+
     setLanguage(initialLang, false);
     initEvents();
+    initGpaCalculator();
 
     // Show GDPR Cookie Consent banner if not yet accepted
     if (!localStorage.getItem('sabke_cookie_consent')) {

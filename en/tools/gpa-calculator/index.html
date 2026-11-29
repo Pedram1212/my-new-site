@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>German GPA Calculator (Modified Bavarian Formula) | Sabke German</title>
+  <meta name="description" content="Convert your 20-point GPA to the official German grading scale (1.00–4.00) using the Modified Bavarian Formula (Nmin 10 or 12) for German universities &amp; Uni-Assist." />
+  <meta name="keywords" content="German GPA Calculator, Bavarian Formula, Modifizierte Bayerische Formel, Uni-Assist Grade Converter, Convert 20 scale to German grade" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.sabkegerman.com/en/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/tools/gpa-calculator" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the Modified Bavarian Formula?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is the official formula endorsed by the German Standing Conference of Ministers of Education (KMK) and used by Uni-Assist and German universities to convert foreign GPAs into the 1.0–4.0 German scale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I select Nmin = 10 or Nmin = 12?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Select 10.00 for standard Iranian High School diplomas and Bachelor's degrees. Select 12.00 if your Master's degree or specific university requires 12/20 as the minimum graduation/passing threshold."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What German grade do I need for a Master's degree in Germany?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many competitive Master's programs require a German grade of 2.50 or better (approx. 15.0/20 with Nmin=10), while NC-frei (open-admission) programs accept grades between 2.60 and 3.50."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Uni-Assist round the converted German grade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uni-Assist typically reports the converted grade to one decimal place on its VPD (Vorprüfungsdokumentation) certificate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my converted German grade is above 2.50?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You still have strong options in NC-frei public university programs, Universities of Applied Sciences (Hochschulen), or salaried Duale Ausbildung."
+      }
+    }
+  ]
+}
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="german-tricolor-bar" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/en" class="brand-logo" aria-label="Sabke German Home">
+        <img src="/assets/images/favicon.svg" alt="Sabke German Crest" class="brand-crest" width="42" height="42" />
+        <div class="brand-text">
+          <span class="brand-name">Sabke German</span>
+          <span class="brand-tagline">EDUCATION &amp; MIGRATION • BERLIN</span>
+        </div>
+      </a>
+
+      <nav class="main-nav nav-links" aria-label="Primary Navigation">
+        <a href="/en#pathways" class="nav-link">Study Pathways</a>
+        <a href="/en#services" class="nav-link">End-to-End Services</a>
+        <a href="/en#assessment" class="nav-link">Eligibility Check</a>
+        <a href="/en#roadmap" class="nav-link">Roadmap</a>
+        <a href="/en#pricing" class="nav-link">Packages</a>
+        <a href="/en/tools/gpa-calculator" class="nav-link">German GPA Calculator</a>
+        <a href="/en#faq" class="nav-link">FAQ</a>
+        <a href="/en#contact" class="nav-link">Contact &amp; Consult</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <a href="/fa/tools/gpa-calculator" class="lang-btn " title="فارسی"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
+          <a href="/de/tools/gpa-calculator" class="lang-btn " title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
+          <a href="/en/tools/gpa-calculator" class="lang-btn active" title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
+          <a href="/az/tools/gpa-calculator" class="lang-btn " title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark or Light Mode">
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="/en#contact" class="btn btn-primary header-cta">Book Consultation</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container" style="max-width: 980px;">
+        <div class="section-header" style="margin-bottom: 2.25rem;">
+          <div class="eyebrow">FREE ADMISSIONS TOOL • MODIFIED BAVARIAN FORMULA</div>
+          <h1 class="section-title">German GPA Calculator (Modified Bavarian Formula)</h1>
+          <p class="section-subtitle">Enter your cumulative GPA (0.00–20.00) and select your institution&#x27;s minimum passing grade (10 or 12) to instantly calculate your equivalent German grade.</p>
+        </div>
+
+        <!-- Interactive Modified Bavarian Formula Card -->
+        <div class="gpa-tool-card" id="gpa-calculator-tool">
+          <div class="gpa-tool-grid">
+            <div class="gpa-input-panel">
+              <div class="contact-field-group">
+                <label class="contact-label" for="gpa-nd-input">Your Cumulative GPA (Nd out of 20):</label>
+                <input type="number" id="gpa-nd-input" class="contact-input gpa-number-input" min="0" max="20" step="0.01" value="17.00" dir="ltr" />
+                <input type="range" id="gpa-nd-slider" class="range-slider" min="0" max="20" step="0.05" value="17.00" aria-label="GPA Slider" />
+                <span class="contact-privacy-note">Enter a value between 0.00 and 20.00 (default: 17.00)</span>
+              </div>
+
+              <div class="contact-field-group" style="margin-top: 1.25rem;">
+                <label class="contact-label">Minimum Passing Grade (Nmin):</label>
+                <div class="gpa-nmin-pills">
+                  <button type="button" class="cost-pill-btn active" data-nmin="10">10.00 — Standard (High School &amp; Bachelor&#x27;s)</button>
+                  <button type="button" class="cost-pill-btn" data-nmin="12">12.00 — Master&#x27;s / Specific Institutions</button>
+                </div>
+              </div>
+
+              <div class="gpa-formula-box">
+                <div class="gpa-formula-label">Official Modified Bavarian Formula:</div>
+                <code class="gpa-formula-code" id="gpa-formula-preview" dir="ltr">1 + 3 × ((20.00 − 17.00) / (20.00 − 10.00)) = 1.90</code>
+                <div class="gpa-nmax-note">Maximum Possible Grade (Nmax): 20.00</div>
+              </div>
+            </div>
+
+            <div class="gpa-result-panel">
+              <div>
+                <div class="cost-total-caption">Your Equivalent German Grade</div>
+                <div class="gpa-result-number" id="gpa-german-value" dir="ltr">1.90</div>
+                <div class="gpa-grade-badge" id="gpa-grade-badge">Gut (Good • 1.51 – 2.50)</div>
+                <p class="gpa-grade-tip" id="gpa-grade-tip">Strong profile! Meets the common ≤ 2.50 Master&#x27;s cutoff at most tuition-free German public universities.</p>
+              </div>
+
+              <div class="gpa-result-actions">
+                <a href="/en#assessment&gpa=17.00" id="gpa-to-assessment-cta" data-assessment-base="/en#assessment" class="btn btn-primary" style="width:100%; justify-content:center;">
+                  <span>Check Eligible Pathways with This GPA →</span>
+                </a>
+                <a href="/en#contact" class="btn hero-btn-secondary" style="width:100%; justify-content:center;">
+                  <span>Book Written Document Audit (€29)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cost-source-note" style="margin-top: 1.5rem;">
+            ⚖️ Official Disclaimer: This calculator provides an estimate based on the standard Modified Bavarian Formula. Only Uni-Assist or your admitting German university determines the final official grade conversion.
+          </div>
+        </div>
+
+        <!-- SEO Educational Guide -->
+        <article class="legal-page-card gpa-guide-card" style="margin-top: 2.25rem;">
+          <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.9rem; color: var(--text-primary);">How Does the German University Grading System Work?</h2>
+          <div class="legal-prose">
+          <p>Unlike 20-point or 4.0-point GPA systems where higher numbers are better, Germany uses an inverted 1.00 to 5.00 scale: 1.00 is the highest possible grade (Sehr gut) and 4.00 is the minimum passing grade (Ausreichend).</p>
+          <p>German universities and Uni-Assist convert international grades using the official Modified Bavarian Formula (Modifizierte Bayerische Formel): German Grade = 1 + 3 × ((Nmax − Nd) / (Nmax − Nmin)).</p>
+          <p>Here, Nmax is the maximum grade on your scale (20.00), Nd is your actual GPA, and Nmin is the minimum passing grade required to graduate (10.00 for standard High School/Bachelor&#x27;s, or 12.00 for Master&#x27;s/specific institutions).</p>
+          </div>
+        </article>
+
+        <!-- Localized 5-Question FAQ -->
+        <div style="margin-top: 2.5rem;">
+          <h2 class="section-title" style="font-size: 1.5rem; text-align: center; margin-bottom: 1.5rem;">Frequently Asked Questions About German Grade Conversion</h2>
+          <div class="faq-container" id="gpa-faq-accordion">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What is the Modified Bavarian Formula?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>It is the official formula endorsed by the German Standing Conference of Ministers of Education (KMK) and used by Uni-Assist and German universities to convert foreign GPAs into the 1.0–4.0 German scale.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Should I select Nmin = 10 or Nmin = 12?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Select 10.00 for standard Iranian High School diplomas and Bachelor&#x27;s degrees. Select 12.00 if your Master&#x27;s degree or specific university requires 12/20 as the minimum graduation/passing threshold.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What German grade do I need for a Master&#x27;s degree in Germany?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Many competitive Master&#x27;s programs require a German grade of 2.50 or better (approx. 15.0/20 with Nmin=10), while NC-frei (open-admission) programs accept grades between 2.60 and 3.50.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Does Uni-Assist round the converted German grade?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Uni-Assist typically reports the converted grade to one decimal place on its VPD (Vorprüfungsdokumentation) certificate.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What if my converted German grade is above 2.50?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>You still have strong options in NC-frei public university programs, Universities of Applied Sciences (Hochschulen), or salaried Duale Ausbildung.</p>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <div>© 2026 Sabke German. All rights reserved.</div>
+        <div class="footer-legal-links">
+          <a href="/en/transparency">Transparency &amp; Standards</a>
+          <a href="/impressum">Impressum (Legal Notice)</a>
+          <a href="/datenschutz">Datenschutzerklärung (GDPR Privacy)</a>
+          <a href="/en">Sabke German</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/i18n-data.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>

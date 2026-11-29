@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deutscher Notenrechner (Bayerische Formel) | Sabke German</title>
+  <meta name="description" content="Berechnen Sie Ihre deutsche Durchschnittsnote mit der offiziellen Modifizierten Bayerischen Formel (Notenskala 0–20 mit Nmin 10 oder 12) für Uni-Assist &amp; Hochschulen." />
+  <meta name="keywords" content="Bayerische Formel Rechner, Notenrechner Deutschland, Uni-Assist Notenumrechnung, Modifizierte Bayerische Formel, GPA Deutschland" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.sabkegerman.com/de/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="fa" href="https://www.sabkegerman.com/fa/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="de" href="https://www.sabkegerman.com/de/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="en" href="https://www.sabkegerman.com/en/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="az" href="https://www.sabkegerman.com/az/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="x-default" href="https://www.sabkegerman.com/tools/gpa-calculator" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was ist die Modifizierte Bayerische Formel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sie ist die von der Kultusministerkonferenz (KMK) empfohlene Standardformel zur Umrechnung ausländischer Schul- und Hochschulnoten in das deutsche 1,0–4,0-System."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wann wähle ich Nmin = 10 und wann Nmin = 12?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Für iranische Abitur- und Bachelorabschlüsse gilt meist Nmin = 10. Bei Masterabschlüssen oder bestimmten Fakultäten mit höherer Bestehensgrenze kann Nmin = 12 herangezogen werden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Note brauche ich für einen Master in Deutschland?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Viele zulassungsbeschränkte Masterprogramme verlangen mindestens 2.50. Bei NC-freien Studiengängen ist eine Zulassung oft auch mit 2.60 bis 3.50 möglich."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Berechnet Uni-Assist meine Note exakt genauso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uni-Assist wendet die Bayerische Formel auf Basis der offiziell bestätigten Notenskala Ihres Herkunftslandes an und weist das Ergebnis im VPD-Dokument meist auf eine Dezimalstelle genau aus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Optionen habe ich bei einer Note schlechter als 2.5?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zulassungsfreie Studiengänge (NC-frei), Fachhochschulen (HAW) oder eine vergütete duale Ausbildung bieten sehr gute Perspektiven."
+      }
+    }
+  ]
+}
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="german-tricolor-bar" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/de" class="brand-logo" aria-label="Sabke German Home">
+        <img src="/assets/images/favicon.svg" alt="Sabke German Crest" class="brand-crest" width="42" height="42" />
+        <div class="brand-text">
+          <span class="brand-name">Sabke German</span>
+          <span class="brand-tagline">BILDUNGSAGENTUR • BERLIN</span>
+        </div>
+      </a>
+
+      <nav class="main-nav nav-links" aria-label="Primary Navigation">
+        <a href="/de#pathways" class="nav-link">Bildungswege</a>
+        <a href="/de#services" class="nav-link">Rundum-Service</a>
+        <a href="/de#assessment" class="nav-link">Chancen-Rechner</a>
+        <a href="/de#roadmap" class="nav-link">Ablaufplan</a>
+        <a href="/de#pricing" class="nav-link">Pakete</a>
+        <a href="/de/tools/gpa-calculator" class="nav-link">Notenrechner (Bavarian)</a>
+        <a href="/de#faq" class="nav-link">FAQ</a>
+        <a href="/de#contact" class="nav-link">Kontakt &amp; Beratung</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <a href="/fa/tools/gpa-calculator" class="lang-btn " title="فارسی"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
+          <a href="/de/tools/gpa-calculator" class="lang-btn active" title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
+          <a href="/en/tools/gpa-calculator" class="lang-btn " title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
+          <a href="/az/tools/gpa-calculator" class="lang-btn " title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark or Light Mode">
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="/de#contact" class="btn btn-primary header-cta">Beratung buchen</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container" style="max-width: 980px;">
+        <div class="section-header" style="margin-bottom: 2.25rem;">
+          <div class="eyebrow">KOSTENLOSES WERKZEUG • MODIFIZIERTE BAYERISCHE FORMEL</div>
+          <h1 class="section-title">Deutscher Notenrechner (Modifizierte Bayerische Formel)</h1>
+          <p class="section-subtitle">Geben Sie Ihren Gesamtdurchschnitt (Skala 0–20) ein und wählen Sie die Mindestbestehensnote (Nmin 10 oder 12), um Ihre voraussichtliche deutsche Note sofort zu berechnen.</p>
+        </div>
+
+        <!-- Interactive Modified Bavarian Formula Card -->
+        <div class="gpa-tool-card" id="gpa-calculator-tool">
+          <div class="gpa-tool-grid">
+            <div class="gpa-input-panel">
+              <div class="contact-field-group">
+                <label class="contact-label" for="gpa-nd-input">Ihr aktueller Notendurchschnitt (Nd von 20):</label>
+                <input type="number" id="gpa-nd-input" class="contact-input gpa-number-input" min="0" max="20" step="0.01" value="17.00" dir="ltr" />
+                <input type="range" id="gpa-nd-slider" class="range-slider" min="0" max="20" step="0.05" value="17.00" aria-label="GPA Slider" />
+                <span class="contact-privacy-note">Wert zwischen 0.00 und 20.00 eingeben (Standard: 17.00)</span>
+              </div>
+
+              <div class="contact-field-group" style="margin-top: 1.25rem;">
+                <label class="contact-label">Mindestbestehensnote (Nmin):</label>
+                <div class="gpa-nmin-pills">
+                  <button type="button" class="cost-pill-btn active" data-nmin="10">10.00 — Standard (Schule &amp; Bachelor)</button>
+                  <button type="button" class="cost-pill-btn" data-nmin="12">12.00 — Master / spezifische Hochschulen</button>
+                </div>
+              </div>
+
+              <div class="gpa-formula-box">
+                <div class="gpa-formula-label">Offizielle Modifizierte Bayerische Formel:</div>
+                <code class="gpa-formula-code" id="gpa-formula-preview" dir="ltr">1 + 3 × ((20.00 − 17.00) / (20.00 − 10.00)) = 1.90</code>
+                <div class="gpa-nmax-note">Bestmögliche Note (Nmax): 20.00</div>
+              </div>
+            </div>
+
+            <div class="gpa-result-panel">
+              <div>
+                <div class="cost-total-caption">Ihre umgerechnete deutsche Note</div>
+                <div class="gpa-result-number" id="gpa-german-value" dir="ltr">1.90</div>
+                <div class="gpa-grade-badge" id="gpa-grade-badge">Gut (1.51 – 2.50)</div>
+                <p class="gpa-grade-tip" id="gpa-grade-tip">Starkes Ergebnis! Erfüllt die übliche Master-Zulassungsgrenze (oft ≤ 2.5) vieler staatlicher Hochschulen in Deutschland.</p>
+              </div>
+
+              <div class="gpa-result-actions">
+                <a href="/de#assessment&gpa=17.00" id="gpa-to-assessment-cta" data-assessment-base="/de#assessment" class="btn btn-primary" style="width:100%; justify-content:center;">
+                  <span>Passende Wege mit dieser Note prüfen →</span>
+                </a>
+                <a href="/de#contact" class="btn hero-btn-secondary" style="width:100%; justify-content:center;">
+                  <span>Offiziellen Dokumentencheck buchen (€29)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cost-source-note" style="margin-top: 1.5rem;">
+            ⚖️ Rechtlicher Hinweis: Dieser Rechner dient ausschließlich der unverbindlichen Orientierung. Die verbindliche offizielle Notenumrechnung erfolgt ausschließlich durch Uni-Assist oder die zulassende deutsche Hochschule.
+          </div>
+        </div>
+
+        <!-- SEO Educational Guide -->
+        <article class="legal-page-card gpa-guide-card" style="margin-top: 2.25rem;">
+          <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.9rem; color: var(--text-primary);">Wie funktioniert das deutsche Notensystem?</h2>
+          <div class="legal-prose">
+          <p>Im deutschen Hochschulsystem ist 1.00 die bestmögliche Note (Sehr gut) und 4.00 die Mindestbestehensnote (Ausreichend). Alles über 4.00 gilt als nicht bestanden.</p>
+          <p>Für die Umrechnung ausländischer Noten verwenden Uni-Assist und nahezu alle deutschen Hochschulen die Modifizierte Bayerische Formel: Deutsche Note = 1 + 3 × ((Nmax − Nd) / (Nmax − Nmin)).</p>
+          <p>Dabei steht Nmax für die maximal erreichbare Punktzahl (20.00), Nd für Ihre erreichte Durchschnittsnote und Nmin für die niedrigste Bestehensnote Ihres Abschlusses (typischerweise 10.00 oder 12.00).</p>
+          </div>
+        </article>
+
+        <!-- Localized 5-Question FAQ -->
+        <div style="margin-top: 2.5rem;">
+          <h2 class="section-title" style="font-size: 1.5rem; text-align: center; margin-bottom: 1.5rem;">Häufige Fragen zur deutschen Notenumrechnung</h2>
+          <div class="faq-container" id="gpa-faq-accordion">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Was ist die Modifizierte Bayerische Formel?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sie ist die von der Kultusministerkonferenz (KMK) empfohlene Standardformel zur Umrechnung ausländischer Schul- und Hochschulnoten in das deutsche 1,0–4,0-System.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Wann wähle ich Nmin = 10 und wann Nmin = 12?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Für iranische Abitur- und Bachelorabschlüsse gilt meist Nmin = 10. Bei Masterabschlüssen oder bestimmten Fakultäten mit höherer Bestehensgrenze kann Nmin = 12 herangezogen werden.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Welche Note brauche ich für einen Master in Deutschland?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Viele zulassungsbeschränkte Masterprogramme verlangen mindestens 2.50. Bei NC-freien Studiengängen ist eine Zulassung oft auch mit 2.60 bis 3.50 möglich.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Berechnet Uni-Assist meine Note exakt genauso?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Uni-Assist wendet die Bayerische Formel auf Basis der offiziell bestätigten Notenskala Ihres Herkunftslandes an und weist das Ergebnis im VPD-Dokument meist auf eine Dezimalstelle genau aus.</p>
+            </div>
+          </div>
+          <div class="faq-item ">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Welche Optionen habe ich bei einer Note schlechter als 2.5?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>Zulassungsfreie Studiengänge (NC-frei), Fachhochschulen (HAW) oder eine vergütete duale Ausbildung bieten sehr gute Perspektiven.</p>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <div>© 2026 Sabke German. Alle Rechte vorbehalten.</div>
+        <div class="footer-legal-links">
+          <a href="/de/transparency">Transparenz &amp; Standards</a>
+          <a href="/impressum">Impressum (§ 5 DDG)</a>
+          <a href="/datenschutz">Datenschutzerklärung (DSGVO)</a>
+          <a href="/de">Sabke German</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/i18n-data.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>

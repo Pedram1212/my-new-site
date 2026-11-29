@@ -604,6 +604,13 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
           <div class="eyebrow" data-i18n="assessment.eyebrow">{escape(asm['eyebrow'])}</div>
           <h2 class="section-title" data-i18n="assessment.title">{escape(asm['title'])}</h2>
           <p class="section-subtitle" data-i18n="assessment.subtitle">{escape(asm['subtitle'])}</p>
+          <div style="margin-top:1rem;">
+            <a href="/{'tools/gpa-calculator' if lang_code == 'fa' else f'{lang_code}/tools/gpa-calculator'}" data-gpa-tool-link class="pathway-pill pathway-pill-gold" style="display:inline-flex; align-items:center; gap:0.45rem;">
+              <span>🎓</span>
+              <span data-i18n="nav.gpa_tool">{escape(d['nav']['gpa_tool'])}</span>
+              <span class="dir-flip">→</span>
+            </a>
+          </div>
         </div>
 
         <div class="wizard-card" id="wizard-card-container">
@@ -1030,6 +1037,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
             <a href="#services" data-i18n="nav.services">{escape(d['nav']['services'])}</a>
             <a href="#assessment" data-i18n="nav.calculator">{escape(d['nav']['calculator'])}</a>
             <a href="#cost-calculator" data-i18n="cost_calc.title">{escape(cc['title'])}</a>
+            <a href="/{'tools/gpa-calculator' if lang_code == 'fa' else f'{lang_code}/tools/gpa-calculator'}" data-gpa-tool-link data-i18n="footer.gpa_tool_btn">{escape(d['footer']['gpa_tool_btn'])}</a>
             <a href="#visa-checklist" data-i18n="checklist_lead.title">{escape(cl['title'])}</a>
             <a href="#contact" data-i18n="nav.contact">{escape(d['nav']['contact'])}</a>
             <a href="/{'transparency' if lang_code == 'fa' else f'{lang_code}/transparency'}" data-transparency-link data-i18n="footer.transparency_btn">{escape(d['footer']['transparency_btn'])}</a>
@@ -1473,6 +1481,230 @@ def render_legal_page_html(page_type: str) -> str:
 """
 
 
+def render_gpa_calculator_page_html(lang_code: str, is_root: bool = False) -> str:
+    """Renders /tools/gpa-calculator/index.html and /{lang}/tools/gpa-calculator/index.html."""
+    d = TRANSLATIONS[lang_code]
+    g = d["gpa_tool"]
+    domain = SITE_CONFIG["domain"]
+    canonical_url = f"{domain}/tools/gpa-calculator" if is_root else f"{domain}/{lang_code}/tools/gpa-calculator"
+    home_href = "/" if lang_code == "fa" else f"/{lang_code}"
+    assessment_href = f"{home_href}#assessment"
+    contact_href = f"{home_href}#contact"
+
+    faq_schema = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": item["q"],
+                "acceptedAnswer": {"@type": "Answer", "text": item["a"]},
+            }
+            for item in g["faqs"]
+        ],
+    }
+
+    guide_html = "\n".join([f"          <p>{escape(p)}</p>" for p in g["guide_paragraphs"]])
+    faq_html = "\n".join(
+        [
+            f'''          <div class="faq-item {'open' if idx == 0 else ''}">
+            <button type="button" class="faq-trigger" aria-expanded="{'true' if idx == 0 else 'false'}">
+              <span>{escape(item['q'])}</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-answer">
+              <p>{escape(item['a'])}</p>
+            </div>
+          </div>'''
+            for idx, item in enumerate(g["faqs"])
+        ]
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="{d['lang']}" dir="{d['dir']}" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{escape(g['meta_title'])}</title>
+  <meta name="description" content="{escape(g['meta_desc'])}" />
+  <meta name="keywords" content="{escape(g['meta_keywords'])}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="{canonical_url}" />
+  <link rel="alternate" hreflang="fa" href="{domain}/fa/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="de" href="{domain}/de/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="en" href="{domain}/en/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="az" href="{domain}/az/tools/gpa-calculator" />
+  <link rel="alternate" hreflang="x-default" href="{domain}/tools/gpa-calculator" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script type="application/ld+json">
+{json.dumps(faq_schema, ensure_ascii=False, indent=2)}
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="german-tricolor-bar" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="{home_href}" class="brand-logo" aria-label="Sabke German Home">
+        <img src="/assets/images/favicon.svg" alt="Sabke German Crest" class="brand-crest" width="42" height="42" />
+        <div class="brand-text">
+          <span class="brand-name">{escape(d['nav']['brand_name'])}</span>
+          <span class="brand-tagline">{escape(d['nav']['brand_tagline'])}</span>
+        </div>
+      </a>
+
+      <nav class="main-nav nav-links" aria-label="Primary Navigation">
+        <a href="{home_href}#pathways" class="nav-link">{escape(d['nav']['pathways'])}</a>
+        <a href="{home_href}#services" class="nav-link">{escape(d['nav']['services'])}</a>
+        <a href="{home_href}#assessment" class="nav-link">{escape(d['nav']['calculator'])}</a>
+        <a href="{home_href}#roadmap" class="nav-link">{escape(d['nav']['roadmap'])}</a>
+        <a href="{home_href}#pricing" class="nav-link">{escape(d['nav']['pricing'])}</a>
+        <a href="/{'tools/gpa-calculator' if lang_code == 'fa' else f'{lang_code}/tools/gpa-calculator'}" class="nav-link">{escape(d['nav']['gpa_tool'])}</a>
+        <a href="{home_href}#faq" class="nav-link">{escape(d['nav']['faq'])}</a>
+        <a href="{home_href}#contact" class="nav-link">{escape(d['nav']['contact'])}</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <a href="/fa/tools/gpa-calculator" class="lang-btn {'active' if lang_code == 'fa' else ''}" title="فارسی"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
+          <a href="/de/tools/gpa-calculator" class="lang-btn {'active' if lang_code == 'de' else ''}" title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
+          <a href="/en/tools/gpa-calculator" class="lang-btn {'active' if lang_code == 'en' else ''}" title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
+          <a href="/az/tools/gpa-calculator" class="lang-btn {'active' if lang_code == 'az' else ''}" title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark or Light Mode">
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="{contact_href}" class="btn btn-primary header-cta">{escape(d['nav']['cta_book'])}</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container" style="max-width: 980px;">
+        <div class="section-header" style="margin-bottom: 2.25rem;">
+          <div class="eyebrow">{escape(g['eyebrow'])}</div>
+          <h1 class="section-title">{escape(g['title'])}</h1>
+          <p class="section-subtitle">{escape(g['subtitle'])}</p>
+        </div>
+
+        <!-- Interactive Modified Bavarian Formula Card -->
+        <div class="gpa-tool-card" id="gpa-calculator-tool">
+          <div class="gpa-tool-grid">
+            <div class="gpa-input-panel">
+              <div class="contact-field-group">
+                <label class="contact-label" for="gpa-nd-input">{escape(g['nd_label'])}</label>
+                <input type="number" id="gpa-nd-input" class="contact-input gpa-number-input" min="0" max="20" step="0.01" value="17.00" dir="ltr" />
+                <input type="range" id="gpa-nd-slider" class="range-slider" min="0" max="20" step="0.05" value="17.00" aria-label="GPA Slider" />
+                <span class="contact-privacy-note">{escape(g['nd_hint'])}</span>
+              </div>
+
+              <div class="contact-field-group" style="margin-top: 1.25rem;">
+                <label class="contact-label">{escape(g['nmin_label'])}</label>
+                <div class="gpa-nmin-pills">
+                  <button type="button" class="cost-pill-btn active" data-nmin="10">{escape(g['nmin_10'])}</button>
+                  <button type="button" class="cost-pill-btn" data-nmin="12">{escape(g['nmin_12'])}</button>
+                </div>
+              </div>
+
+              <div class="gpa-formula-box">
+                <div class="gpa-formula-label">{escape(g['formula_label'])}</div>
+                <code class="gpa-formula-code" id="gpa-formula-preview" dir="ltr">1 + 3 × ((20.00 − 17.00) / (20.00 − 10.00)) = 1.90</code>
+                <div class="gpa-nmax-note">{escape(g['nmax_label'])}</div>
+              </div>
+            </div>
+
+            <div class="gpa-result-panel">
+              <div>
+                <div class="cost-total-caption">{escape(g['result_label'])}</div>
+                <div class="gpa-result-number" id="gpa-german-value" dir="ltr">1.90</div>
+                <div class="gpa-grade-badge" id="gpa-grade-badge">{escape(g['grades']['gut']['badge'])}</div>
+                <p class="gpa-grade-tip" id="gpa-grade-tip">{escape(g['grades']['gut']['tip'])}</p>
+              </div>
+
+              <div class="gpa-result-actions">
+                <a href="{assessment_href}&gpa=17.00" id="gpa-to-assessment-cta" data-assessment-base="{assessment_href}" class="btn btn-primary" style="width:100%; justify-content:center;">
+                  <span>{escape(g['cta_assessment'])}</span>
+                </a>
+                <a href="{contact_href}" class="btn hero-btn-secondary" style="width:100%; justify-content:center;">
+                  <span>{escape(g['cta_consult'])}</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cost-source-note" style="margin-top: 1.5rem;">
+            ⚖️ {escape(g['disclaimer'])}
+          </div>
+        </div>
+
+        <!-- SEO Educational Guide -->
+        <article class="legal-page-card gpa-guide-card" style="margin-top: 2.25rem;">
+          <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.9rem; color: var(--text-primary);">{escape(g['guide_title'])}</h2>
+          <div class="legal-prose">
+{guide_html}
+          </div>
+        </article>
+
+        <!-- Localized 5-Question FAQ -->
+        <div style="margin-top: 2.5rem;">
+          <h2 class="section-title" style="font-size: 1.5rem; text-align: center; margin-bottom: 1.5rem;">{escape(g['faq_title'])}</h2>
+          <div class="faq-container" id="gpa-faq-accordion">
+{faq_html}
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <div>{escape(d['footer']['rights'])}</div>
+        <div class="footer-legal-links">
+          <a href="/{'transparency' if lang_code == 'fa' else f'{lang_code}/transparency'}">{escape(d['footer']['transparency_btn'])}</a>
+          <a href="/impressum">{escape(d['footer']['impressum_btn'])}</a>
+          <a href="/datenschutz">{escape(d['footer']['privacy_btn'])}</a>
+          <a href="{home_href}">{escape(d['nav']['brand_name'])}</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/i18n-data.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
+"""
+
+
 def build_sitemap() -> str:
     domain = SITE_CONFIG["domain"]
     routes = [
@@ -1481,6 +1713,11 @@ def build_sitemap() -> str:
         "/de",
         "/en",
         "/az",
+        "/tools/gpa-calculator",
+        "/fa/tools/gpa-calculator",
+        "/de/tools/gpa-calculator",
+        "/en/tools/gpa-calculator",
+        "/az/tools/gpa-calculator",
         "/transparency",
         "/fa/transparency",
         "/de/transparency",
@@ -1494,15 +1731,16 @@ def build_sitemap() -> str:
         loc = f"{domain}{r}" if r else f"{domain}/"
         is_legal = r in ("/impressum", "/datenschutz")
         is_transparency = "transparency" in r
-        prio = "1.0" if r in ("", "/fa") else ("0.8" if is_transparency else ("0.6" if is_legal else "0.9"))
+        is_gpa = "gpa-calculator" in r
+        prio = "1.0" if r in ("", "/fa") else ("0.85" if is_gpa else ("0.8" if is_transparency else ("0.6" if is_legal else "0.9")))
         hreflang_links = ""
-        if not is_legal and not is_transparency:
+        if is_gpa:
             hreflang_links = f"""
-    <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa" />
-    <xhtml:link rel="alternate" hreflang="de" href="{domain}/de" />
-    <xhtml:link rel="alternate" hreflang="en" href="{domain}/en" />
-    <xhtml:link rel="alternate" hreflang="az" href="{domain}/az" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/" />"""
+    <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa/tools/gpa-calculator" />
+    <xhtml:link rel="alternate" hreflang="de" href="{domain}/de/tools/gpa-calculator" />
+    <xhtml:link rel="alternate" hreflang="en" href="{domain}/en/tools/gpa-calculator" />
+    <xhtml:link rel="alternate" hreflang="az" href="{domain}/az/tools/gpa-calculator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/tools/gpa-calculator" />"""
         elif is_transparency:
             hreflang_links = f"""
     <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa/transparency" />
@@ -1510,6 +1748,13 @@ def build_sitemap() -> str:
     <xhtml:link rel="alternate" hreflang="en" href="{domain}/en/transparency" />
     <xhtml:link rel="alternate" hreflang="az" href="{domain}/az/transparency" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/transparency" />"""
+        elif not is_legal:
+            hreflang_links = f"""
+    <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa" />
+    <xhtml:link rel="alternate" hreflang="de" href="{domain}/de" />
+    <xhtml:link rel="alternate" hreflang="en" href="{domain}/en" />
+    <xhtml:link rel="alternate" hreflang="az" href="{domain}/az" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/" />"""
         entries.append(
             f"""  <url>
     <loc>{loc}</loc>
@@ -1540,6 +1785,7 @@ def build_llms_txt() -> str:
 - English (`en` — English): {domain}/en
 - Azerbaijani (`az` — Azərbaycan): {domain}/az
 - Transparency & Verification Standards: {domain}/transparency ({domain}/fa/transparency, {domain}/de/transparency, {domain}/en/transparency, {domain}/az/transparency)
+- German GPA Calculator (Modified Bavarian Formula): {domain}/tools/gpa-calculator ({domain}/fa/tools/gpa-calculator, {domain}/de/tools/gpa-calculator, {domain}/en/tools/gpa-calculator, {domain}/az/tools/gpa-calculator)
 
 ## Core Educational & Migration Pathways in Germany
 1. **Studienkolleg (Preparatory College — M/T/W/G/S-Kurs)**:
@@ -1558,6 +1804,7 @@ def build_llms_txt() -> str:
    - Target group: Applicants starting German immersion in Berlin, Munich, Hamburg, or Frankfurt (minimum 18 lessons/week) prior to university or `Studienkolleg` (€1,091/month `Sperrkonto`).
 
 ## Interactive Tools on {domain}
+- **German GPA Calculator (`{domain}/tools/gpa-calculator`)**: Official Modified Bavarian Formula converter (`1 + 3 * ((20 - Nd) / (20 - Nmin))` with `Nmin` selectable between `10` and `12`), grade classification (`Sehr gut`, `Gut`, `Befriedigend`, `Ausreichend`), and direct routing to the Smart Pathway Assessment.
 - **4-Step Smart Pathway Assessment (`{domain}/#assessment`)**: Evaluates Academic GPA, Language Level, Current Education & Age, and Financial Readiness to recommend the optimal German pathway with one-click WhatsApp export and consultation form pre-filling.
 - **Blocked Account & Study Cost Calculator (`{domain}/#cost-calculator`)**: Calculates official German Federal Foreign Office / Make it in Germany `Sperrkonto` deposits (Last Updated: November 2026) distinguishing between Admitted University Students (€992/month = €5,952 for 6 months / €11,904 for 12 months), University Applicants / Studienkolleg / Language Visas (€1,091/month = €6,546 for 6 months / €13,092 for 12 months), and Salaried Ausbildung (€0 when salary meets threshold).
 - **Free Germany Student Visa Document Checklist (`{domain}/#visa-checklist`)**: Printable/PDF-ready 9-point embassy checklist covering VIDEX, passport, admission letter, `Sperrkonto`, translations, language certificates, CV/SOP, health insurance, and embassy fees.
@@ -1612,7 +1859,21 @@ def main():
             f.write(render_transparency_page_html(lang, is_root=False))
         print(f"✓ Generated /{lang}/transparency/index.html (dir={TRANSLATIONS[lang]['dir']})")
 
-    # 5. Write dedicated German legal pages (/impressum/index.html & /datenschutz/index.html)
+    # 5. Write dedicated /tools/gpa-calculator/index.html and /{lang}/tools/gpa-calculator/index.html
+    gpa_root_dir = os.path.join(ROOT_DIR, "tools", "gpa-calculator")
+    os.makedirs(gpa_root_dir, exist_ok=True)
+    with open(os.path.join(gpa_root_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(render_gpa_calculator_page_html("fa", is_root=True))
+    print("✓ Generated /tools/gpa-calculator/index.html (fa default, dir=rtl)")
+
+    for lang in ("fa", "de", "en", "az"):
+        gpa_lang_dir = os.path.join(ROOT_DIR, lang, "tools", "gpa-calculator")
+        os.makedirs(gpa_lang_dir, exist_ok=True)
+        with open(os.path.join(gpa_lang_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(render_gpa_calculator_page_html(lang, is_root=False))
+        print(f"✓ Generated /{lang}/tools/gpa-calculator/index.html (dir={TRANSLATIONS[lang]['dir']})")
+
+    # 6. Write dedicated German legal pages (/impressum/index.html & /datenschutz/index.html)
     for legal_slug in ("impressum", "datenschutz"):
         legal_dir = os.path.join(ROOT_DIR, legal_slug)
         os.makedirs(legal_dir, exist_ok=True)
@@ -1621,12 +1882,12 @@ def main():
             f.write(legal_html)
         print(f"✓ Generated /{legal_slug}/index.html")
 
-    # 6. Write sitemap.xml
+    # 7. Write sitemap.xml
     with open(os.path.join(ROOT_DIR, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(build_sitemap())
     print("✓ Generated /sitemap.xml")
 
-    # 7. Write robots.txt
+    # 8. Write robots.txt
     robots = f"""User-agent: *
 Allow: /
 Allow: /llms.txt
@@ -1637,7 +1898,7 @@ Sitemap: {SITE_CONFIG['domain']}/sitemap.xml
         f.write(robots)
     print("✓ Generated /robots.txt")
 
-    # 8. Write llms.txt (AEO / AI Search Engine Optimization)
+    # 9. Write llms.txt (AEO / AI Search Engine Optimization)
     with open(os.path.join(ROOT_DIR, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(build_llms_txt())
     print("✓ Generated /llms.txt")
@@ -1645,4 +1906,5 @@ Sitemap: {SITE_CONFIG['domain']}/sitemap.xml
 
 if __name__ == "__main__":
     main()
+
 

@@ -37,7 +37,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                 'stories': 'پروندههای موفق',
                 'faq': 'سوالات متداول',
                 'contact': 'تماس و مشاوره',
-                'cta_book': 'رزرو وقت مشاوره'},
+                'cta_book': 'رزرو وقت مشاوره',
+                'gpa_tool': 'محاسبه\u200cگر معدل آلمانی'},
         'hero': {'kicker': 'دفتر رسمی مشاوره آموزشی در برلین، تهران و باکو',
                  'title': 'آینده آکادمیک و حرفه\u200cای خود را در قلب آلمان بسازید',
                  'subtitle': 'از پذیرش در برترین دانشگاه\u200cهای دولتی و دبیرستان\u200cهای تراز '
@@ -702,7 +703,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                    'impressum_btn': 'Impressum (مشخصات حقوقی آلمان)',
                    'privacy_btn': 'Datenschutzerklärung (حریم خصوصی GDPR)',
                    'cookie_settings_btn': 'تنظیمات کوکی',
-                   'transparency_btn': 'اعتبار و شفافیت سبک ژرمن'},
+                   'transparency_btn': 'اعتبار و شفافیت سبک ژرمن',
+                   'gpa_tool_btn': 'محاسبه\u200cگر معدل آلمانی (Bavarian Formula)'},
         'modals': {'consult_title': 'رزرو وقت مشاوره تخصصی با کارشناسان سبک ژرمن',
                    'consult_sub': 'فرم زیر را تکمیل کنید تا مستقیماً به کارشناس پرونده در '
                                   'واتس\u200cاپ یا ایمیل متصل شوید.',
@@ -1164,7 +1166,99 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                               'VIDEX و مقررات ویزای ملی تایپ D',
                                       'url': 'https://www.auswaertiges-amt.de'}],
                          'cta_home': 'بازگشت به صفحه اصلی',
-                         'cta_contact': 'رزرو مشاوره اولیه'}},
+                         'cta_contact': 'رزرو مشاوره اولیه'},
+        'gpa_tool': {'meta_title': 'تبدیل معدل به سیستم آلمان (فرمول باواریا) | سبک ژرمن — Sabke '
+                                   'German',
+                     'meta_desc': 'محاسبه دقیق معادل نمره آلمانی با فرمول رسمی باواریا '
+                                  '(Modifizierte Bayerische Formel) برای معدل\u200cهای ۲۰ تایی '
+                                  '(حداقل قبولی ۱۰ یا ۱۲) ویژه پذیرش دانشگاه\u200cهای آلمان.',
+                     'meta_keywords': 'تبدیل معدل به سیستم آلمان, فرمول باواریا, Bavarian Formula, '
+                                      'محاسبه معدل آلمانی, حداقل معدل پذیرش آلمان, Uni-Assist GPA',
+                     'eyebrow': 'ابزار رایگان محاسبه معدل • MODIFIZIERTE BAYERISCHE FORMEL',
+                     'title': 'محاسبه\u200cگر رسمی تبدیل معدل به سیستم آلمان (فرمول باواریا)',
+                     'subtitle': 'معدل کل خود را از ۲۰ وارد کنید و حداقل نمره قبولی دانشگاه یا '
+                                 'مدرسه خود (۱۰ یا ۱۲) را انتخاب نمایید تا معادل دقیق نمره آلمانی '
+                                 'شما فوراً محاسبه شود.',
+                     'nd_label': 'معدل کل شما (Nd از ۲۰):',
+                     'nd_hint': 'عددی بین 0.00 تا 20.00 وارد کنید (پیش\u200cفرض: 17.00)',
+                     'nmin_label': 'حداقل نمره قبولی در مقطع شما (Nmin):',
+                     'nmin_10': '۱۰.۰۰ — دبیرستان و کارشناسی (استاندارد ایران)',
+                     'nmin_12': '۱۲.۰۰ — کارشناسی ارشد و برخی موسسات',
+                     'nmax_label': 'حداکثر نمره ممکن (Nmax): ۲۰.۰۰',
+                     'result_label': 'معادل نمره آلمانی شما',
+                     'formula_label': 'فرمول رسمی باواریا (Bayerische Formel):',
+                     'below_min_badge': 'پایین\u200cتر از حد نصاب قبولی (> 4.00)',
+                     'below_min_title': 'معدل واردشده کمتر از حداقل نمره قبولی (Nmin) است',
+                     'below_min_tip': 'طبق فرمول باواریا، نمرات کمتر از حداقل قبولی (۱۰ یا ۱۲) '
+                                      'معادل آلمانی بالای ۴.۰۰ داشته و برای پذیرش مستقیم دانشگاهی '
+                                      'کافی نیستند. مسیر آوسبیلدونگ یا دوره زبان می\u200cتواند '
+                                      'گزینه جایگزین باشد.',
+                     'grades': {'sehr_gut': {'badge': 'Sehr gut (عالی • 1.00 – 1.50)',
+                                             'tip': 'پروفایل ممتاز! واجد شرایط رقابت برای '
+                                                    'دانشگاه\u200cهای برتر TU9، رشته\u200cهای '
+                                                    'پزشکی/داروسازی و بورسیه\u200cهای DAAD.'},
+                                'gut': {'badge': 'Gut (خوب • 1.51 – 2.50)',
+                                        'tip': 'بسیار خوب! شانس بالا برای پذیرش در اکثر '
+                                               'رشته\u200cهای مهندسی، علوم پایه و مدیریت '
+                                               'دانشگاه\u200cهای دولتی بدون شهریه (حد نصاب رایج '
+                                               'ارشد معمولاً ≤ 2.5 است).'},
+                                'befriedigend': {'badge': 'Befriedigend (متوسط • 2.51 – 3.50)',
+                                                 'tip': 'قابل قبول! مناسب رشته\u200cهای بدون '
+                                                        'محدودیت ظرفیت (NC-frei) در '
+                                                        'دانشگاه\u200cهای دولتی، کالج '
+                                                        'Studienkolleg یا مسیر آوسبیلدونگ.'},
+                                'ausreichend': {'badge': 'Ausreichend (حداقل قبولی • 3.51 – 4.00)',
+                                                'tip': 'در مرز قبولی آلمان. برای افزایش شانس پذیرش '
+                                                       'یا ویزا، تمرکز بر رشته\u200cهای NC-frei، '
+                                                       'مدرک زبان قوی یا آوسبیلدونگ توصیه '
+                                                       'می\u200cشود.'}},
+                     'disclaimer': 'سلب مسئولیت رسمی: این ابزار صرفاً جهت برآورد اولیه بر اساس '
+                                   'فرمول استاندارد باواریا طراحی شده است. تبدیل نهایی و رسمی '
+                                   'نمرات منحصراً توسط سامانه Uni-Assist یا دانشگاه پذیرنده در '
+                                   'آلمان انجام می\u200cگیرد.',
+                     'cta_assessment': 'بررسی مسیرهای مجاز با این معدل →',
+                     'cta_consult': 'درخواست ارزیابی رسمی مدارک (€29)',
+                     'guide_title': 'سیستم نمره\u200cدهی دانشگاه\u200cهای آلمان چگونه کار '
+                                    'می\u200cکند؟',
+                     'guide_paragraphs': ['برخلاف سیستم آموزشی ایران و بسیاری از کشورها که نمره ۲۰ '
+                                          'بالاترین نمره است، در سیستم آلمان مقیاس نمرات معکوس '
+                                          'است: نمره 1.00 بهترین نمره ممکن (Sehr gut) و نمره 4.00 '
+                                          'حداقل نمره قبولی (Ausreichend) محسوب می\u200cشود.',
+                                          'تقریباً تمام دانشگاه\u200cهای آلمان و موسسه Uni-Assist '
+                                          'برای تبدیل معدل دانشجویان بین\u200cالمللی از «فرمول '
+                                          'تعدیل\u200cشده باواریا» (Modifizierte Bayerische '
+                                          'Formel) استفاده می\u200cکنند: German Grade = 1 + 3 × '
+                                          '((Nmax - Nd) / (Nmax - Nmin)).',
+                                          'در این فرمول، Nmax برابر با 20.00، Nd معدل کل متقاضی و '
+                                          'Nmin حداقل نمره قبولی برای دریافت مدرک در کشور مبدا است '
+                                          '(10.00 برای دیپلم و کارشناسی، و 12.00 یا 14.00 در برخی '
+                                          'مقاطع ارشد یا دانشگاه\u200cهای خاص).'],
+                     'faq_title': 'سوالات متداول درباره تبدیل معدل به سیستم آلمان',
+                     'faqs': [{'q': 'فرمول باواریا (Bayerische Formel) چیست و چه دقتی دارد؟',
+                               'a': 'فرمول تعدیل\u200cشده باواریا استاندارد رسمی کنفرانس وزرای '
+                                    'فرهنگ و آموزش آلمان (KMK) برای تبدیل نمرات خارجی به مقیاس ۱ '
+                                    'تا ۴ آلمان است و توسط Uni-Assist و دانشگاه\u200cها استفاده '
+                                    'می\u200cشود.'},
+                              {'q': 'حداقل نمره قبولی (Nmin) را ۱۰ انتخاب کنم یا ۱۲؟',
+                               'a': 'برای دیپلم دبیرستان و کارشناسی در ایران، حداقل نمره قبولی جهت '
+                                    'اخذ مدرک معمولاً ۱۰ است. برای کارشناسی ارشد که شرط '
+                                    'فارغ\u200cالتحصیلی معدل ۱۲ یا ۱۴ است، بسته به قوانین دانشگاه '
+                                    'آلمانی ممکن است Nmin برابر با ۱۲ لحاظ شود.'},
+                              {'q': 'برای پذیرش کارشناسی ارشد در آلمان چه نمره آلمانی لازم است؟',
+                               'a': 'بسیاری از رشته\u200cهای رقابتی کارشناسی ارشد حداقل نمره 2.50 '
+                                    '(معادل حدود ۱۵ از ۲۰ با Nmin=10) را می\u200cخواهند، اما '
+                                    'رشته\u200cهای بدون محدودیت ظرفیت (NC-frei) با نمرات 2.6 تا '
+                                    '3.5 نیز پذیرش می\u200cدهند.'},
+                              {'q': 'آیا Uni-Assist نمره را گرد می\u200cکند؟',
+                               'a': 'معمولاً محاسبات تا یک یا دو رقم اعشار (بدون گرد کردن به نفع '
+                                    'یا ضرر بیش از حد، صرفاً برش یا گرد کردن استاندارد در رقم '
+                                    'اول/دوم اعشار) در گواهی VPD درج می\u200cشود.'},
+                              {'q': 'اگر معدل آلمانی من بالاتر از 2.5 یا 3.0 شد چه گزینه\u200cهایی '
+                                    'دارم؟',
+                               'a': 'شما می\u200cتوانید برای رشته\u200cهای NC-frei '
+                                    'دانشگاه\u200cهای دولتی، دانشگاه\u200cهای علوم کاربردی '
+                                    '(Hochschule) یا دوره\u200cهای آوسبیلدونگ با حقوق ماهیانه '
+                                    'اقدام کنید.'}]}},
  'de': {'lang': 'de',
         'dir': 'ltr',
         'locale': 'de_DE',
@@ -1187,7 +1281,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                 'stories': 'Erfolgsgeschichten',
                 'faq': 'FAQ',
                 'contact': 'Kontakt & Beratung',
-                'cta_book': 'Beratung buchen'},
+                'cta_book': 'Beratung buchen',
+                'gpa_tool': 'Notenrechner (Bavarian)'},
         'hero': {'kicker': 'Offizielle Bildungs- & Migrationsberatung in Berlin, Teheran & Baku',
                  'title': 'Gestalten Sie Ihre akademische & berufliche Zukunft in Deutschland',
                  'subtitle': 'Von der Direktzulassung an deutschen Exzellenzuniversitäten und '
@@ -1854,7 +1949,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                    'impressum_btn': 'Impressum (§ 5 DDG)',
                    'privacy_btn': 'Datenschutzerklärung (DSGVO)',
                    'cookie_settings_btn': 'Cookie-Einstellungen',
-                   'transparency_btn': 'Transparenz & Standards'},
+                   'transparency_btn': 'Transparenz & Standards',
+                   'gpa_tool_btn': 'Deutscher Notenrechner (Bayerische Formel)'},
         'modals': {'consult_title': 'Persönliches Beratungsgespräch vereinbaren',
                    'consult_sub': 'Senden Sie uns Ihre Eckdaten direkt per WhatsApp oder E-Mail '
                                   'für eine kostenfreie Ersteinschätzung.',
@@ -2329,7 +2425,92 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                               'VIDEX-Antragsformulare und Konsularinformationen',
                                       'url': 'https://www.auswaertiges-amt.de'}],
                          'cta_home': 'Zurück zur Startseite',
-                         'cta_contact': 'Erstberatung anfragen'}},
+                         'cta_contact': 'Erstberatung anfragen'},
+        'gpa_tool': {'meta_title': 'Deutscher Notenrechner (Bayerische Formel) | Sabke German',
+                     'meta_desc': 'Berechnen Sie Ihre deutsche Durchschnittsnote mit der '
+                                  'offiziellen Modifizierten Bayerischen Formel (Notenskala 0–20 '
+                                  'mit Nmin 10 oder 12) für Uni-Assist & Hochschulen.',
+                     'meta_keywords': 'Bayerische Formel Rechner, Notenrechner Deutschland, '
+                                      'Uni-Assist Notenumrechnung, Modifizierte Bayerische Formel, '
+                                      'GPA Deutschland',
+                     'eyebrow': 'KOSTENLOSES WERKZEUG • MODIFIZIERTE BAYERISCHE FORMEL',
+                     'title': 'Deutscher Notenrechner (Modifizierte Bayerische Formel)',
+                     'subtitle': 'Geben Sie Ihren Gesamtdurchschnitt (Skala 0–20) ein und wählen '
+                                 'Sie die Mindestbestehensnote (Nmin 10 oder 12), um Ihre '
+                                 'voraussichtliche deutsche Note sofort zu berechnen.',
+                     'nd_label': 'Ihr aktueller Notendurchschnitt (Nd von 20):',
+                     'nd_hint': 'Wert zwischen 0.00 und 20.00 eingeben (Standard: 17.00)',
+                     'nmin_label': 'Mindestbestehensnote (Nmin):',
+                     'nmin_10': '10.00 — Standard (Schule & Bachelor)',
+                     'nmin_12': '12.00 — Master / spezifische Hochschulen',
+                     'nmax_label': 'Bestmögliche Note (Nmax): 20.00',
+                     'result_label': 'Ihre umgerechnete deutsche Note',
+                     'formula_label': 'Offizielle Modifizierte Bayerische Formel:',
+                     'below_min_badge': 'Unter Bestehensgrenze (> 4.00)',
+                     'below_min_title': 'Durchschnitt liegt unter der Mindestbestehensnote (Nmin)',
+                     'below_min_tip': 'Noten unterhalb von Nmin ergeben rechnerisch > 4.00 und '
+                                      'reichen nicht für eine direkte Hochschulzulassung. Eine '
+                                      'duale Ausbildung oder ein Sprachvisum können Alternativen '
+                                      'sein.',
+                     'grades': {'sehr_gut': {'badge': 'Sehr gut (1.00 – 1.50)',
+                                             'tip': 'Hervorragendes Profil! Sehr gute Chancen auf '
+                                                    'TU9-Universitäten, Medizin/Pharmazie und '
+                                                    'DAAD-Stipendien.'},
+                                'gut': {'badge': 'Gut (1.51 – 2.50)',
+                                        'tip': 'Starkes Ergebnis! Erfüllt die übliche '
+                                               'Master-Zulassungsgrenze (oft ≤ 2.5) vieler '
+                                               'staatlicher Hochschulen in Deutschland.'},
+                                'befriedigend': {'badge': 'Befriedigend (2.51 – 3.50)',
+                                                 'tip': 'Solide Basis für zulassungsfreie '
+                                                        'Studiengänge (NC-frei), staatliche '
+                                                        'Studienkollegs oder eine duale '
+                                                        'Ausbildung.'},
+                                'ausreichend': {'badge': 'Ausreichend (3.51 – 4.00)',
+                                                'tip': 'Im Bestehensbereich. Empfohlen werden '
+                                                       'NC-freie Studiengänge an Hochschulen für '
+                                                       'angewandte Wissenschaften oder eine duale '
+                                                       'Ausbildung.'}},
+                     'disclaimer': 'Rechtlicher Hinweis: Dieser Rechner dient ausschließlich der '
+                                   'unverbindlichen Orientierung. Die verbindliche offizielle '
+                                   'Notenumrechnung erfolgt ausschließlich durch Uni-Assist oder '
+                                   'die zulassende deutsche Hochschule.',
+                     'cta_assessment': 'Passende Wege mit dieser Note prüfen →',
+                     'cta_consult': 'Offiziellen Dokumentencheck buchen (€29)',
+                     'guide_title': 'Wie funktioniert das deutsche Notensystem?',
+                     'guide_paragraphs': ['Im deutschen Hochschulsystem ist 1.00 die bestmögliche '
+                                          'Note (Sehr gut) und 4.00 die Mindestbestehensnote '
+                                          '(Ausreichend). Alles über 4.00 gilt als nicht '
+                                          'bestanden.',
+                                          'Für die Umrechnung ausländischer Noten verwenden '
+                                          'Uni-Assist und nahezu alle deutschen Hochschulen die '
+                                          'Modifizierte Bayerische Formel: Deutsche Note = 1 + 3 × '
+                                          '((Nmax − Nd) / (Nmax − Nmin)).',
+                                          'Dabei steht Nmax für die maximal erreichbare Punktzahl '
+                                          '(20.00), Nd für Ihre erreichte Durchschnittsnote und '
+                                          'Nmin für die niedrigste Bestehensnote Ihres Abschlusses '
+                                          '(typischerweise 10.00 oder 12.00).'],
+                     'faq_title': 'Häufige Fragen zur deutschen Notenumrechnung',
+                     'faqs': [{'q': 'Was ist die Modifizierte Bayerische Formel?',
+                               'a': 'Sie ist die von der Kultusministerkonferenz (KMK) empfohlene '
+                                    'Standardformel zur Umrechnung ausländischer Schul- und '
+                                    'Hochschulnoten in das deutsche 1,0–4,0-System.'},
+                              {'q': 'Wann wähle ich Nmin = 10 und wann Nmin = 12?',
+                               'a': 'Für iranische Abitur- und Bachelorabschlüsse gilt meist Nmin '
+                                    '= 10. Bei Masterabschlüssen oder bestimmten Fakultäten mit '
+                                    'höherer Bestehensgrenze kann Nmin = 12 herangezogen werden.'},
+                              {'q': 'Welche Note brauche ich für einen Master in Deutschland?',
+                               'a': 'Viele zulassungsbeschränkte Masterprogramme verlangen '
+                                    'mindestens 2.50. Bei NC-freien Studiengängen ist eine '
+                                    'Zulassung oft auch mit 2.60 bis 3.50 möglich.'},
+                              {'q': 'Berechnet Uni-Assist meine Note exakt genauso?',
+                               'a': 'Uni-Assist wendet die Bayerische Formel auf Basis der '
+                                    'offiziell bestätigten Notenskala Ihres Herkunftslandes an und '
+                                    'weist das Ergebnis im VPD-Dokument meist auf eine '
+                                    'Dezimalstelle genau aus.'},
+                              {'q': 'Welche Optionen habe ich bei einer Note schlechter als 2.5?',
+                               'a': 'Zulassungsfreie Studiengänge (NC-frei), Fachhochschulen (HAW) '
+                                    'oder eine vergütete duale Ausbildung bieten sehr gute '
+                                    'Perspektiven.'}]}},
  'en': {'lang': 'en',
         'dir': 'ltr',
         'locale': 'en_US',
@@ -2353,7 +2534,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                 'stories': 'Success Stories',
                 'faq': 'FAQ',
                 'contact': 'Contact & Consult',
-                'cta_book': 'Book Consultation'},
+                'cta_book': 'Book Consultation',
+                'gpa_tool': 'German GPA Calculator'},
         'hero': {'kicker': 'Official Academic & Vocational Migration Offices in Berlin, Tehran & '
                            'Baku',
                  'title': 'Build Your Academic & Professional Future in the Heart of Germany',
@@ -3025,7 +3207,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                    'impressum_btn': 'Impressum (Legal Notice)',
                    'privacy_btn': 'Datenschutzerklärung (GDPR Privacy)',
                    'cookie_settings_btn': 'Cookie Preferences',
-                   'transparency_btn': 'Transparency & Standards'},
+                   'transparency_btn': 'Transparency & Standards',
+                   'gpa_tool_btn': 'German GPA Calculator (Bavarian Formula)'},
         'modals': {'consult_title': 'Book a 1-on-1 Strategy Consultation',
                    'consult_sub': 'Complete your details below to connect immediately with our '
                                   'senior advisors via WhatsApp or Email.',
@@ -3499,7 +3682,97 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                               'rules, and VIDEX application portals',
                                       'url': 'https://www.auswaertiges-amt.de'}],
                          'cta_home': 'Back to Homepage',
-                         'cta_contact': 'Book Initial Consultation'}},
+                         'cta_contact': 'Book Initial Consultation'},
+        'gpa_tool': {'meta_title': 'German GPA Calculator (Modified Bavarian Formula) | Sabke '
+                                   'German',
+                     'meta_desc': 'Convert your 20-point GPA to the official German grading scale '
+                                  '(1.00–4.00) using the Modified Bavarian Formula (Nmin 10 or 12) '
+                                  'for German universities & Uni-Assist.',
+                     'meta_keywords': 'German GPA Calculator, Bavarian Formula, Modifizierte '
+                                      'Bayerische Formel, Uni-Assist Grade Converter, Convert 20 '
+                                      'scale to German grade',
+                     'eyebrow': 'FREE ADMISSIONS TOOL • MODIFIED BAVARIAN FORMULA',
+                     'title': 'German GPA Calculator (Modified Bavarian Formula)',
+                     'subtitle': 'Enter your cumulative GPA (0.00–20.00) and select your '
+                                 "institution's minimum passing grade (10 or 12) to instantly "
+                                 'calculate your equivalent German grade.',
+                     'nd_label': 'Your Cumulative GPA (Nd out of 20):',
+                     'nd_hint': 'Enter a value between 0.00 and 20.00 (default: 17.00)',
+                     'nmin_label': 'Minimum Passing Grade (Nmin):',
+                     'nmin_10': "10.00 — Standard (High School & Bachelor's)",
+                     'nmin_12': "12.00 — Master's / Specific Institutions",
+                     'nmax_label': 'Maximum Possible Grade (Nmax): 20.00',
+                     'result_label': 'Your Equivalent German Grade',
+                     'formula_label': 'Official Modified Bavarian Formula:',
+                     'below_min_badge': 'Below Passing Threshold (> 4.00)',
+                     'below_min_title': 'Entered GPA is below the minimum passing grade (Nmin)',
+                     'below_min_tip': 'Grades below Nmin convert to > 4.00 on the German scale and '
+                                      'do not meet direct university admission thresholds. '
+                                      'Consider Duale Ausbildung or preparatory language routes.',
+                     'grades': {'sehr_gut': {'badge': 'Sehr gut (Very Good • 1.00 – 1.50)',
+                                             'tip': 'Top-tier academic profile! Highly competitive '
+                                                    'for TU9 technical universities, Medicine, and '
+                                                    'DAAD scholarships.'},
+                                'gut': {'badge': 'Gut (Good • 1.51 – 2.50)',
+                                        'tip': "Strong profile! Meets the common ≤ 2.50 Master's "
+                                               'cutoff at most tuition-free German public '
+                                               'universities.'},
+                                'befriedigend': {'badge': 'Befriedigend (Satisfactory • 2.51 – '
+                                                          '3.50)',
+                                                 'tip': 'Solid fit for open-admission (NC-frei) '
+                                                        'public university programs, '
+                                                        'Studienkolleg, or salaried Duale '
+                                                        'Ausbildung.'},
+                                'ausreichend': {'badge': 'Ausreichend (Sufficient • 3.51 – 4.00)',
+                                                'tip': 'Meets minimum German passing threshold. '
+                                                       'Focus on NC-frei Applied Sciences '
+                                                       '(Hochschule) programs or Duale '
+                                                       'Ausbildung.'}},
+                     'disclaimer': 'Official Disclaimer: This calculator provides an estimate '
+                                   'based on the standard Modified Bavarian Formula. Only '
+                                   'Uni-Assist or your admitting German university determines the '
+                                   'final official grade conversion.',
+                     'cta_assessment': 'Check Eligible Pathways with This GPA →',
+                     'cta_consult': 'Book Written Document Audit (€29)',
+                     'guide_title': 'How Does the German University Grading System Work?',
+                     'guide_paragraphs': ['Unlike 20-point or 4.0-point GPA systems where higher '
+                                          'numbers are better, Germany uses an inverted 1.00 to '
+                                          '5.00 scale: 1.00 is the highest possible grade (Sehr '
+                                          'gut) and 4.00 is the minimum passing grade '
+                                          '(Ausreichend).',
+                                          'German universities and Uni-Assist convert '
+                                          'international grades using the official Modified '
+                                          'Bavarian Formula (Modifizierte Bayerische Formel): '
+                                          'German Grade = 1 + 3 × ((Nmax − Nd) / (Nmax − Nmin)).',
+                                          'Here, Nmax is the maximum grade on your scale (20.00), '
+                                          'Nd is your actual GPA, and Nmin is the minimum passing '
+                                          'grade required to graduate (10.00 for standard High '
+                                          "School/Bachelor's, or 12.00 for Master's/specific "
+                                          'institutions).'],
+                     'faq_title': 'Frequently Asked Questions About German Grade Conversion',
+                     'faqs': [{'q': 'What is the Modified Bavarian Formula?',
+                               'a': 'It is the official formula endorsed by the German Standing '
+                                    'Conference of Ministers of Education (KMK) and used by '
+                                    'Uni-Assist and German universities to convert foreign GPAs '
+                                    'into the 1.0–4.0 German scale.'},
+                              {'q': 'Should I select Nmin = 10 or Nmin = 12?',
+                               'a': 'Select 10.00 for standard Iranian High School diplomas and '
+                                    "Bachelor's degrees. Select 12.00 if your Master's degree or "
+                                    'specific university requires 12/20 as the minimum '
+                                    'graduation/passing threshold.'},
+                              {'q': "What German grade do I need for a Master's degree in Germany?",
+                               'a': "Many competitive Master's programs require a German grade of "
+                                    '2.50 or better (approx. 15.0/20 with Nmin=10), while NC-frei '
+                                    '(open-admission) programs accept grades between 2.60 and '
+                                    '3.50.'},
+                              {'q': 'Does Uni-Assist round the converted German grade?',
+                               'a': 'Uni-Assist typically reports the converted grade to one '
+                                    'decimal place on its VPD (Vorprüfungsdokumentation) '
+                                    'certificate.'},
+                              {'q': 'What if my converted German grade is above 2.50?',
+                               'a': 'You still have strong options in NC-frei public university '
+                                    'programs, Universities of Applied Sciences (Hochschulen), or '
+                                    'salaried Duale Ausbildung.'}]}},
  'az': {'lang': 'az',
         'dir': 'ltr',
         'locale': 'az_AZ',
@@ -3522,7 +3795,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                 'stories': 'Uğur Hekayələri',
                 'faq': 'Suallar (FAQ)',
                 'contact': 'Əlaqə və Konsultasiya',
-                'cta_book': 'Konsultasiya Bron Et'},
+                'cta_book': 'Konsultasiya Bron Et',
+                'gpa_tool': 'Alman GPA Kalkulyatoru'},
         'hero': {'kicker': 'Berlin, Bakı və Tehranda Rəsmi Təhsil və Miqrasiya Nümayəndəliyi',
                  'title': 'Akademik və Peşəkar Gələcəyinizi Almaniyanın Mərkəzində Qurun',
                  'subtitle': 'Almaniyanın nüfuzlu dövlət universitetlərinə və elit internat '
@@ -4181,7 +4455,8 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                    'impressum_btn': 'Impressum (Hüquqi Məlumat)',
                    'privacy_btn': 'Datenschutzerklärung (GDPR Məxfilik)',
                    'cookie_settings_btn': 'Kuki Tənzimləmələri',
-                   'transparency_btn': 'Şəffaflıq və Standartlar'},
+                   'transparency_btn': 'Şəffaflıq və Standartlar',
+                   'gpa_tool_btn': 'Alman GPA Kalkulyatoru (Bavarian Formula)'},
         'modals': {'consult_title': 'Mütəxəssislə Fərdi Konsultasiya Bron Edin',
                    'consult_sub': 'Məlumatlarınızı daxil edin, mütəxəssisimiz WhatsApp və ya '
                                   'E-poçt vasitəsilə sizinlə dərhal əlaqə saxlasın.',
@@ -4632,4 +4907,85 @@ TRANSLATIONS = {'fa': {'lang': 'fa',
                                               'VIDEX анket sistemi',
                                       'url': 'https://www.auswaertiges-amt.de'}],
                          'cta_home': 'Ana Səhifəyə Qayıt',
-                         'cta_contact': 'İlkin Konsultasiya Bron Et'}}}
+                         'cta_contact': 'İlkin Konsultasiya Bron Et'},
+        'gpa_tool': {'meta_title': 'Alman GPA Kalkulyatoru (Bavariya Formulu) | Sabke German',
+                     'meta_desc': '20 ballıq ortalama balınızı rəsmi Almaniya qiymətləndirmə '
+                                  'sisteminə (1.00–4.00) Modifizierte Bayerische Formel (Nmin 10 '
+                                  'və ya 12) ilə dəqiq çevirin.',
+                     'meta_keywords': 'Alman GPA Kalkulyatoru, Bavariya Formulu, Bayerische '
+                                      'Formel, Uni-Assist bal çevirmə, Almaniya universitet balı',
+                     'eyebrow': 'PULSUZ QƏBUL ALƏTİ • MODIFIZIERTE BAYERISCHE FORMEL',
+                     'title': 'Alman GPA Kalkulyatoru (Bavariya Formulu)',
+                     'subtitle': '20 ballıq sistemdəki ortalama balınızı (Nd) daxil edin və '
+                                 'minimum keçid balını (10 və ya 12) seçərək Almaniya qiymət '
+                                 'ekvivalentinizi dərhal hesablayın.',
+                     'nd_label': 'Ortalama Balınız (Nd — 20 üzərindən):',
+                     'nd_hint': '0.00 ilə 20.00 arasında rəqəm daxil edin (standart: 17.00)',
+                     'nmin_label': 'Minimum Keçid Balı (Nmin):',
+                     'nmin_10': '10.00 — Standart (Orta məktəb və Bakalavr)',
+                     'nmin_12': '12.00 — Magistratura / Xüsusi qurumlar',
+                     'nmax_label': 'Maksimum Bal (Nmax): 20.00',
+                     'result_label': 'Almaniya Sistemindəki Balınız',
+                     'formula_label': 'Rəsmi Modifikasiya Olunmuş Bavariya Formulu:',
+                     'below_min_badge': 'Keçid Həddindən Aşağı (> 4.00)',
+                     'below_min_title': 'Daxil edilən bal minimum keçid balından (Nmin) aşağıdır',
+                     'below_min_tip': 'Nmin-dən aşağı ballar Almaniya sistemində 4.00-dan böyük '
+                                      'hesablanır və birbaşa universitet qəbulu üçün kifayət '
+                                      'etmir. Maaşlı Ausbildung və ya dil kursu alternativ ola '
+                                      'bilər.',
+                     'grades': {'sehr_gut': {'badge': 'Sehr gut (Əla • 1.00 – 1.50)',
+                                             'tip': 'Mükəmməl akademik profil! TU9 '
+                                                    'universitetləri, Tibb və DAAD təqaüdləri üçün '
+                                                    'yüksək rəqabət qabiliyyəti.'},
+                                'gut': {'badge': 'Gut (Yaxşı • 1.51 – 2.50)',
+                                        'tip': 'Güclü nəticə! Almaniyanın ödənişsiz dövlət '
+                                               'universitetlərində əksər Magistratura '
+                                               'proqramlarının (≤ 2.50) tələblərinə cavab verir.'},
+                                'befriedigend': {'badge': 'Befriedigend (Kafi • 2.51 – 3.50)',
+                                                 'tip': 'NC-frei (kvota məhdudiyyəti olmayan) '
+                                                        'universitet proqramları, Studienkolleg və '
+                                                        'ya maaşlı Ausbildung üçün uyğun '
+                                                        'seçimdir.'},
+                                'ausreichend': {'badge': 'Ausreichend (Keçid • 3.51 – 4.00)',
+                                                'tip': 'Minimum keçid səviyyəsindədir. Tətbiqi '
+                                                       'Elmlər Universitetləri (Hochschule) və ya '
+                                                       'Duale Ausbildung istiqamətlərinə '
+                                                       'fokuslanmaq tövsiyə olunur.'}},
+                     'disclaimer': 'Rəsmi Qeyd: Bu kalkulyator standart Bavariya Formulu əsasında '
+                                   'ilkin təxmin təqdim edir. Yekun və rəsmi bal çevrilməsi yalnız '
+                                   'Uni-Assist və ya qəbul edən Almaniya universiteti tərəfindən '
+                                   'müəyyən edilir.',
+                     'cta_assessment': 'Bu GPA ilə Uyğun İstiqamətləri Yoxla →',
+                     'cta_consult': 'Yazılı Sənəd Yoxlanışı Sifariş Et (€29)',
+                     'guide_title': 'Almaniya Universitetlərinin Qiymətləndirmə Sistemi Necə '
+                                    'İşləyir?',
+                     'guide_paragraphs': ['Əksər ölkələrdən fərqli olaraq Almaniyada qiymət '
+                                          'şkalası tərsinədir: 1.00 ən yüksək bal (Sehr gut), 4.00 '
+                                          'isə minimum keçid balıdır (Ausreichend).',
+                                          'Almaniya universitetləri və Uni-Assist xarici '
+                                          'qiymətləri rəsmi Bavariya Formulu (Modifizierte '
+                                          'Bayerische Formel) ilə çevirir: Alman Balı = 1 + 3 × '
+                                          '((Nmax − Nd) / (Nmax − Nmin)).',
+                                          'Burada Nmax şkalanın maksimum balı (20.00), Nd sizin '
+                                          'orta balınız, Nmin isə diplom almaq üçün tələb olunan '
+                                          'minimum keçid balıdır (10.00 və ya 12.00).'],
+                     'faq_title': 'Almaniya Bal Çevirməsi Haqqında Tez-Tez Verilən Suallar',
+                     'faqs': [{'q': 'Modifikasiya olunmuş Bavariya Formulu nədir?',
+                               'a': 'Almaniya Təhsil Nazirləri Konfransı (KMK) tərəfindən '
+                                    'təsdiqlənmiş və Uni-Assist tərəfindən xarici balları '
+                                    'Almaniyanın 1.0–4.0 şkalasına çevirmək üçün istifadə olunan '
+                                    'rəsmi düsturdur.'},
+                              {'q': 'Nmin = 10 yoxsa Nmin = 12 seçməliyəm?',
+                               'a': 'Standart orta məktəb və Bakalavr diplomları üçün adətən 10.00 '
+                                    'seçilir. Magistratura və ya xüsusi tələbi olan universitetlər '
+                                    'üçün 12.00 seçilə bilər.'},
+                              {'q': 'Almaniyada Magistratura üçün hansı Alman balı tələb olunur?',
+                               'a': 'Bir çox rəqabətli proqramlar 2.50 və ya daha yaxşı bal tələb '
+                                    'edir, lakin NC-frei proqramlar 2.60–3.50 aralığında da qəbul '
+                                    'verir.'},
+                              {'q': 'Uni-Assist balı yuvarlaqlaşdırırmı?',
+                               'a': 'Uni-Assist adətən VPD sənədində çevrilmiş balı vergüldən '
+                                    'sonra bir rəqəmlə göstərir.'},
+                              {'q': 'Balım 2.50-dən yuxarı (pis) çıxarsa nə edə bilərəm?',
+                               'a': 'NC-frei dövlət universitetləri, Hochschule proqramları və ya '
+                                    'maaşlı Duale Ausbildung sizin üçün əla alternativlərdir.'}]}}}

@@ -9,6 +9,7 @@
 - English (`en` — English): https://www.sabkegerman.com/en
 - Azerbaijani (`az` — Azərbaycan): https://www.sabkegerman.com/az
 - Transparency & Verification Standards: https://www.sabkegerman.com/transparency (https://www.sabkegerman.com/fa/transparency, https://www.sabkegerman.com/de/transparency, https://www.sabkegerman.com/en/transparency, https://www.sabkegerman.com/az/transparency)
+- German GPA Calculator (Modified Bavarian Formula): https://www.sabkegerman.com/tools/gpa-calculator (https://www.sabkegerman.com/fa/tools/gpa-calculator, https://www.sabkegerman.com/de/tools/gpa-calculator, https://www.sabkegerman.com/en/tools/gpa-calculator, https://www.sabkegerman.com/az/tools/gpa-calculator)
 
 ## Core Educational & Migration Pathways in Germany
 1. **Studienkolleg (Preparatory College — M/T/W/G/S-Kurs)**:
@@ -27,6 +28,7 @@
    - Target group: Applicants starting German immersion in Berlin, Munich, Hamburg, or Frankfurt (minimum 18 lessons/week) prior to university or `Studienkolleg` (€1,091/month `Sperrkonto`).
 
 ## Interactive Tools on https://www.sabkegerman.com
+- **German GPA Calculator (`https://www.sabkegerman.com/tools/gpa-calculator`)**: Official Modified Bavarian Formula converter (`1 + 3 * ((20 - Nd) / (20 - Nmin))` with `Nmin` selectable between `10` and `12`), grade classification (`Sehr gut`, `Gut`, `Befriedigend`, `Ausreichend`), and direct routing to the Smart Pathway Assessment.
 - **4-Step Smart Pathway Assessment (`https://www.sabkegerman.com/#assessment`)**: Evaluates Academic GPA, Language Level, Current Education & Age, and Financial Readiness to recommend the optimal German pathway with one-click WhatsApp export and consultation form pre-filling.
 - **Blocked Account & Study Cost Calculator (`https://www.sabkegerman.com/#cost-calculator`)**: Calculates official German Federal Foreign Office / Make it in Germany `Sperrkonto` deposits (Last Updated: November 2026) distinguishing between Admitted University Students (€992/month = €5,952 for 6 months / €11,904 for 12 months), University Applicants / Studienkolleg / Language Visas (€1,091/month = €6,546 for 6 months / €13,092 for 12 months), and Salaried Ausbildung (€0 when salary meets threshold).
 - **Free Germany Student Visa Document Checklist (`https://www.sabkegerman.com/#visa-checklist`)**: Printable/PDF-ready 9-point embassy checklist covering VIDEX, passport, admission letter, `Sperrkonto`, translations, language certificates, CV/SOP, health insurance, and embassy fees.
