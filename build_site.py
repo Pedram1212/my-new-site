@@ -598,6 +598,12 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
           <div class="eyebrow" data-i18n="cost_calc.eyebrow">{escape(cc['eyebrow'])}</div>
           <h2 class="section-title" data-i18n="cost_calc.title">{escape(cc['title'])}</h2>
           <p class="section-subtitle" data-i18n="cost_calc.subtitle">{escape(cc['subtitle'])}</p>
+          <div class="cost-calc-header-meta">
+            <span class="cost-updated-badge">
+              <span>✓</span>
+              <span data-i18n="cost_calc.updated_badge">{escape(cc['updated_badge'])}</span>
+            </span>
+          </div>
         </div>
 
         <div class="cost-calc-card" id="cost-calc-card">
@@ -622,8 +628,8 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
             <div class="cost-items-list">
               <div class="cost-line-item highlight">
                 <div>
-                  <div class="cost-line-title" data-i18n="cost_calc.sperrkonto_label">{escape(cc['sperrkonto_label'])}</div>
-                  <div class="cost-line-sub" id="cost-sperrkonto-sub" data-i18n="cost_calc.sperrkonto_sub">{escape(cc['sperrkonto_sub'])}</div>
+                  <div class="cost-line-title" id="cost-sperrkonto-title" data-i18n="cost_calc.sperrkonto_label_admitted">{escape(cc['sperrkonto_label_admitted'])}</div>
+                  <div class="cost-line-sub" id="cost-sperrkonto-sub" data-i18n="cost_calc.sperrkonto_sub_admitted">{escape(cc['sperrkonto_sub_admitted'])}</div>
                 </div>
                 <div class="cost-line-amount" id="cost-val-sperrkonto" dir="ltr">€11,904</div>
               </div>
@@ -663,6 +669,10 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
                 <span data-i18n="cost_calc.cta_btn">{escape(cc['cta_btn'])}</span>
               </a>
             </div>
+          </div>
+
+          <div class="cost-source-note" data-i18n="cost_calc.source_citation">
+            {escape(cc['source_citation'])}
           </div>
         </div>
       </div>
@@ -791,7 +801,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
     </section>
 
     <!-- ======================================================================
-         H. CONTACT, CONSULTATION & PDF DOCUMENT UPLOAD SECTION
+         H. CONTACT & PRIVACY-FIRST INITIAL CONSULTATION SECTION
          ====================================================================== -->
     <section class="section section-alt contact-section" id="contact">
       <div class="container">
@@ -852,11 +862,11 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
             </div>
           </aside>
 
-          <!-- Consultation Request & PDF Document Upload Form -->
+          <!-- Privacy-First Lightweight Consultation Form (No Public Raw File Upload) -->
           <div class="contact-form-card">
             <h3 class="contact-form-heading" data-i18n="contact.form_title">{escape(d['contact']['form_title'])}</h3>
 
-            <form id="contact-consultation-form" class="consultation-form" action="{escape(SITE_CONFIG['form_endpoint'])}" method="POST" enctype="multipart/form-data" novalidate>
+            <form id="contact-consultation-form" class="consultation-form" action="{escape(SITE_CONFIG['form_endpoint'])}" method="POST" novalidate>
               <div class="contact-form-row">
                 <div class="contact-field-group">
                   <label class="contact-label" for="contact-name" data-i18n="contact.name_label">{escape(d['contact']['name_label'])}</label>
@@ -887,39 +897,21 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
 
               <div class="contact-field-group">
                 <label class="contact-label" for="contact-message" data-i18n="contact.message_label">{escape(d['contact']['message_label'])}</label>
-                <textarea id="contact-message" name="message" rows="4" class="contact-input contact-textarea" placeholder="{escape(d['contact']['message_placeholder'])}" data-i18n-placeholder="contact.message_placeholder"></textarea>
+                <textarea id="contact-message" name="academic_language_summary" rows="3" class="contact-input contact-textarea" placeholder="{escape(d['contact']['message_placeholder'])}" data-i18n-placeholder="contact.message_placeholder"></textarea>
               </div>
 
-              <!-- Styled PDF Document Upload Field (Max 10MB, .pdf only) -->
+              <!-- Optional Cloud Folder Link -->
               <div class="contact-field-group">
-                <label class="contact-label" for="contact-pdf-input" data-i18n="contact.pdf_label">{escape(d['contact']['pdf_label'])}</label>
-                <div class="pdf-upload-wrapper">
-                  <input type="file" id="contact-pdf-input" name="document_pdf" accept=".pdf,application/pdf" class="pdf-file-input-hidden" aria-describedby="contact-pdf-hint contact-pdf-error" />
-                  <label for="contact-pdf-input" class="pdf-dropzone" id="contact-pdf-dropzone">
-                    <div class="pdf-dropzone-icon" aria-hidden="true">
-                      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                        <polyline points="14 2 14 8 20 8"></polyline>
-                        <path d="M12 18v-6"></path>
-                        <path d="m9 15 3-3 3 3"></path>
-                      </svg>
-                    </div>
-                    <div class="pdf-dropzone-text">
-                      <span class="pdf-drop-title" data-i18n="contact.pdf_drop_title">{escape(d['contact']['pdf_drop_title'])}</span>
-                      <span class="pdf-drop-hint" id="contact-pdf-hint" data-i18n="contact.pdf_drop_hint">{escape(d['contact']['pdf_drop_hint'])}</span>
-                    </div>
-                  </label>
+                <label class="contact-label" for="contact-cloud-link" data-i18n="contact.cloud_link_label">{escape(d['contact']['cloud_link_label'])}</label>
+                <input type="url" id="contact-cloud-link" name="cloud_folder_link" class="contact-input" dir="ltr" placeholder="{escape(d['contact']['cloud_link_placeholder'])}" data-i18n-placeholder="contact.cloud_link_placeholder" />
+              </div>
 
-                  <div class="pdf-selected-bar" id="contact-pdf-selected" hidden>
-                    <div class="pdf-selected-info">
-                      <span class="pdf-badge-icon" aria-hidden="true">📄 PDF</span>
-                      <span class="pdf-filename" id="contact-pdf-filename" dir="ltr"></span>
-                      <span class="pdf-filesize" id="contact-pdf-filesize" dir="ltr"></span>
-                    </div>
-                    <button type="button" class="pdf-remove-btn" id="contact-pdf-remove" data-i18n="contact.pdf_remove_btn">{escape(d['contact']['pdf_remove_btn'])}</button>
-                  </div>
-
-                  <div class="pdf-error-msg" id="contact-pdf-error" role="alert" hidden></div>
+              <!-- GDPR / DSGVO Encrypted Channel Notice -->
+              <div class="gdpr-security-box" role="note">
+                <span class="gdpr-security-icon" aria-hidden="true">🛡️</span>
+                <div>
+                  <strong class="gdpr-security-title" data-i18n="contact.gdpr_box_title">{escape(d['contact']['gdpr_box_title'])}</strong>
+                  <span data-i18n="contact.gdpr_box_text">{escape(d['contact']['gdpr_box_text'])}</span>
                 </div>
               </div>
 
@@ -948,7 +940,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
   </main>
 
   <!-- ========================================================================
-       FOOTER & GERMAN LEGAL COMPLIANCE LINKS (Impressum & Datenschutzerklärung)
+       FOOTER & GERMAN LEGAL COMPLIANCE LINKS (Transparency, Impressum & Datenschutzerklärung)
        ======================================================================== -->
   <footer class="site-footer">
     <div class="container">
@@ -981,6 +973,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
             <a href="#cost-calculator" data-i18n="cost_calc.title">{escape(cc['title'])}</a>
             <a href="#visa-checklist" data-i18n="checklist_lead.title">{escape(cl['title'])}</a>
             <a href="#contact" data-i18n="nav.contact">{escape(d['nav']['contact'])}</a>
+            <a href="/{'transparency' if lang_code == 'fa' else f'{lang_code}/transparency'}" data-transparency-link data-i18n="footer.transparency_btn">{escape(d['footer']['transparency_btn'])}</a>
             <a href="/impressum" data-i18n="footer.impressum_btn">{escape(d['footer']['impressum_btn'])}</a>
             <a href="/datenschutz" data-i18n="footer.privacy_btn">{escape(d['footer']['privacy_btn'])}</a>
           </div>
@@ -993,7 +986,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
             <a href="#pathways">Gymnasium &amp; Boarding (Internat)</a>
             <a href="#pathways">Studienkolleg (M / T / W / G-Kurs)</a>
             <a href="#pathways">Duale Ausbildung (€1,050–€1,400/mo)</a>
-            <a href="#cost-calculator">Sperrkonto (€992/mo = €11,904/yr)</a>
+            <a href="#cost-calculator">Sperrkonto (€992 / €1,091 per mo)</a>
             <a href="#visa-checklist">Free Visa Document Checklist</a>
           </div>
         </div>
@@ -1016,6 +1009,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
       <div class="footer-bottom">
         <div data-i18n="footer.rights">{escape(d['footer']['rights'])}</div>
         <div class="footer-legal-links">
+          <a href="/{'transparency' if lang_code == 'fa' else f'{lang_code}/transparency'}" id="footer-transparency-link" data-transparency-link data-i18n="footer.transparency_btn">{escape(d['footer']['transparency_btn'])}</a>
           <a href="/impressum" id="footer-impressum-link" data-i18n="footer.impressum_btn">{escape(d['footer']['impressum_btn'])}</a>
           <a href="/datenschutz" id="footer-privacy-link" data-i18n="footer.privacy_btn">{escape(d['footer']['privacy_btn'])}</a>
           <button type="button" id="open-cookie-settings" data-i18n="footer.cookie_settings_btn">{escape(d['footer']['cookie_settings_btn'])}</button>
@@ -1118,6 +1112,127 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
 """
 
 
+def render_transparency_page_html(lang_code: str, is_root: bool = False) -> str:
+    """Renders /transparency/index.html and localized /{lang}/transparency/index.html."""
+    d = TRANSLATIONS[lang_code]
+    tr = d["transparency"]
+    domain = SITE_CONFIG["domain"]
+    canonical_url = f"{domain}/transparency" if is_root else f"{domain}/{lang_code}/transparency"
+    home_href = "/" if lang_code == "fa" else f"/{lang_code}"
+    contact_href = "/#contact" if lang_code == "fa" else f"/{lang_code}#contact"
+
+    cards_html = "\n".join(
+        [
+            f"""          <article class="transparency-card">
+            <h3>{escape(c['title'])}</h3>
+            <p>{escape(c['body'])}</p>
+          </article>"""
+            for c in tr["cards"]
+        ]
+    )
+
+    sources_html = "\n".join(
+        [
+            f"""          <a href="{escape(s['url'])}" target="_blank" rel="noopener noreferrer" class="official-source-link">
+            <span class="official-source-name">🏛 {escape(s['name'])}</span>
+            <span style="font-size:0.86rem; color:var(--text-secondary);">{escape(s['desc'])}</span>
+            <span class="official-source-url" dir="ltr">{escape(s['url'])} ↗</span>
+          </a>"""
+            for s in tr["sources"]
+        ]
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="{d['lang']}" dir="{d['dir']}" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{escape(tr['meta_title'])}</title>
+  <meta name="description" content="{escape(tr['meta_desc'])}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="{canonical_url}" />
+  <link rel="alternate" hreflang="fa" href="{domain}/fa/transparency" />
+  <link rel="alternate" hreflang="de" href="{domain}/de/transparency" />
+  <link rel="alternate" hreflang="en" href="{domain}/en/transparency" />
+  <link rel="alternate" hreflang="az" href="{domain}/az/transparency" />
+  <link rel="alternate" hreflang="x-default" href="{domain}/transparency" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="german-tricolor-bar" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="{home_href}" class="brand-logo" aria-label="Sabke German Home">
+        <img src="/assets/images/favicon.svg" alt="Sabke German Crest" class="brand-crest" width="42" height="42" />
+        <div class="brand-text">
+          <span class="brand-name">{escape(d['nav']['brand_name'])}</span>
+          <span class="brand-tagline">{escape(d['nav']['brand_tagline'])}</span>
+        </div>
+      </a>
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <a href="/fa/transparency" class="lang-btn {'active' if lang_code == 'fa' else ''}" title="فارسی"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
+          <a href="/de/transparency" class="lang-btn {'active' if lang_code == 'de' else ''}" title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
+          <a href="/en/transparency" class="lang-btn {'active' if lang_code == 'en' else ''}" title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
+          <a href="/az/transparency" class="lang-btn {'active' if lang_code == 'az' else ''}" title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
+        </div>
+        <a href="{contact_href}" class="btn btn-primary header-cta">{escape(d['nav']['cta_book'])}</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="max-width: 1020px;">
+      <div class="section-header" style="margin-bottom: 2.25rem;">
+        <div class="eyebrow">{escape(tr['eyebrow'])}</div>
+        <h1 class="section-title">{escape(tr['title'])}</h1>
+        <p class="section-subtitle">{escape(tr['subtitle'])}</p>
+      </div>
+
+      <div class="transparency-grid">
+{cards_html}
+      </div>
+
+      <div class="legal-page-card" style="margin-top: 2rem;">
+        <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--text-primary);">{escape(tr['sources_title'])}</h2>
+        <p style="font-size: 0.94rem; color: var(--text-secondary); margin-bottom: 1.25rem;">{escape(tr['sources_subtitle'])}</p>
+        <div class="transparency-sources-list">
+{sources_html}
+        </div>
+      </div>
+
+      <div style="margin-top: 2.25rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;">
+        <a href="{home_href}" class="btn btn-primary">{escape(tr['cta_home'])}</a>
+        <a href="{contact_href}" class="btn btn-outline">{escape(tr['cta_contact'])}</a>
+        <a href="/impressum" class="btn btn-outline">{escape(d['footer']['impressum_btn'])}</a>
+        <a href="/datenschutz" class="btn btn-outline">{escape(d['footer']['privacy_btn'])}</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <div>{escape(d['footer']['rights'])}</div>
+        <div class="footer-legal-links">
+          <a href="/{'transparency' if lang_code == 'fa' else f'{lang_code}/transparency'}">{escape(d['footer']['transparency_btn'])}</a>
+          <a href="/impressum">{escape(d['footer']['impressum_btn'])}</a>
+          <a href="/datenschutz">{escape(d['footer']['privacy_btn'])}</a>
+          <a href="{home_href}">{escape(tr['cta_home'])}</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
 def render_legal_page_html(page_type: str) -> str:
     """Renders dedicated /impressum/index.html or /datenschutz/index.html compliant with German DDG & GDPR."""
     domain = SITE_CONFIG["domain"]
@@ -1131,7 +1246,7 @@ def render_legal_page_html(page_type: str) -> str:
     description = (
         f"Offizielles Impressum gemäß § 5 Digitale-Dienste-Gesetz (DDG) für {SITE_CONFIG['legal_name']} in Berlin."
         if is_impressum
-        else f"Datenschutzerklärung gemäß DSGVO (GDPR) für {SITE_CONFIG['domain']} – Informationen zu Kontaktformular, PDF-Dokumenten-Upload und WhatsApp-Kommunikation."
+        else f"Datenschutzerklärung gemäß DSGVO (GDPR) für {SITE_CONFIG['domain']} – Informationen zu Kontaktformular, Datenschutz und WhatsApp-Kommunikation."
     )
 
     if is_impressum:
@@ -1147,8 +1262,8 @@ def render_legal_page_html(page_type: str) -> str:
             {escape(SITE_CONFIG['postal_city'])}
           </p>
 
-          <h4>2. Vertreten durch die Geschäftsführung</h4>
-          <p>Dr.-Ing. Pedram Rahimi &amp; Dipl.-Kfm. Lukas Weber (Geschäftsführung / Managing Directors)</p>
+          <h4>2. Vertreten durch die Leitung</h4>
+          <p>Dr.-Ing. Pedram Rahimi &amp; Dipl.-Kfm. Lukas Weber</p>
 
           <h4>3. Kontakt</h4>
           <p>
@@ -1158,26 +1273,20 @@ def render_legal_page_html(page_type: str) -> str:
             Website: <a href="{escape(domain)}">{escape(domain)}</a>
           </p>
 
-          <h4>4. Registereintrag &amp; Umsatzsteuer-ID</h4>
-          <p>
-            Registergericht: Amtsgericht Charlottenburg (Berlin)<br />
-            Handelsregisternummer: HRB 249812 B (Platzhalter / i.G.)<br />
-            Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: DE358910421
-          </p>
-
-          <h4>5. Inhaltlich Verantwortlicher gemäß § 18 Abs. 2 MStV</h4>
+          <h4>4. Inhaltlich Verantwortlicher gemäß § 18 Abs. 2 MStV</h4>
           <p>
             Dr.-Ing. Pedram Rahimi<br />
             {escape(SITE_CONFIG['street_address'])}, {escape(SITE_CONFIG['postal_city'])}
           </p>
 
-          <h4>6. Hinweis nach dem Rechtsdienstleistungsgesetz (RDG)</h4>
+          <h4>5. Hinweis nach dem Rechtsdienstleistungsgesetz (RDG) &amp; Hoheitsentscheidungen</h4>
           <p>
-            Sabke German erbringt akademische Bildungsberatung, Studienplatzvermittlung (Studienkolleg, Bachelor, Master), Ausbildungsplatzvermittlung sowie administrative Unterstützung bei Sperrkonto-Eröffnung und Einschreibung.
-            Rechtsberatung im Sinne des Rechtsdienstleistungsgesetzes (RDG) – insbesondere im Rahmen von Visum- und Aufenthaltsverfahren – erfolgt ausschließlich durch kooperierende, in Deutschland zugelassene Rechtsanwälte für Migrationsrecht.
+            Sabke German erbringt akademische Bildungsberatung, Unterstützung bei der Studienplatz- und Ausbildungsplatzbewerbung (Studienkolleg, Bachelor, Master, Duale Ausbildung) sowie administrative Begleitung bei Sperrkonto-Eröffnung und Einschreibung.
+            Die endgültige Entscheidung über eine Zulassung liegt ausschließlich bei den jeweiligen deutschen Bildungseinrichtungen; die Entscheidung über die Visumerteilung liegt ausschließlich bei den deutschen Auslandsvertretungen und Ausländerbehörden.
+            Rechtsberatung im Sinne des Rechtsdienstleistungsgesetzes (RDG) erfolgt ausschließlich durch in Deutschland zugelassene Kooperationsanwälte.
           </p>
 
-          <h4>7. EU-Streitschlichtung &amp; Verbraucherstreitbeilegung (§ 36 VSBG)</h4>
+          <h4>6. EU-Streitschlichtung &amp; Verbraucherstreitbeilegung (§ 36 VSBG)</h4>
           <p>
             Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
             <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer">https://ec.europa.eu/consumers/odr/</a>.<br />
@@ -1205,12 +1314,12 @@ def render_legal_page_html(page_type: str) -> str:
             Diese Website wird über <strong>Vercel Inc.</strong> bereitgestellt. Zur anonymisierten statistischen Auswertung und Optimierung unseres Webangebots nutzen wir <strong>Vercel Web Analytics</strong> (<code>/_vercel/insights/script.js</code>). Vercel Web Analytics verwendet keine Drittanbieter-Tracking-Cookies und speichert keine personenbezogenen IP-Profile (Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO).
           </p>
 
-          <h4>3. Kontaktformular, Beratungsanfragen &amp; PDF-Dokumenten-Upload</h4>
+          <h4>3. Datensparsames Kontaktformular &amp; Verzicht auf öffentliche Ausweis-Uploads</h4>
           <p>
-            Wenn Sie uns über das Beratungsformular (<code>#contact-consultation-form</code>) oder das Checklisten-Formular (<code>#checklist-lead-form</code>) kontaktieren, werden Ihre Angaben (Vollständiger Name, E-Mail-Adresse, WhatsApp-/Telefonnummer, gewünschter Bildungsweg, Nachricht sowie optional hochgeladene <strong>PDF-Bewerbungsunterlagen wie Zeugnisse oder Lebenslauf</strong> bis max. 10 MB) ausschließlich zum Zweck der Bearbeitung Ihrer Bildungsberatungsanfrage verarbeitet (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – vorvertragliche Maßnahmen – sowie Art. 6 Abs. 1 lit. a DSGVO).
+            Wenn Sie uns über das Beratungsformular (<code>#contact-consultation-form</code>) oder das Checklisten-Formular (<code>#checklist-lead-form</code>) kontaktieren, werden Ihre Angaben (Vollständiger Name, E-Mail-Adresse, WhatsApp-/Telefonnummer, gewünschter Bildungsweg, akademische Zusammenfassung sowie ein optionaler Cloud-Ordner-Link) ausschließlich zum Zweck der Bearbeitung Ihrer Bildungsberatungsanfrage verarbeitet (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – vorvertragliche Maßnahmen – sowie Art. 6 Abs. 1 lit. a DSGVO).
           </p>
           <p>
-            <strong>Hinweis zum PDF-Upload:</strong> Die Dateiprüfung (Dateityp <code>.pdf</code> und Maximalgröße 10 MB) erfolgt zunächst lokal in Ihrem Browser. Erst mit dem Absenden des Formulars werden die Daten verschlüsselt (TLS/HTTPS) an unseren Formular-Endpunkt übermittelt und nach Abschluss der Beratung bzw. gemäß gesetzlichen Aufbewahrungsfristen gelöscht.
+            <strong>Grundsatz der Datenminimierung (Art. 5 Abs. 1 lit. c DSGVO):</strong> Unsere öffentlichen Webformulare erheben keine direkten Datei-Uploads von Reisepässen oder Ausweisdokumenten. Sensible Identitäts- und Originaldokumente werden erst nach der Erstberatung über verschlüsselte Kanäle angefordert.
           </p>
 
           <h4>4. Direkte WhatsApp-Kommunikation</h4>
@@ -1279,6 +1388,7 @@ def render_legal_page_html(page_type: str) -> str:
       {body_content}
       <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
         <a href="/" class="btn btn-primary">← Zurück zur Startseite / بازگشت به صفحه اصلی</a>
+        <a href="/transparency" class="btn btn-outline">Transparenz &amp; Standards</a>
         <a href="/{'datenschutz' if is_impressum else 'impressum'}" class="btn btn-outline">
           {'Datenschutzerklärung (GDPR)' if is_impressum else 'Impressum (§ 5 DDG)'}
         </a>
@@ -1291,6 +1401,7 @@ def render_legal_page_html(page_type: str) -> str:
       <div class="footer-bottom" style="border-top:none; padding-top:0;">
         <div>© 2026 {escape(SITE_CONFIG['legal_name'])}. Alle Rechte vorbehalten.</div>
         <div class="footer-legal-links">
+          <a href="/transparency">Transparenz</a>
           <a href="/impressum">Impressum</a>
           <a href="/datenschutz">Datenschutzerklärung</a>
           <a href="/">Startseite</a>
@@ -1305,24 +1416,45 @@ def render_legal_page_html(page_type: str) -> str:
 
 def build_sitemap() -> str:
     domain = SITE_CONFIG["domain"]
-    routes = ["", "/fa", "/de", "/en", "/az", "/impressum", "/datenschutz"]
+    routes = [
+        "",
+        "/fa",
+        "/de",
+        "/en",
+        "/az",
+        "/transparency",
+        "/fa/transparency",
+        "/de/transparency",
+        "/en/transparency",
+        "/az/transparency",
+        "/impressum",
+        "/datenschutz",
+    ]
     entries = []
     for r in routes:
         loc = f"{domain}{r}" if r else f"{domain}/"
         is_legal = r in ("/impressum", "/datenschutz")
-        prio = "1.0" if r in ("", "/fa") else ("0.6" if is_legal else "0.9")
+        is_transparency = "transparency" in r
+        prio = "1.0" if r in ("", "/fa") else ("0.8" if is_transparency else ("0.6" if is_legal else "0.9"))
         hreflang_links = ""
-        if not is_legal:
+        if not is_legal and not is_transparency:
             hreflang_links = f"""
     <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa" />
     <xhtml:link rel="alternate" hreflang="de" href="{domain}/de" />
     <xhtml:link rel="alternate" hreflang="en" href="{domain}/en" />
     <xhtml:link rel="alternate" hreflang="az" href="{domain}/az" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/" />"""
+        elif is_transparency:
+            hreflang_links = f"""
+    <xhtml:link rel="alternate" hreflang="fa" href="{domain}/fa/transparency" />
+    <xhtml:link rel="alternate" hreflang="de" href="{domain}/de/transparency" />
+    <xhtml:link rel="alternate" hreflang="en" href="{domain}/en/transparency" />
+    <xhtml:link rel="alternate" hreflang="az" href="{domain}/az/transparency" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{domain}/transparency" />"""
         entries.append(
             f"""  <url>
     <loc>{loc}</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>{prio}</priority>{hreflang_links}
   </url>"""
@@ -1340,7 +1472,7 @@ def build_llms_txt() -> str:
     domain = SITE_CONFIG["domain"]
     return f"""# Sabke German (سبک ژرمن) — Educational & Vocational Migration to Germany
 
-> Official multilingual advisory agency headquartered in Berlin (`{SITE_CONFIG['street_address']}, {SITE_CONFIG['postal_city']}`) with regional desks in Tehran and Baku. Sabke German specializes in German public university admissions (Bachelor, Master, PhD), preparatory colleges (`Studienkolleg` M/T/W/G-Kurs), salaried vocational training (`Duale Ausbildung`), intensive German language visas, and Blocked Account (`Sperrkonto`) setup.
+> Multilingual educational and vocational migration advisory agency headquartered in Berlin (`{SITE_CONFIG['street_address']}, {SITE_CONFIG['postal_city']}`) with regional desks in Tehran and Baku. Sabke German specializes in German public university admissions (Bachelor, Master, PhD), preparatory colleges (`Studienkolleg` M/T/W/G-Kurs), salaried vocational training (`Duale Ausbildung`), intensive German language visas, and Blocked Account (`Sperrkonto`) guidance.
 
 ## Primary Website & Language Editions
 - Canonical Root (Persian / RTL): {domain}/
@@ -1348,34 +1480,36 @@ def build_llms_txt() -> str:
 - German (`de` — Deutsch): {domain}/de
 - English (`en` — English): {domain}/en
 - Azerbaijani (`az` — Azərbaycan): {domain}/az
+- Transparency & Verification Standards: {domain}/transparency ({domain}/fa/transparency, {domain}/de/transparency, {domain}/en/transparency, {domain}/az/transparency)
 
 ## Core Educational & Migration Pathways in Germany
 1. **Studienkolleg (Preparatory College — M/T/W/G/S-Kurs)**:
    - Target group: 12-year high school diploma holders seeking tuition-free German university admission.
-   - Requirements: High school diploma, German B1/B2 certificate, `Aufnahmetest` preparation, and €11,904/year Blocked Account (`Sperrkonto` at €992/month).
+   - Requirements: High school diploma, German B1/B2 certificate, `Aufnahmetest` preparation, and €1,091/month Blocked Account (`Sperrkonto` = €6,546 for 6 months / €13,092 for 12 months).
 2. **Bachelor's Degree (`Direct Bachelor` at German Public Universities)**:
    - Target group: Applicants with direct university entrance qualification (`HZB`), 1 year of university study, or completed `Feststellungsprüfung (FSP)`.
-   - Requirements: German C1 (`TestDaF` / `DSH-2`) or IELTS 6.5+ (English tracks), €11,904/year `Sperrkonto`, statutory student health insurance (~€130/month), and ~€300/semester `Semesterbeitrag` (0€ tuition at public universities).
+   - Requirements: German C1 (`TestDaF` / `DSH-2`) or IELTS 6.5+ (English tracks), €992/month `Sperrkonto` (€11,904/year for admitted students with `Zulassung`), statutory student health insurance (~€130/month), and ~€300/semester `Semesterbeitrag` (0€ tuition at public universities).
 3. **Master's Degree (`Master's Program` in English or German)**:
    - Target group: Bachelor's graduates from `Anabin H+` recognized universities.
-   - Benefits: Tuition-free study at top public/TU9 universities, 20 hours/week student work permit, and 18-month post-graduation job-seeker residence permit.
+   - Benefits: Tuition-free study at top public/TU9 universities, €992/month `Sperrkonto` (€11,904/year), 20 hours/week student work permit, and 18-month post-graduation job-seeker residence permit.
 4. **Salaried Vocational Training (`Duale Ausbildung`)**:
    - Target group: Applicants aged 18–34 with a high school diploma and German B1/B2 proficiency in Nursing (`Pflege`), IT, Mechatronics, Electrical Engineering, or Hospitality.
-   - Financial structure: Monthly gross training salary of €1,050 to €1,400 from month one; no €11,904 Blocked Account required when salary meets the statutory threshold.
+   - Financial structure: Monthly gross training salary of €1,050 to €1,400 from month one; €0 Blocked Account required when monthly salary meets the statutory embassy threshold.
 5. **Intensive German Language Course Visa (6–12 Months)**:
-   - Target group: Applicants starting German immersion in Berlin, Munich, Hamburg, or Frankfurt (minimum 18 lessons/week) prior to university or `Studienkolleg`.
+   - Target group: Applicants starting German immersion in Berlin, Munich, Hamburg, or Frankfurt (minimum 18 lessons/week) prior to university or `Studienkolleg` (€1,091/month `Sperrkonto`).
 
 ## Interactive Tools on {domain}
 - **4-Step Smart Pathway Assessment (`{domain}/#assessment`)**: Evaluates Academic GPA, Language Level, Current Education & Age, and Financial Readiness to recommend the optimal German pathway with one-click WhatsApp export and consultation form pre-filling.
-- **Blocked Account & Study Cost Calculator (`{domain}/#cost-calculator`)**: Calculates official 2026 German `Sperrkonto` deposits (€992/month = €5,952 for 6 months or €11,904 for 12 months), embassy visa fee (€75), student health insurance (~€130/month), and `Semesterbeitrag` (~€300/semester).
+- **Blocked Account & Study Cost Calculator (`{domain}/#cost-calculator`)**: Calculates official German Federal Foreign Office / Make it in Germany `Sperrkonto` deposits (Last Updated: November 2026) distinguishing between Admitted University Students (€992/month = €5,952 for 6 months / €11,904 for 12 months), University Applicants / Studienkolleg / Language Visas (€1,091/month = €6,546 for 6 months / €13,092 for 12 months), and Salaried Ausbildung (€0 when salary meets threshold).
 - **Free Germany Student Visa Document Checklist (`{domain}/#visa-checklist`)**: Printable/PDF-ready 9-point embassy checklist covering VIDEX, passport, admission letter, `Sperrkonto`, translations, language certificates, CV/SOP, health insurance, and embassy fees.
 
-## Contact & Legal Compliance (German DDG & GDPR / DSGVO)
-- **Legal Entity**: {SITE_CONFIG['legal_name']}
+## Legal Safety, Transparency & GDPR Compliance
+- **Brand / Entity**: {SITE_CONFIG['legal_name']}
 - **Berlin Address**: {SITE_CONFIG['street_address']}, {SITE_CONFIG['postal_city']}
 - **Official Email**: {SITE_CONFIG['email']}
 - **Phone (Berlin)**: {SITE_CONFIG['phone']}
 - **WhatsApp Direct Consultation**: https://wa.me/{SITE_CONFIG['whatsapp_number']}
+- **Transparency & Verification Standards**: {domain}/transparency
 - **Impressum (§ 5 DDG)**: {domain}/impressum
 - **Privacy Policy (Datenschutzerklärung / GDPR)**: {domain}/datenschutz
 """
@@ -1405,7 +1539,21 @@ def main():
             f.write(html_content)
         print(f"✓ Generated /{lang}/index.html (dir={TRANSLATIONS[lang]['dir']})")
 
-    # 4. Write dedicated German legal pages (/impressum/index.html & /datenschutz/index.html)
+    # 4. Write dedicated /transparency/index.html and localized /{lang}/transparency/index.html
+    trans_root_dir = os.path.join(ROOT_DIR, "transparency")
+    os.makedirs(trans_root_dir, exist_ok=True)
+    with open(os.path.join(trans_root_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(render_transparency_page_html("fa", is_root=True))
+    print("✓ Generated /transparency/index.html (fa default, dir=rtl)")
+
+    for lang in ("fa", "de", "en", "az"):
+        trans_lang_dir = os.path.join(ROOT_DIR, lang, "transparency")
+        os.makedirs(trans_lang_dir, exist_ok=True)
+        with open(os.path.join(trans_lang_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(render_transparency_page_html(lang, is_root=False))
+        print(f"✓ Generated /{lang}/transparency/index.html (dir={TRANSLATIONS[lang]['dir']})")
+
+    # 5. Write dedicated German legal pages (/impressum/index.html & /datenschutz/index.html)
     for legal_slug in ("impressum", "datenschutz"):
         legal_dir = os.path.join(ROOT_DIR, legal_slug)
         os.makedirs(legal_dir, exist_ok=True)
@@ -1414,12 +1562,12 @@ def main():
             f.write(legal_html)
         print(f"✓ Generated /{legal_slug}/index.html")
 
-    # 5. Write sitemap.xml
+    # 6. Write sitemap.xml
     with open(os.path.join(ROOT_DIR, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(build_sitemap())
     print("✓ Generated /sitemap.xml")
 
-    # 6. Write robots.txt
+    # 7. Write robots.txt
     robots = f"""User-agent: *
 Allow: /
 Allow: /llms.txt
@@ -1430,7 +1578,7 @@ Sitemap: {SITE_CONFIG['domain']}/sitemap.xml
         f.write(robots)
     print("✓ Generated /robots.txt")
 
-    # 7. Write llms.txt (AEO / AI Search Engine Optimization)
+    # 8. Write llms.txt (AEO / AI Search Engine Optimization)
     with open(os.path.join(ROOT_DIR, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(build_llms_txt())
     print("✓ Generated /llms.txt")
@@ -1438,3 +1586,4 @@ Sitemap: {SITE_CONFIG['domain']}/sitemap.xml
 
 if __name__ == "__main__":
     main()
+

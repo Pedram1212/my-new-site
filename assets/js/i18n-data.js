@@ -4,7 +4,7 @@ window.SABKE_CONFIG = {
   "email": "info@sabkegerman.com",
   "whatsapp_number": "490000000000",
   "form_endpoint": "YOUR_FORM_ENDPOINT_URL",
-  "legal_name": "Sabke German Bildungs- & Migrationsberatung GmbH",
+  "legal_name": "Sabke German",
   "street_address": "Kurfürstendamm 194",
   "postal_city": "10707 Berlin, Deutschland",
   "phone": "+49 30 5891 4420",
@@ -35,7 +35,7 @@ window.SABKE_I18N = {
       "pricing": "پکیجها",
       "stories": "پروندههای موفق",
       "faq": "سوالات متداول",
-      "contact": "تماس و ارسال مدارک",
+      "contact": "تماس و مشاوره",
       "cta_book": "رزرو وقت مشاوره"
     },
     "hero": {
@@ -45,28 +45,28 @@ window.SABKE_I18N = {
       "cta_primary": "ارزیابی رایگان شرایط",
       "cta_secondary": "رزرو وقت مشاوره تخصصی",
       "h1": "پشتیبانی به ۴ زبان (FA, DE, EN, AZ)",
-      "h2": "تضمین اصالت قرارداد و پذیرش رسمی (Zulassung)",
+      "h2": "شفافیت کامل قرارداد و پیگیری مستمر پرونده",
       "h3": "دفتر مستقر در برلین جهت خدمات پس از ورود",
-      "card_top_title": "پذیرش قطعی ترم زمستان و تابستان",
-      "card_top_sub": "بدون محدودیت سن با استراتژی حقوقی",
-      "card_bottom_title": "پرونده‌های موفق سال ۲۰۲۶",
+      "card_top_title": "پذیرش ترم زمستان و تابستان",
+      "card_top_sub": "بررسی تخصصی شرایط و تدوین استراتژی پرونده",
+      "card_bottom_title": "مسیرهای دانشگاهی و آوسبیلدونگ ۲۰۲۶",
       "card_bottom_sub": "TU Berlin • LMU München • RWTH Aachen • Charité",
-      "card_bottom_badge": "۹۸.۴٪ موفقیت ویزا"
+      "card_bottom_badge": "استاندارد رسمی آلمان"
     },
     "trust": {
-      "s1_num": "+۱,۲۴۰",
-      "s1_label": "ویزای تحصیلی و آوسبیلدونگ موفق",
-      "s2_num": "۹۸٪",
-      "s2_label": "نرخ موفقیت پذیرش دانشگاه و کالج",
-      "s3_num": "+۱۶۵",
-      "s3_label": "دانشگاه، مدرسه و کارفرمای همکار در آلمان",
-      "s4_num": "۲۴/۷",
-      "s4_label": "پشتیبانی حضوری تیم برلین و مونیخ"
+      "s1_num": "۴ زبان",
+      "s1_label": "پشتیبانی تخصصی (FA • DE • EN • AZ)",
+      "s2_num": "۱۰۰٪ شفاف",
+      "s2_label": "قرارداد رسمی و مراحل پرداخت مرحله‌ای",
+      "s3_num": "Anabin / DAAD",
+      "s3_label": "ارزیابی بر اساس منابع رسمی آلمان",
+      "s4_num": "برلین",
+      "s4_label": "هماهنگی و همراهی پس از ورود به آلمان"
     },
     "pathways": {
       "eyebrow": "مسیرهای مهاجرت تحصیلی به آلمان",
-      "title": "پنج مسیر طلایی برای ورود قانونی و تضمینی به سیستم آموزشی آلمان",
-      "subtitle": "متناسب با سن، مدرک تحصیلی، سطح زبان و بودجه شما، بهترین استراتژی ورود به آلمان را طراحی و اجرا می‌کنیم.",
+      "title": "پنج مسیر اصلی برای ورود قانونی و ساختارمند به سیستم آموزشی آلمان",
+      "subtitle": "متناسب با سن، مدرک تحصیلی، سطح زبان و بودجه شما، بهترین استراتژی ورود به آلمان را طراحی می‌کنیم. (تصمیم نهایی پذیرش و صدور ویزا منحصراً بر عهده دانشگاه‌ها و سفارت آلمان است.)",
       "cta_evaluate": "ارزیابی شانس در این مسیر",
       "cta_consult": "مشاوره تخصصی این مسیر",
       "tabs": [
@@ -136,7 +136,7 @@ window.SABKE_I18N = {
           "m3_label": "هزینه کالج دولتی",
           "m3_val": "رایگان (فقط هزینه Semesterticket)",
           "m4_label": "خروجی دوره",
-          "m4_val": "ورود قطعی به کل دانشگاه‌های آلمان",
+          "m4_val": "واجد شرایط اپلای به دانشگاه‌های آلمان پس از قبولی در FSP",
           "image": "/assets/images/hero-campus.jpg"
         },
         {
@@ -405,14 +405,14 @@ window.SABKE_I18N = {
     },
     "pricing": {
       "eyebrow": "پکیج‌های خدماتی شفاف",
-      "title": "سرمایه‌گذاری مطمئن با قرارداد رسمی و مراحل پرداخت شفاف",
-      "subtitle": "تمامی پکیج‌ها شامل پشتیبانی مستمر و ضمانت اجرایی بر اساس قوانین حقوقی آلمان هستند.",
+      "title": "سرمایه‌گذاری شفاف با قرارداد رسمی و مراحل پرداخت مرحله‌ای",
+      "subtitle": "تمامی پکیج‌ها شامل تعهد فرآیندی شفاف هستند. تصمیم نهایی پذیرش با دانشگاه و صدور ویزا با سفارت آلمان است.",
       "popular_badge": "محبوب‌ترین انتخاب متقاضیان",
       "cta_select": "انتخاب این پکیج و مشاوره",
       "tiers": [
         {
           "name": "پکیج Starter (ویژه پذیرش)",
-          "tagline": "مناسب متقاضیانی که فقط به دنبال اخذ پذیرش تضمینی دانشگاه یا کالج هستند.",
+          "tagline": "مناسب متقاضیانی که به دنبال آماده‌سازی استاندارد پرونده و اقدام اصولی برای پذیرش دانشگاه یا کالج هستند.",
           "price": "€950",
           "period": "پرداخت دو مرحله‌ای",
           "popular": false,
@@ -421,7 +421,7 @@ window.SABKE_I18N = {
             "نگارش تخصصی رزومه (Lebenslauf) و انگیزه‌نامه (SOP)",
             "ثبت‌نام و پیگیری کامل در سامانه Uni-Assist",
             "مکاتبه مستقیم با بخش بین‌الملل دانشگاه‌های آلمان",
-            "دریافت نامه پذیرش رسمی (Zulassungsbescheid)"
+            "پیگیری کامل تا دریافت پاسخ رسمی دانشگاه (Zulassungsbescheid)"
           ]
         },
         {
@@ -530,7 +530,7 @@ window.SABKE_I18N = {
       "items": [
         {
           "q": "مبلغ حساب بلوکه (Sperrkonto) برای سال ۲۰۲۶ چقدر است و آیا به همه مسیرها تعلق می‌گیرد؟",
-          "a": "بر اساس آخرین مصوبه دولت فدرال آلمان، مبلغ حساب بلوکه برای دانشجویان دانشگاه و کالج سالانه ۱۱,۹۰۴ یورو (معادل ماهانه ۹۹۲ یورو) است که در حساب شخصی خود متقاضی در Fintiba یا Expatrio مسدود شده و پس از ورود به آلمان ماهانه به حساب جاری شما واریز می‌گردد. اما در مسیر آوسبیلدونگ (Ausbildung)، اگر حقوق ناخالص قرارداد شما بالای حدود ۹۵۰ تا ۱,۰۰۰ یورو در ماه باشد، نیازی به حساب بلوکه ندارید."
+          "a": "طبق آخرین دستورالعمل وزارت امور خارجه آلمان (Auswärtiges Amt) و پورتال Make it in Germany، نرخ حساب بلوکه بر اساس نوع پذیرش به دو دسته تقسیم می‌شود: ۱) دانشجویان دارای پذیرش قطعی دانشگاه (Bachelor / Master با Zulassung): ماهانه ۹۹۲ یورو (۵,۹۵۲ یورو برای ۶ ماه / ۱۱,۹۰۴ یورو برای ۱۲ ماه). ۲) متقاضیان کالج Studienkolleg، ویزای فشرده زبان و متقاضیان جستجوی تحصیل (Studienbewerber): ماهانه ۱,۰۹۱ یورو (۶,۵۴۶ یورو برای ۶ ماه / ۱۳,۰۹۲ یورو برای ۱۲ ماه). ۳) مسیر آوسبیلدونگ (Ausbildung): در صورتی که حقوق ناخالص قرارداد کارآموزی حد نصاب سفارت را پوشش دهد، مبلغ حساب بلوکه ۰ یورو است."
         },
         {
           "q": "آیا برای تحصیل در دانشگاه‌های دولتی آلمان یا آوسبیلدونگ محدودیت سنی و گپ تحصیلی وجود دارد؟",
@@ -555,17 +555,17 @@ window.SABKE_I18N = {
       ]
     },
     "contact": {
-      "eyebrow": "تماس مستقیم و بررسی تخصصی پرونده",
-      "title": "درخواست مشاوره تخصصی و ارسال مدارک تحصیلی",
-      "subtitle": "اطلاعات خود و فایل PDF رزومه یا مدارک تحصیلی‌تان را ارسال کنید تا وکلای آموزشی ما در برلین ظرف ۲۴ ساعت کاری پرونده شما را بررسی کنند، یا مستقیماً در واتس‌اپ با ما گفتگو کنید.",
+      "eyebrow": "ارتباط مستقیم و ارزیابی اولیه شرایط",
+      "title": "درخواست مشاوره تخصصی و بررسی امن شرایط",
+      "subtitle": "مشخصات، مسیر هدف و خلاصه سوابق تحصیلی و زبانی خود را ثبت کنید تا مشاوران ما در برلین ظرف ۲۴ ساعت کاری با شما تماس بگیرند، یا مستقیماً در واتس‌اپ گفتگو را آغاز کنید.",
       "info_card_title": "ارتباط مستقیم با دفتر برلین و مشاوران ارشد",
-      "info_card_desc": "ترجیح می‌دهید بدون پر کردن فرم، همین حالا با کارشناسان ما صحبت کنید؟ از طریق دکمه زیر مستقیماً در واتس‌اپ پیام دهید.",
-      "wa_card_badge": "پاسخگویی سریع (کمتر از ۱۵ دقیقه)",
+      "info_card_desc": "ترجیح می‌دهید همین حالا با کارشناسان ما صحبت کنید؟ از طریق دکمه زیر مستقیماً در واتس‌اپ پیام دهید.",
+      "wa_card_badge": "پاسخگویی در ساعات کاری",
       "wa_cta_btn": "گفتگوی مستقیم در واتس‌اپ",
       "whatsapp_greeting": "سلام وقت بخیر، از طریق وب‌سایت سبک ژرمن برای دریافت مشاوره تخصصی مهاجرت تحصیلی به آلمان پیام می‌دهم.",
       "office_hours_label": "ساعات پاسخگویی دفاتر برلین، تهران و باکو",
       "office_hours_val": "دوشنبه تا شنبه — ۰۹:۰۰ تا ۲۰:۰۰ (به وقت اروپای مرکزی CET)",
-      "form_title": "فرم درخواست مشاوره و آپلود مدارک (PDF)",
+      "form_title": "فرم سبک و امن درخواست مشاوره اولیه",
       "name_label": "نام و نام خانوادگی *",
       "name_placeholder": "مثال: سارا رضایی",
       "email_label": "آدرس ایمیل *",
@@ -580,29 +580,28 @@ window.SABKE_I18N = {
         "ausbildung": "آوسبیلدونگ با حقوق ماهیانه (Ausbildung)",
         "language": "دوره زبان آلمانی در آلمان (Language Course)"
       },
-      "message_label": "توضیحات و سوالات شما",
-      "message_placeholder": "سن، آخرین مدرک تحصیلی، معدل، سطح زبان و رشته مورد نظر خود را بنویسید...",
-      "pdf_label": "بارگذاری مدارک یا رزومه (فقط PDF — حداکثر ۱۰ مگابایت)",
-      "pdf_drop_title": "برای انتخاب فایل PDF کلیک کنید یا فایل را اینجا بکشید",
-      "pdf_drop_hint": "فرمت مجاز: .pdf (رزومه، ریزنمرات یا مدرک زبان — حداکثر 10MB)",
-      "pdf_remove_btn": "حذف فایل",
-      "pdf_err_type": "خطا: لطفاً فقط فایل با فرمت PDF (.pdf) انتخاب کنید.",
-      "pdf_err_size": "خطا: حجم فایل انتخاب شده بیش از ۱۰ مگابایت است. لطفاً فایل کوچک‌تری انتخاب کنید.",
-      "submit_btn": "ارسال درخواست مشاوره و مدارک",
+      "message_label": "خلاصه معدل، مدرک تحصیلی و سطح زبان *",
+      "message_placeholder": "سن، آخرین مدرک تحصیلی، معدل (GPA)، سطح زبان آلمانی/انگلیسی و رشته مورد نظر خود را بنویسید...",
+      "cloud_link_label": "لینک پوشه ابری رزومه / ریزنمرات (اختیاری — Google Drive / Dropbox)",
+      "cloud_link_placeholder": "https://drive.google.com/... (اختیاری — از ارسال اسکن پاسپورت خودداری کنید)",
+      "gdpr_box_title": "حفاظت از حریم خصوصی و امنیت مدارک (استاندارد GDPR / DSGVO آلمان)",
+      "gdpr_box_text": "به منظور حفظ امنیت اطلاعات هویتی شما، این فرم عمومی هیچ‌گونه آپلود مستقیم فایل یا مدارک حساس را دریافت نمی‌کند. اسکن گذرنامه و مدارک هویتی رسمی صرفاً پس از جلسه مشاوره اولیه و از طریق کانال‌های رمزنگاری‌شده و امن درخواست خواهد شد.",
+      "submit_btn": "ثبت درخواست مشاوره تخصصی",
       "direct_wa_btn": "چت مستقیم در واتس‌اپ",
-      "feedback_success": "✓ درخواست مشاوره شما با موفقیت ثبت شد! کارشناسان دفتر برلین ظرف ۲۴ ساعت کاری با شما تماس خواهند گرفت. همچنین می‌توانید برای تسریع فرآیند، از دکمه واتس‌اپ استفاده کنید.",
+      "feedback_success": "✓ درخواست مشاوره شما با موفقیت ثبت شد! کارشناسان دفتر برلین ظرف ۲۴ ساعت کاری با شما تماس خواهند گرفت.",
       "feedback_error": "لطفاً تمامی فیلدهای الزامی (نام، ایمیل و شماره واتس‌اپ) را به درستی تکمیل نمایید.",
-      "privacy_note": "🔒 اطلاعات و مدارک شما کاملاً محرمانه بوده و مطابق استاندارد حفاظت از داده‌های آلمان (DSGVO / GDPR) بررسی می‌شود."
+      "privacy_note": "🔒 اطلاعات شما کاملاً محرمانه بوده و مطابق استاندارد حفاظت از داده‌های آلمان (DSGVO / GDPR) پردازش می‌شود."
     },
     "footer": {
-      "about": "موسسه بین‌المللی «سبک ژرمن» (Sabke German GmbH i.G.)؛ مشاور تخصصی مهاجرت تحصیلی، دانش‌آموزی و کاری-آموزشی (آوسبیلدونگ) به آلمان با دفاتر هماهنگی در برلین، تهران و باکو.",
+      "about": "موسسه «سبک ژرمن» (Sabke German)؛ مشاور تخصصی مهاجرت تحصیلی، دانش‌آموزی، کالج Studienkolleg و دوره‌های آوسبیلدونگ با دفاتر هماهنگی در برلین، تهران و باکو.",
       "col_links": "دسترسی سریع",
       "col_pathways": "مسیرهای مهاجرت",
       "col_offices": "دفاتر و ارتباط مستقیم",
       "rights": "© ۲۰۲۶ Sabke German (سبک ژرمن). تمامی حقوق محفوظ است.",
       "impressum_btn": "Impressum (مشخصات حقوقی آلمان)",
       "privacy_btn": "Datenschutzerklärung (حریم خصوصی GDPR)",
-      "cookie_settings_btn": "تنظیمات کوکی"
+      "cookie_settings_btn": "تنظیمات کوکی",
+      "transparency_btn": "اعتبار و شفافیت سبک ژرمن"
     },
     "modals": {
       "consult_title": "رزرو وقت مشاوره تخصصی با کارشناسان سبک ژرمن",
@@ -717,8 +716,8 @@ window.SABKE_I18N = {
       "fin_options": [
         {
           "id": "full_blocked",
-          "title": "تمکن مالی کامل حساب بلوکه (€11,904 در سال)",
-          "sub": "آماده افتتاح حساب Fintiba / Expatrio برای ویزای تحصیلی"
+          "title": "آمادگی کامل حساب بلوکه (۱۱,۹۰۴ تا ۱۳,۰۹۲ یورو / سال)",
+          "sub": "امکان افتتاح حساب Sperrkonto (۹۹۲ یورو/ماه دانشگاه یا ۱,۰۹۱ یورو/ماه کالج و زبان)"
         },
         {
           "id": "partial_ausbildung",
@@ -749,7 +748,7 @@ window.SABKE_I18N = {
           "requirements": [
             "مدرک دیپلم ۱۲ ساله با معدل بالای ۱۴",
             "مدرک زبان آلمانی حداقل سطح B1 یا B2 جهت آزمون ورودی (Aufnahmetest)",
-            "تمکن مالی حساب بلوکه به مبلغ ۱۱,۹۰۴ یورو (۹۹۲ یورو در ماه)",
+            "حساب بلوکه (Sperrkonto) به مبلغ ۱,۰۹۱ یورو در ماه (۱۳,۰۹۲ یورو برای ۱۲ ماه / ۶,۵۴۶ یورو برای ۶ ماه) در Fintiba یا Expatrio",
             "پذیرش مشروط دانشگاه/کالج و ثبت‌نام از طریق Uni-Assist"
           ]
         },
@@ -797,39 +796,47 @@ window.SABKE_I18N = {
           "requirements": [
             "ثبت‌نام قطعی در موسسه زبان معتبر در آلمان (حداقل ۱۸ تا ۲۰ ساعت در هفته)",
             "آشنایی مقدماتی A1 (توصیه شده برای مصاحبه سفارت) و انگیزه‌نامه قوی",
-            "حساب بلوکه به ازای ماه‌های حضور (مثلاً ۵,۹۵۲ یورو برای ۶ ماه یا ۱۱,۹۰۴ یورو برای ۱۲ ماه)",
+            "حساب بلوکه متناسب با طول دوره زبان با نرخ رسمی ۱,۰۹۱ یورو/ماه (۶,۵۴۶ یورو برای ۶ ماه یا ۱۳,۰۹۲ یورو برای ۱۲ ماه)",
             "بیمه درمانی معتبر و رزرو خوابگاه دانشجویی"
           ]
         }
       }
     },
     "cost_calc": {
-      "eyebrow": "ماشینحساب تمکن مالی و هزینه‌های تحصیل در آلمان • ۲۰۲۶",
-      "title": "محاسبه دقیق حساب بلوکه (Sperrkonto) و هزینه‌های اولیه",
-      "subtitle": "مسیر تحصیلی و مدت زمان مورد نظر خود (۶ ماهه یا ۱۲ ماهه) را انتخاب کنید تا مبلغ دقیق حساب بلوکه (بر اساس نرخ رسمی ۹۹۲ یورو در ماه = ۱۱,۹۰۴ یورو در سال)، هزینه ویزا، بیمه درمانی و شهریه ترمی دانشگاه محاسبه شود.",
-      "pathway_label": "۱. انتخاب مسیر تحصیلی یا کاری:",
-      "duration_label": "۲. مدت زمان دوره / تمکن مالی:",
-      "months_6": "۶ ماهه (نیم‌سال)",
-      "months_12": "۱۲ ماهه (۱ سال کامل)",
+      "eyebrow": "ماشین‌حساب تمکن مالی و هزینه تحصیل در آلمان • تعرفه رسمی ۲۰۲۶",
+      "updated_badge": "آخرین بروزرسانی: نوامبر ۲۰۲۶ (منبع: وزارت خارجه آلمان / Make it in Germany)",
+      "title": "ماشین‌حساب هوشمند حساب بلوکه (Sperrkonto) و هزینه‌های اولیه",
+      "subtitle": "طبق قوانین رسمی وزارت امور خارجه آلمان (Auswärtiges Amt) و پورتال Make it in Germany، نرخ ماهانه حساب بلوکه برای دانشجویان دارای پذیرش قطعی دانشگاه (Bachelor / Master) ماهانه ۹۹۲ یورو (۱۱,۹۰۴ یورو در سال) و برای متقاضیان کالج (Studienkolleg)، ویزای زبان و جستجوی تحصیل (Studienbewerber) ماهانه ۱,۰۹۱ یورو (۱۳,۰۹۲ یورو در سال) است.",
+      "pathway_label": "۱. انتخاب مسیر و نوع ویزای تحصیلی:",
+      "duration_label": "۲. مدت زمان پوشش مالی:",
+      "months_6": "۶ ماهه (یک ترم)",
+      "months_12": "۱۲ ماهه (یک سال کامل)",
       "pathways": {
-        "Studienkolleg": "کالج (Studienkolleg)",
-        "Bachelor": "کارشناسی (Bachelor)",
-        "Master": "کارشناسی ارشد (Master)",
-        "Ausbildung": "آوسبیلدونگ (Ausbildung)"
+        "Master": "کارشناسی ارشد با پذیرش (۹۹۲ یورو/ماه)",
+        "Bachelor": "کارشناسی با پذیرش (۹۹۲ یورو/ماه)",
+        "Studienkolleg": "کالج / ویزای زبان / متقاضی تحصیل (۱,۰۹۱ یورو/ماه)",
+        "Ausbildung": "آوسبیلدونگ با حقوق (۰ یورو حساب بلوکه)"
       },
-      "sperrkonto_label": "مبلغ حساب بلوکه (Sperrkonto — ۹۹۲ یورو در ماه)",
-      "sperrkonto_sub": "مبلغ قابل برداشت ماهیانه در آلمان جهت هزینه‌های زندگی",
-      "sperrkonto_ausbildung_note": "۰ یورو (معاف با قرارداد رسمی آوسبیلدونگ — دریافت حقوق ماهیانه ۱,۰۵۰ تا ۱,۴۰۰ یورو)",
+      "sperrkonto_label": "مبلغ حساب بلوکه (Sperrkonto — نرخ رسمی دانشجویان دارای پذیرش: ۹۹۲ یورو در ماه)",
+      "sperrkonto_label_admitted": "مبلغ حساب بلوکه (Sperrkonto — دانشجوی دارای پذیرش دانشگاه: ۹۹۲ یورو در ماه)",
+      "sperrkonto_label_applicant": "مبلغ حساب بلوکه (Sperrkonto — متقاضی کالج / زبان / Studienbewerber: ۱,۰۹۱ یورو در ماه)",
+      "sperrkonto_label_ausbildung": "مبلغ حساب بلوکه (Sperrkonto — مسیر آوسبیلدونگ با حقوق)",
+      "sperrkonto_sub": "در حساب شخصی شما (Fintiba / Expatrio) مسدود شده و ماهانه ۹۹۲ یورو به خودتان بازگردانده می‌شود",
+      "sperrkonto_sub_admitted": "نرخ رسمی دانشجوی پذیرفته‌شده (Bachelor / Master با Zulassung): ۹۹۲ یورو/ماه (۵,۹۵۲ یورو ۶ ماهه / ۱۱,۹۰۴ یورو ۱۲ ماهه)",
+      "sperrkonto_sub_applicant": "نرخ رسمی کالج Studienkolleg، ویزای زبان و Studienbewerber (+۱۰٪ قانون سفارت): ۱,۰۹۱ یورو/ماه (۶,۵۴۶ یورو ۶ ماهه / ۱۳,۰۹۲ یورو ۱۲ ماهه)",
+      "sperrkonto_ausbildung_note": "۰ یورو (در آوسبیلدونگ در صورت کافی بودن حقوق ماهانه قرارداد طبق حد نصاب سفارت، نیازی به حساب بلوکه نیست)",
       "visa_fee_label": "هزینه بررسی ویزای ملی آلمان (سفارت)",
-      "visa_fee_sub": "نرخ مصوب سفارت آلمان برای ویزای تحصیلی و کارآموزی (نوع D)",
+      "visa_fee_sub": "تعرفه رسمی یک‌بار پرداخت سفارت آلمان برای ویزای تایپ D (۷۵ یورو)",
       "insurance_label": "بیمه درمانی دانشجویی آلمان (Krankenversicherung)",
-      "insurance_sub": "میانگین ماهانه ~۱۳۰ یورو (TK / AOK / DAK)؛ در آوسبیلدونگ کسر از حقوق",
-      "semester_label": "مشارکت ترمی دانشگاه دولتی (Semesterbeitrag)",
-      "semester_sub": "شامل بلیط حمل‌ونقل سراسری آلمان (Deutschlandticket) ~۳۰۰ یورو در ترم",
-      "total_label": "مجموع برآورد بودجه اولیه مورد نیاز (یورو)",
-      "total_note_study": "توجه: مبلغ حساب بلوکه (Sperrkonto) هزینه مصرفی به موسسه نیست، بلکه در حساب شخصی شما در آلمان بلوکه شده و ماهانه ۹۹۲ یورو به حساب بانکی شما واریز می‌گردد.",
-      "total_note_ausbildung": "در مسیر آوسبیلدونگ، به دلیل دریافت حقوق ماهیانه (۱,۰۵۰ تا ۱,۴۰۰ یورو ناخالص)، نیازی به سپرده‌گذاری ۱۱,۹۰۴ یورو در حساب بلوکه ندارید.",
-      "cta_btn": "مشاوره افتتاح حساب بلوکه (Fintiba / Expatrio)"
+      "insurance_sub": "حدود ۱۳۰ یورو در ماه (در آوسبیلدونگ مستقیماً از حقوق ماهانه کسر می‌گردد)",
+      "semester_label": "ورودی و هزینه خدمات ترم دانشگاه (Semesterbeitrag)",
+      "semester_sub": "حدود ۳۰۰ یورو در هر ترم (شامل بلیط حمل‌ونقل عمومی؛ شهریه دانشگاه دولتی ۰ یورو است)",
+      "total_label": "برآورد کل نقدینگی اولیه مورد نیاز (یورو)",
+      "total_note_study": "نکته مهم: مبلغ حساب بلوکه (۹۹۲ یورو/ماه برای دانشجویان دارای پذیرش دانشگاه یا ۱,۰۹۱ یورو/ماه برای متقاضیان کالج و زبان) هزینه پرداختی به جایی نیست؛ بلکه سرمایه شخصی شماست که پس از ورود به آلمان ماهانه برای هزینه زندگی به حساب جاری شما واریز می‌شود.",
+      "total_note_applicant": "نکته مهم: طبق دستورالعمل وزارت خارجه آلمان، متقاضیان کالج (Studienkolleg)، ویزای دوره زبان و متقاضیان بدون پذیرش نهایی (Studienbewerber) ملزم به تامین ۱۰٪ بیشتر از پایه BAföG یعنی ماهانه ۱,۰۹۱ یورو (۶,۵۴۶ یورو برای ۶ ماه یا ۱۳,۰۹۲ یورو برای ۱۲ ماه) در حساب بلوکه خود هستند.",
+      "total_note_ausbildung": "در مسیر آوسبیلدونگ (Duale Ausbildung)، به دلیل دریافت حقوق ماهانه ۱,۰۵۰ تا ۱,۴۰۰ یورو از ماه اول، در صورت پوشش حد نصاب سفارت، نیازی به حساب بلوکه نیست.",
+      "source_citation": "منبع رسمی: وزارت امور خارجه آلمان (Auswärtiges Amt) و پورتال رسمی دولت فدرال (Make it in Germany) — پایه BAföG سال ۲۰۲۶: ۹۹۲ یورو/ماه برای دانشجویان دارای پذیرش دانشگاه و ۱,۰۹۱ یورو/ماه برای متقاضیان کالج، زبان و Studienbewerber.",
+      "cta_btn": "دریافت مشاوره افتتاح حساب بلوکه (Fintiba / Expatrio)"
     },
     "checklist_lead": {
       "eyebrow": "راهنمای رایگان سفارت آلمان • چک‌لیست ۲۰۲۶",
@@ -859,8 +866,8 @@ window.SABKE_I18N = {
           "detail": "پذیرش قطعی یا مشروط دانشگاه/Studienkolleg و یا قرارداد امضاشده Ausbildungsvertrag به همراه تاییدیه ZAV."
         },
         {
-          "title": "۴. گواهی تمکن مالی رسمی (Sperrkonto — ۱۱,۹۰۴ یورو)",
-          "detail": "تاییدیه مسدودسازی حساب بلوکه Fintiba یا Expatrio به مبلغ ۹۹۲ یورو در ماه (یا قرارداد با حقوق کافی در آوسبیلدونگ)."
+          "title": "۴. گواهی تمکن مالی رسمی (Sperrkonto — ۹۹۲ یا ۱,۰۹۱ یورو در ماه)",
+          "detail": "تاییدیه حساب بلوکه Fintiba/Expatrio: ماهانه ۹۹۲ یورو (۱۱,۹۰۴ یورو/سال) برای دانشجویان دارای پذیرش دانشگاه؛ یا ماهانه ۱,۰۹۱ یورو (۱۳,۰۹۲ یورو/سال) برای کالج و زبان؛ یا قرارداد آوسبیلدونگ با حقوق کافی."
         },
         {
           "title": "۵. ترجمه رسمی مدارک تحصیلی و ریزنمرات (با تاییدیه دادگستری و خارجه / آپوستیل)",
@@ -883,6 +890,67 @@ window.SABKE_I18N = {
           "detail": "چاپ ایمیل تاییدیه نوبت Visametric / TLScontact و آماده‌سازی دو سری کپی کامل در قطع A4 بدون منگنه."
         }
       ]
+    },
+    "transparency": {
+      "meta_title": "اعتبار و شفافیت سبک ژرمن | Sabke German — استانداردهای حقوقی و منابع رسمی آلمان",
+      "meta_desc": "منشور شفافیت، استانداردهای بررسی پرونده، گردش کار قراردادهای رسمی و منابع معتبر دولتی آلمان (DAAD, Anabin, Uni-Assist, Make it in Germany) در سبک ژرمن.",
+      "eyebrow": "منشور اخلاقی، حقوقی و شفافیت • SABKE GERMAN",
+      "title": "اعتبار و شفافیت سبک ژرمن (Verifiable Standards & Transparency)",
+      "subtitle": "ما در «سبک ژرمن» (Sabke German) معتقدیم مهاجرت تحصیلی و حرفه‌ای به آلمان نیازمند اطلاعات دقیق، قراردادهای شفاف و استناد به قوانین رسمی دولت فدرال آلمان است — نه وعده‌های غیرواقعی و آمارهای تبلیغاتی.",
+      "cards": [
+        {
+          "title": "۱. تفکیک شفاف تعهدات مشاوره از تصمیمات حاکمیتی",
+          "body": "سبک ژرمن متعهد به ارائه دقیق‌ترین خدمات آماده‌سازی پرونده، نگارش استاندارد Lebenslauf و انگیزه‌نامه، ثبت بی‌نقص اپلیکیشن‌ها و آماده‌سازی مصاحبه است. با این حال، به صراحت اعلام می‌کنیم که تصمیم نهایی برای صدور پذیرش تحصیلی (Zulassung) منحصراً بر عهده کمیسیون پذیرش دانشگاه‌ها و کالج‌های آلمان، و تصمیم نهایی صدور ویزا منحصراً در اختیار سفارت و اداره مهاجرت آلمان (Ausländerbehörde) است. هیچ موسسه‌ای قانوناً اجازه «تضمین صدور ویزا» را ندارد."
+        },
+        {
+          "title": "۲. گردش کار قرارداد شفاف و پرداخت مرحله‌ای",
+          "body": "تمامی خدمات ما در قالب قرارداد کتبی شفاف با شرح دقیق تعهدات، زمان‌بندی واقع‌بینانه و پرداخت مرحله‌ای (Milestone-based) ارائه می‌شود. هزینه‌های دولتی و شخص ثالث (مانند تعرفه ۷۵ یورویی سفارت، کارمزد Uni-Assist، یا سپرده حساب بلوکه Fintiba/Expatrio که مستقیماً به نام خود متقاضی افتتاح می‌شود) کاملاً شفاف و جدا از حق‌الزحمه مشاوره هستند."
+        },
+        {
+          "title": "۳. امنیت مدارک و رعایت کامل قوانین GDPR / DSGVO",
+          "body": "برخلاف وب‌سایت‌هایی که اسکن پاسپورت و مدارک هویتی را در فرم‌های عمومی دریافت می‌کنند، سبک ژرمن اصل حداقل‌سازی داده‌ها (Data Minimization) طبق ماده ۵ قانون DSGVO را اجرا می‌کند. در مرحله اول تنها خلاصه وضعیت علمی بررسی شده و تبادل مدارک رسمی صرفاً پس از عقد قرارداد از طریق کانال‌های رمزنگاری‌شده انجام می‌شود."
+        },
+        {
+          "title": "۴. بروزرسانی مستمر ارقام تمکن مالی (نوامبر ۲۰۲۶)",
+          "body": "تمامی ارقام مالی در ماشین‌حساب سایت مستقیماً بر اساس آخرین بخشنامه‌های وزارت خارجه آلمان (Auswärtiges Amt) بروزرسانی می‌شوند: ماهانه ۹۹۲ یورو (۱۱,۹۰۴ یورو در سال) برای دانشجویان دارای پذیرش دانشگاه، و ماهانه ۱,۰۹۱ یورو (۱۳,۰۹۲ یورو در سال) برای متقاضیان کالج Studienkolleg، ویزای زبان و Studienbewerber."
+        }
+      ],
+      "sources_title": "منابع رسمی و مرجع دولت فدرال و دانشگاه‌های آلمان",
+      "sources_subtitle": "کارشناسان ما تمامی ارزیابی‌های علمی، معادل‌سازی مدارک و الزامات ویزا را مستقیماً از پایگاه‌های رسمی زیر استخراج و راستی‌آزمایی می‌کنند:",
+      "sources": [
+        {
+          "name": "DAAD (سرویس تبادلات آکادمیک آلمان)",
+          "desc": "مرجع رسمی بانک اطلاعات رشته‌های تحصیلی، بورسیه‌ها و شرایط ورود به دانشگاه‌های آلمان",
+          "url": "https://www.daad.de"
+        },
+        {
+          "name": "Anabin (پایگاه ارزشیابی مدارک خارجی — KMK)",
+          "desc": "سامانه رسمی بررسی اعتبار دانشگاه‌ها (رتبه H+) و معادل‌سازی مدارک تحصیلی در آلمان",
+          "url": "https://anabin.kmk.org"
+        },
+        {
+          "name": "Uni-Assist e.V.",
+          "desc": "نهاد رسمی بررسی اولیه مدارک بین‌المللی (VPD) برای بیش از ۱۷۰ دانشگاه دولتی آلمان",
+          "url": "https://www.uni-assist.de"
+        },
+        {
+          "name": "Hochschulkompass (قطب‌نمای آموزش عالی HRK)",
+          "desc": "فهرست جامع تمامی دانشگاه‌های دولتی و مورد تایید کنفرانس روسای دانشگاه‌های آلمان",
+          "url": "https://www.hochschulkompass.de"
+        },
+        {
+          "name": "Make it in Germany (پورتال رسمی دولت فدرال آلمان)",
+          "desc": "مرجع رسمی قوانین مهاجرت، ویزای تحصیلی، آوسبیلدونگ و نرخ‌های حساب بلوکه (Sperrkonto)",
+          "url": "https://www.make-it-in-germany.com"
+        },
+        {
+          "name": "Auswärtiges Amt (وزارت امور خارجه آلمان)",
+          "desc": "مرجع رسمی دستورالعمل‌های کنسولی، فرم‌های VIDEX و مقررات ویزای ملی تایپ D",
+          "url": "https://www.auswaertiges-amt.de"
+        }
+      ],
+      "cta_home": "بازگشت به صفحه اصلی",
+      "cta_contact": "رزرو مشاوره اولیه"
     }
   },
   "de": {
@@ -905,7 +973,7 @@ window.SABKE_I18N = {
       "pricing": "Pakete",
       "stories": "Erfolgsgeschichten",
       "faq": "FAQ",
-      "contact": "Kontakt & Upload",
+      "contact": "Kontakt & Beratung",
       "cta_book": "Beratung buchen"
     },
     "hero": {
@@ -915,28 +983,28 @@ window.SABKE_I18N = {
       "cta_primary": "Kostenloser Eignungscheck",
       "cta_secondary": "Beratungstermin buchen",
       "h1": "Beratung in 4 Sprachen (FA, DE, EN, AZ)",
-      "h2": "Geprüfte Zulassungen & Ausbildungsverträge",
+      "h2": "Transparente Vertragsprozesse & persönliche Dossierprüfung",
       "h3": "Persönliche Vor-Ort-Betreuung durch unser Berliner Team",
-      "card_top_title": "Garantierte Bewerbung für Winter- & Sommersemester",
-      "card_top_sub": "Individuelle Strategie nach deutschem Hochschulrecht",
-      "card_bottom_title": "Erfolgreiche Zulassungen 2026",
+      "card_top_title": "Bewerbung für Winter- & Sommersemester",
+      "card_top_sub": "Strukturierte Bewerbungsstrategie nach deutschen Standards",
+      "card_bottom_title": "Hochschul- & Ausbildungswege 2026",
       "card_bottom_sub": "TU Berlin • LMU München • RWTH Aachen • Charité",
-      "card_bottom_badge": "98,4 % Visumerfolg"
+      "card_bottom_badge": "Offizielle Richtlinien"
     },
     "trust": {
-      "s1_num": "+1.240",
-      "s1_label": "Erfolgreiche Studien- & Ausbildungsvisa",
-      "s2_num": "98 %",
-      "s2_label": "Zulassungsquote an Hochschulen & Kollegs",
-      "s3_num": "+165",
-      "s3_label": "Partnerhochschulen, Internate & Ausbildungsbetriebe",
-      "s4_num": "24/7",
-      "s4_label": "Persönlicher Support in Berlin & München"
+      "s1_num": "4 Sprachen",
+      "s1_label": "Beratung auf DE • FA • EN • AZ",
+      "s2_num": "100 % Klar",
+      "s2_label": "Transparente Verträge & Meilenstein-Raten",
+      "s3_num": "Anabin / DAAD",
+      "s3_label": "Prüfung nach offiziellen deutschen Quellen",
+      "s4_num": "Berlin",
+      "s4_label": "Vor-Ort-Begleitung nach Ihrer Einreise"
     },
     "pathways": {
       "eyebrow": "Bildungswege nach Deutschland",
-      "title": "Fünf maßgeschneiderte Wege in das deutsche Bildungssystem",
-      "subtitle": "Abgestimmt auf Ihr Alter, Ihren Bildungsabschluss, Ihre Sprachkenntnisse und Ihr Budget entwickeln wir den optimalen Weg nach Deutschland.",
+      "title": "Fünf strukturierte Wege in das deutsche Bildungs- und Ausbildungssystem",
+      "subtitle": "Abgestimmt auf Ihr Alter, Ihren Abschluss, Ihr Sprachniveau und Ihr Budget entwickeln wir Ihre Bewerbungsstrategie. (Die finale Zulassungs- und Visumentscheidung liegt ausschließlich bei den deutschen Hochschulen und Auslandsvertretungen.)",
       "cta_evaluate": "Chancen für diesen Weg prüfen",
       "cta_consult": "Fachberatung anfordern",
       "tabs": [
@@ -1006,7 +1074,7 @@ window.SABKE_I18N = {
           "m3_label": "Kosten (Staatlich)",
           "m3_val": "Gebührenfrei (nur Semesterbeitrag)",
           "m4_label": "Abschluss",
-          "m4_val": "Hochschulzugangsberechtigung (FSP)",
+          "m4_val": "Hochschulzugang nach bestandener Feststellungsprüfung (FSP)",
           "image": "/assets/images/hero-campus.jpg"
         },
         {
@@ -1275,14 +1343,14 @@ window.SABKE_I18N = {
     },
     "pricing": {
       "eyebrow": "Transparente Leistungspakete",
-      "title": "Klare Konditionen mit vertraglicher Leistungsgarantie",
-      "subtitle": "Wählen Sie den Betreuungsumfang, der perfekt zu Ihrem Vorhaben passt.",
+      "title": "Klare Konditionen mit transparentem Beratungsvertrag",
+      "subtitle": "Verbindliche Prozessbegleitung in klaren Meilensteinen. Finale Zulassungs- und Visumentscheidungen obliegen den Hochschulen und Botschaften.",
       "popular_badge": "Meistgewähltes Paket",
       "cta_select": "Paket wählen & anfragen",
       "tiers": [
         {
           "name": "Starter (Nur Zulassung)",
-          "tagline": "Ideal für Bewerber, die ausschließlich eine garantierte Hochschul- oder Kollegzulassung benötigen.",
+          "tagline": "Ideal für Bewerber, die eine professionelle Bewerbungsabwicklung für deutsche Hochschulen oder Studienkollegs wünschen.",
           "price": "€950",
           "period": "Zahlung in 2 Raten",
           "popular": false,
@@ -1291,7 +1359,7 @@ window.SABKE_I18N = {
             "Erstellung von Lebenslauf & individuellem Motivationsschreiben",
             "Komplette Bewerbungsabwicklung über Uni-Assist",
             "Direkte Kommunikation mit den Akademischen Auslandsämtern",
-            "Erhalt des offiziellen Zulassungsbescheids"
+            "Begleitung bis zur offiziellen Rückmeldung der Hochschule (Zulassungsbescheid)"
           ]
         },
         {
@@ -1400,7 +1468,7 @@ window.SABKE_I18N = {
       "items": [
         {
           "q": "Wie hoch ist das Sperrkonto für 2026 und gilt es auch für die Ausbildung?",
-          "a": "Der gesetzliche Regelbedarf für Studierende und Studienkollegiaten beträgt aktuell 11.904 € pro Jahr (992 € pro Monat) auf einem Sperrkonto bei Fintiba, Expatrio oder Coracle. Bei einer dualen Ausbildung entfällt das Sperrkonto in der Regel komplett, sofern Ihre vertragliche Bruttovergütung mindestens ca. 950–1.000 € monatlich beträgt."
+          "a": "Gemäß den aktuellen Vorgaben des Auswärtigen Amts und Make it in Germany wird zwischen zwei offiziellen Sperrkonto-Sätzen unterschieden: 1) Zugelassene Hochschulstudierende (Bachelor / Master mit Zulassungsbescheid): 992 €/Monat (5.952 € für 6 Monate / 11.904 € für 12 Monate). 2) Studienbewerber, Studienkolleg und Intensivsprachkurse: 1.091 €/Monat (6.546 € für 6 Monate / 13.092 € für 12 Monate). 3) Duale Ausbildung: 0 € Sperrkonto, sofern die monatliche Ausbildungsvergütung den geforderten Mindestbetrag der Botschaft erreicht."
         },
         {
           "q": "Gibt es eine Altersgrenze oder Probleme bei einer Studienlücke (Gap Year)?",
@@ -1425,17 +1493,17 @@ window.SABKE_I18N = {
       ]
     },
     "contact": {
-      "eyebrow": "Direktkontakt & Dokumentenprüfung",
-      "title": "Beratungsanfrage & PDF-Dokumenten-Upload",
-      "subtitle": "Senden Sie uns Ihre Eckdaten sowie Ihren Lebenslauf oder Ihre Zeugnisse als PDF-Datei für eine detaillierte Prüfung innerhalb von 24 Stunden — oder starten Sie direkt den WhatsApp-Chat.",
+      "eyebrow": "Direktkontakt & Ersteinschätzung",
+      "title": "Beratungsanfrage & Datenschutzkonforme Profilprüfung",
+      "subtitle": "Senden Sie uns Ihre Eckdaten, Ihren Zielweg sowie eine kurze Zusammenfassung Ihres Notenschnitts und Sprachniveaus für eine Rückmeldung innerhalb von 24 Stunden — oder starten Sie direkt den WhatsApp-Chat.",
       "info_card_title": "Direkter Draht zu unserem Berliner Beratungsteam",
-      "info_card_desc": "Möchten Sie lieber sofort mit einem Berater sprechen? Klicken Sie unten für unseren direkten WhatsApp-Beratungskanal.",
-      "wa_card_badge": "Schnelle Antwortzeit (< 15 Min.)",
+      "info_card_desc": "Möchten Sie direkt mit einem Berater sprechen? Nutzen Sie unseren offiziellen WhatsApp-Beratungskanal.",
+      "wa_card_badge": "Direktberatung zu Geschäftszeiten",
       "wa_cta_btn": "Direkt per WhatsApp chatten",
       "whatsapp_greeting": "Hallo Sabke German Team, ich interessiere mich für eine persönliche Beratung zum Thema Studium / Ausbildung in Deutschland.",
       "office_hours_label": "Sprechzeiten (Berlin, Teheran & Baku)",
       "office_hours_val": "Mo. – Sa. 09:00 – 20:00 Uhr (MEZ / CET)",
-      "form_title": "Beratungsanfrage & Dokumenten-Upload (PDF)",
+      "form_title": "Datensparsames Erstberatungsformular",
       "name_label": "Vollständiger Name *",
       "name_placeholder": "z. B. Sara Rezaei",
       "email_label": "E-Mail-Adresse *",
@@ -1450,29 +1518,28 @@ window.SABKE_I18N = {
         "ausbildung": "Duale Ausbildung (Ausbildung)",
         "language": "Deutsch-Intensivkurs (Language Course)"
       },
-      "message_label": "Ihre Nachricht / Fragen",
-      "message_placeholder": "Bitte beschreiben Sie kurz Ihr Alter, Ihren Abschluss, Ihren Notendurchschnitt und Ihr Sprachniveau...",
-      "pdf_label": "PDF-Dokument hochladen (Lebenslauf / Zeugnisse — max. 10 MB)",
-      "pdf_drop_title": "Klicken Sie hier oder ziehen Sie Ihre PDF-Datei in dieses Feld",
-      "pdf_drop_hint": "Erlaubtes Format: .pdf (Lebenslauf, Notenspiegel oder Sprachzertifikat — max. 10 MB)",
-      "pdf_remove_btn": "Entfernen",
-      "pdf_err_type": "Fehler: Bitte wählen Sie ausschließlich eine PDF-Datei (.pdf) aus.",
-      "pdf_err_size": "Fehler: Die Datei überschreitet das Limit von 10 MB. Bitte wählen Sie eine kleinere PDF-Datei.",
-      "submit_btn": "Beratungsanfrage & PDF absenden",
+      "message_label": "Zusammenfassung: Abschluss, Notenschnitt (GPA) & Sprachniveau *",
+      "message_placeholder": "Bitte beschreiben Sie kurz Ihr Alter, Ihren höchsten Abschluss, Ihren Notendurchschnitt und Ihr Sprachniveau (Deutsch/Englisch)...",
+      "cloud_link_label": "Optionaler Cloud-Ordner-Link (Google Drive / Dropbox für Lebenslauf)",
+      "cloud_link_placeholder": "https://drive.google.com/... (Optional — bitte noch keine Reisepass-Scans senden)",
+      "gdpr_box_title": "DSGVO-Datenschutzhinweis (Keine öffentlichen Ausweis-Uploads)",
+      "gdpr_box_text": "Zum Schutz Ihrer persönlichen Daten verzichtet dieses Formular auf den direkten Upload sensibler PDF-Dokumente. Ausweiskopien, Reisepässe und amtliche Zeugnisse werden erst nach der Erstberatung über verschlüsselte Kanäle angefordert.",
+      "submit_btn": "Beratungsanfrage absenden",
       "direct_wa_btn": "Direkt via WhatsApp",
-      "feedback_success": "✓ Ihre Beratungsanfrage wurde erfolgreich übermittelt! Unser Berliner Team meldet sich innerhalb von 24 Stunden bei Ihnen. Für eine sofortige Antwort können Sie uns auch direkt auf WhatsApp schreiben.",
+      "feedback_success": "✓ Ihre Beratungsanfrage wurde erfolgreich übermittelt! Unser Berliner Team meldet sich innerhalb von 24 Werktagstunden bei Ihnen.",
       "feedback_error": "Bitte füllen Sie alle Pflichtfelder (Name, E-Mail und WhatsApp-Nummer) korrekt aus.",
-      "privacy_note": "🔒 Ihre Daten und Dokumente werden streng vertraulich gemäß deutscher DSGVO (GDPR) verarbeitet."
+      "privacy_note": "🔒 Ihre Angaben werden streng vertraulich gemäß DSGVO (Art. 6 Abs. 1 lit. b DSGVO) verarbeitet."
     },
     "footer": {
-      "about": "Sabke German Bildungs- & Migrationsberatung — Ihr verlässlicher Partner für Studium, Internate, Studienkolleg und duale Ausbildung in Deutschland mit Büros in Berlin, Teheran und Baku.",
+      "about": "Sabke German Bildungs- & Migrationsberatung — Ihr Partner für Studium, Internate, Studienkolleg und duale Ausbildung in Deutschland mit Standorten in Berlin, Teheran und Baku.",
       "col_links": "Navigation",
       "col_pathways": "Bildungswege",
       "col_offices": "Standorte & Kontakt",
       "rights": "© 2026 Sabke German. Alle Rechte vorbehalten.",
       "impressum_btn": "Impressum (§ 5 DDG)",
       "privacy_btn": "Datenschutzerklärung (DSGVO)",
-      "cookie_settings_btn": "Cookie-Einstellungen"
+      "cookie_settings_btn": "Cookie-Einstellungen",
+      "transparency_btn": "Transparenz & Standards"
     },
     "modals": {
       "consult_title": "Persönliches Beratungsgespräch vereinbaren",
@@ -1587,8 +1654,8 @@ window.SABKE_I18N = {
       "fin_options": [
         {
           "id": "full_blocked",
-          "title": "Volles Sperrkonto bereit (11.904 € / Jahr)",
-          "sub": "Offizieller Finanzierungsnachweis (992 €/Monat) vorhanden"
+          "title": "Sperrkonto-Kapital bereit (11.904 € bzw. 13.092 € / Jahr)",
+          "sub": "Bereit für Fintiba / Expatrio Sperrkonto (992 €/Monat Studium oder 1.091 €/Monat Studienkolleg/Sprachvisum)"
         },
         {
           "id": "partial_ausbildung",
@@ -1619,7 +1686,7 @@ window.SABKE_I18N = {
           "requirements": [
             "Anerkannter Schulabschluss mit gutem Notendurchschnitt",
             "Deutschzertifikat mindestens Niveau B1/B2 für den Aufnahmetest",
-            "Sperrkonto über 11.904 € (992 € pro Monat) bei Fintiba oder Expatrio",
+            "Sperrkonto über 1.091 €/Monat (13.092 € für 12 Monate / 6.546 € für 6 Monate) bei Fintiba oder Expatrio",
             "Bedingte Zulassung & fristgerechte Bewerbung über uni-assist"
           ]
         },
@@ -1667,38 +1734,46 @@ window.SABKE_I18N = {
           "requirements": [
             "Anmeldebestätigung einer anerkannten Sprachschule (mind. 18 Std./Woche)",
             "Erste Grundkenntnisse (A1 empfohlen) & schlüssiges Bildungsziel",
-            "Sperrkonto entsprechend der Kursdauer (5.952 € für 6 Monate / 11.904 € für 12 Monate)",
+            "Sperrkonto entsprechend der Kursdauer zum Satz von 1.091 €/Monat (6.546 € für 6 Monate / 13.092 € für 12 Monate)",
             "Krankenversicherung & Unterkunftsnachweis in Deutschland"
           ]
         }
       }
     },
     "cost_calc": {
-      "eyebrow": "SPERRKONTO- & STUDIENKOSTENRECHNER • TARIF 2026",
+      "eyebrow": "SPERRKONTO- & STUDIENKOSTENRECHNER • OFFIZIELLE SÄTZE 2026",
+      "updated_badge": "Zuletzt aktualisiert: November 2026 (Quelle: Auswärtiges Amt / Make it in Germany)",
       "title": "Interaktiver Finanzierungs- & Sperrkonto-Rechner",
-      "subtitle": "Wählen Sie Ihren Zielweg (Studienkolleg, Bachelor, Master oder Ausbildung) und den Zeitraum (6 oder 12 Monate), um den offiziellen Sperrkonto-Betrag (992 €/Monat = 11.904 €/Jahr) sowie Visum-, Krankenversicherungs- und Semesterbeiträge zu berechnen.",
-      "pathway_label": "1. Bildungsweg auswählen:",
+      "subtitle": "Gemäß den Vorgaben des Auswärtigen Amts und Make it in Germany gilt für zugelassene Studierende (Bachelor / Master mit Zulassung) ein Sperrkonto-Satz von 992 €/Monat (11.904 €/Jahr) und für Studienbewerber, Studienkolleg sowie Sprachkursvisa (+10 %-Regel) ein Satz von 1.091 €/Monat (13.092 €/Jahr).",
+      "pathway_label": "1. Bildungsweg & Visumkategorie auswählen:",
       "duration_label": "2. Zeitraum der Finanzierung:",
       "months_6": "6 Monate (1 Semester)",
       "months_12": "12 Monate (1 volles Jahr)",
       "pathways": {
-        "Studienkolleg": "Studienkolleg",
-        "Bachelor": "Bachelor",
-        "Master": "Master",
-        "Ausbildung": "Duale Ausbildung"
+        "Master": "Master mit Zulassung (992 €/Monat)",
+        "Bachelor": "Bachelor mit Zulassung (992 €/Monat)",
+        "Studienkolleg": "Studienkolleg / Sprachvisum / Studienbewerber (1.091 €/Monat)",
+        "Ausbildung": "Duale Ausbildung mit Gehalt (0 € Sperrkonto)"
       },
-      "sperrkonto_label": "Sperrkonto-Betrag (Offizieller Satz: 992 € / Monat)",
-      "sperrkonto_sub": "Wird in monatlichen Raten à 992 € auf Ihr deutsches Girokonto ausgezahlt",
-      "sperrkonto_ausbildung_note": "0 € (Kein Sperrkonto nötig bei Ausbildungsvertrag mit 1.050 €–1.400 €/Monat Vergütung)",
+      "sperrkonto_label": "Sperrkonto-Betrag (Offizieller Satz für zugelassene Studierende: 992 € / Monat)",
+      "sperrkonto_label_admitted": "Sperrkonto-Betrag (Zugelassene Studierende Bachelor/Master: 992 € / Monat)",
+      "sperrkonto_label_applicant": "Sperrkonto-Betrag (Studienbewerber / Studienkolleg / Sprachvisum: 1.091 € / Monat)",
+      "sperrkonto_label_ausbildung": "Sperrkonto-Betrag (Vergütete Duale Ausbildung)",
+      "sperrkonto_sub": "Wird in monatlichen Raten auf Ihr deutsches Girokonto ausgezahlt",
+      "sperrkonto_sub_admitted": "Offizieller Satz mit Hochschulzulassung (Zulassung): 992 €/Monat (5.952 € für 6 Monate / 11.904 € für 12 Monate)",
+      "sperrkonto_sub_applicant": "Offizieller Satz für Studienbewerber, Studienkolleg & Sprachkursvisum (+10 % BAföG-Satz): 1.091 €/Monat (6.546 € für 6 Monate / 13.092 € für 12 Monate)",
+      "sperrkonto_ausbildung_note": "0 € (Kein Sperrkonto erforderlich, sofern die monatliche Ausbildungsvergütung den Richtwert der Botschaft deckt)",
       "visa_fee_label": "Nationale Visumgebühr (Deutsche Botschaft)",
       "visa_fee_sub": "Einmalige offizielle Gebühr für das nationale D-Visum (75 €)",
       "insurance_label": "Studentische Krankenversicherung in Deutschland",
-      "insurance_sub": "Ca. 130 €/Monat (gesetzliche Kasse); bei Ausbildung direkt über Gehaltsabrechnung",
+      "insurance_sub": "Ca. 130 €/Monat (gesetzliche Kasse); bei Ausbildung direkt über die Gehaltsabrechnung",
       "semester_label": "Semesterbeitrag staatlicher Hochschulen",
-      "semester_sub": "Ca. 300 € pro Semester (inkl. Semesterticket / Deutschlandticket)",
+      "semester_sub": "Ca. 300 € pro Semester (inkl. Semesterticket / Deutschlandticket; 0 € Studiengebühren)",
       "total_label": "Geschätztes Gesamtbudget vor Abreise (in EUR)",
-      "total_note_study": "Hinweis: Der Sperrkonto-Betrag bleibt Ihr persönliches Guthaben und dient zur Deckung Ihrer Lebenshaltungskosten in Deutschland (992 € monatliche Auszahlung).",
-      "total_note_ausbildung": "In der dualen Ausbildung erhalten Sie ab dem ersten Monat eine Vergütung von ca. 1.050 € bis 1.400 € brutto – ein Sperrkonto entfällt in der Regel.",
+      "total_note_study": "Hinweis: Der Sperrkonto-Betrag (992 €/Monat mit Hochschulzulassung) bleibt Ihr persönliches Guthaben und wird Ihnen in Deutschland monatlich zur Deckung Ihrer Lebenshaltungskosten ausgezahlt.",
+      "total_note_applicant": "Hinweis: Für Studienbewerber, Studienkollegiaten und Sprachkursteilnehmer schreiben die deutschen Auslandsvertretungen 1.091 €/Monat (6.546 € für 6 Monate bzw. 13.092 € für 12 Monate) auf dem Sperrkonto vor.",
+      "total_note_ausbildung": "In der dualen Ausbildung erhalten Sie ab dem ersten Monat eine Ausbildungsvergütung (ca. 1.050 €–1.400 € brutto) – ein Sperrkonto ist nicht erforderlich, wenn die Vergütung den Botschaftsschwellenwert erreicht.",
+      "source_citation": "Offizielle Rechtsgrundlage: Auswärtiges Amt & Make it in Germany (Portal der Bundesregierung) — 992 €/Monat für zugelassene Studierende (BAföG-Höchstsatz) bzw. 1.091 €/Monat für Studienbewerber, Studienkolleg & Sprachkursvisa.",
       "cta_btn": "Beratung zu Sperrkonto & Finanzierung anfordern"
     },
     "checklist_lead": {
@@ -1729,8 +1804,8 @@ window.SABKE_I18N = {
           "detail": "Direkte/bedingte Zulassung oder unterschriebener Ausbildungsvertrag inkl. ZAV-Vorabzustimmung."
         },
         {
-          "title": "4. Finanzierungsnachweis (Sperrkonto über 11.904 € / Jahr)",
-          "detail": "Offizielle Sperrbestätigung (992 €/Monat via Fintiba/Expatrio) oder Vergütungsnachweis bei Ausbildung."
+          "title": "4. Finanzierungsnachweis (Sperrkonto — 992 €/Monat bzw. 1.091 €/Monat)",
+          "detail": "Offizielle Sperrbestätigung (Fintiba/Expatrio): 992 €/Monat (11.904 €/Jahr) mit Hochschulzulassung; 1.091 €/Monat (13.092 €/Jahr) für Studienkolleg/Sprachvisum; oder Ausbildungsvertrag mit ausreichender Vergütung."
         },
         {
           "title": "5. Beglaubigte Übersetzungen aller Zeugnisse & Abschlüsse",
@@ -1753,6 +1828,67 @@ window.SABKE_I18N = {
           "detail": "Terminbestätigung sowie zwei vollständig sortierte Kopiensätze im A4-Format (ungeheftet)."
         }
       ]
+    },
+    "transparency": {
+      "meta_title": "Transparenz & Prüfstandards | Sabke German — Offizielle Quellen & Rechtssicherheit",
+      "meta_desc": "Unsere Transparenzrichtlinien, Vertragsabläufe, DSGVO-Standards und offiziellen deutschen Referenzquellen (DAAD, Anabin, Uni-Assist, Hochschulkompass).",
+      "eyebrow": "TRANSPARENZ & QUALITÄTSSTANDARDS • SABKE GERMAN",
+      "title": "Transparenz, Prüfstandards & Offizielle Quellen",
+      "subtitle": "Bei Sabke German setzen wir auf überprüfbare Prozessqualität, klare vertragliche Meilensteine und die offiziellen Vorgaben der deutschen Behörden und Hochschulen.",
+      "cards": [
+        {
+          "title": "1. Klare Trennung von Beratungsleistung und Hoheitsentscheidungen",
+          "body": "Sabke German verpflichtet sich zu einer sorgfältigen Dokumentenprüfung, professionellen Erstellung von Lebenslauf und Motivationsschreiben sowie fristgerechten Bewerbungsabwicklung. Die finale Entscheidung über eine Hochschulzulassung (Zulassungsbescheid) liegt jedoch ausschließlich bei den deutschen Hochschulen bzw. Studienkollegs, und die Entscheidung über die Visumerteilung obliegt allein den deutschen Auslandsvertretungen (Botschaften/Konsulaten) und Ausländerbehörden."
+        },
+        {
+          "title": "2. Transparenter Vertragsablauf & Meilenstein-Zahlungen",
+          "body": "Vor jeder Zusammenarbeit erhalten Sie einen schriftlichen Beratungsvertrag mit klar definiertem Leistungsumfang und meilensteinbasierten Raten. Amtliche Gebühren oder Drittkosten (wie die 75 € Visumgebühr der Botschaft, Uni-Assist-Prüfgebühren oder Ihr persönliches Sperrkonto-Guthaben bei Fintiba/Expatrio) werden stets separat und transparent ausgewiesen."
+        },
+        {
+          "title": "3. DSGVO-konformer Dokumentenschutz (Datensparsamkeit)",
+          "body": "Im Einklang mit Art. 5 DSGVO (Datenminimierung) erheben wir im öffentlichen Erstkontaktformular nur grundlegende akademische Eckdaten. Sensible Identitätsdokumente (Reisepass, Geburtsurkunden, beglaubigte Zeugnisse) werden erst nach dem Erstgespräch über verschlüsselte Übertragungswege angefordert."
+        },
+        {
+          "title": "4. Verifizierte Sperrkonto-Richtwerte (Stand: November 2026)",
+          "body": "Unser Finanzierungsrechner unterscheidet präzise zwischen den zwei offiziellen Sätzen des Auswärtigen Amts: 992 €/Monat (11.904 €/Jahr) für zugelassene Hochschulstudierende (Bachelor/Master) sowie 1.091 €/Monat (13.092 €/Jahr) für Studienbewerber, Studienkolleg und Sprachkursvisa."
+        }
+      ],
+      "sources_title": "Offizielle deutsche Referenzportale & Behördenquellen",
+      "sources_subtitle": "Alle Eignungsprüfungen und Zeugnisbewertungen basieren auf den offiziellen Datenbanken des Bundes und der Kultusministerkonferenz:",
+      "sources": [
+        {
+          "name": "DAAD (Deutscher Akademischer Austauschdienst)",
+          "desc": "Offizielle Datenbank für internationale Studiengänge, Zulassungsvoraussetzungen und Stipendien",
+          "url": "https://www.daad.de"
+        },
+        {
+          "name": "Anabin (Kultusministerkonferenz — KMK)",
+          "desc": "Offizielles Informationsportal zur Bewertung ausländischer Bildungsabschlüsse und Hochschulen (H+ Status)",
+          "url": "https://anabin.kmk.org"
+        },
+        {
+          "name": "Uni-Assist e.V.",
+          "desc": "Zentrale Servicestelle für internationale Studienbewerbungen und Vorprüfungsdokumentationen (VPD)",
+          "url": "https://www.uni-assist.de"
+        },
+        {
+          "name": "Hochschulkompass (Hochschulrektorenkonferenz — HRK)",
+          "desc": "Offizielles Verzeichnis aller staatlichen und staatlich anerkannten deutschen Hochschulen",
+          "url": "https://www.hochschulkompass.de"
+        },
+        {
+          "name": "Make it in Germany (Portal der Bundesregierung)",
+          "desc": "Offizielles Fachkräfte- und Studienportal der Bundesregierung zu Visum, Ausbildung und Sperrkonto",
+          "url": "https://www.make-it-in-germany.com"
+        },
+        {
+          "name": "Auswärtiges Amt",
+          "desc": "Offizielle Visumbestimmungen, VIDEX-Antragsformulare und Konsularinformationen",
+          "url": "https://www.auswaertiges-amt.de"
+        }
+      ],
+      "cta_home": "Zurück zur Startseite",
+      "cta_contact": "Erstberatung anfragen"
     }
   },
   "en": {
@@ -1775,7 +1911,7 @@ window.SABKE_I18N = {
       "pricing": "Packages",
       "stories": "Success Stories",
       "faq": "FAQ",
-      "contact": "Contact & Upload",
+      "contact": "Contact & Consult",
       "cta_book": "Book Consultation"
     },
     "hero": {
@@ -1785,28 +1921,28 @@ window.SABKE_I18N = {
       "cta_primary": "Free Eligibility Check",
       "cta_secondary": "Book Consultation",
       "h1": "Multilingual Support (FA, DE, EN, AZ)",
-      "h2": "Verified Admissions (Zulassung) & Contracts",
+      "h2": "Transparent Contracts & Structured Dossier Auditing",
       "h3": "On-the-Ground Berlin & Munich Settlement Team",
-      "card_top_title": "Winter & Summer Intake Admissions Open",
-      "card_top_sub": "Tailored legal & academic strategy for every profile",
-      "card_bottom_title": "2026 Verified Admissions",
+      "card_top_title": "Winter & Summer Intake Advisory",
+      "card_top_sub": "Tailored academic & legal application strategy",
+      "card_bottom_title": "2026 University & Ausbildung Pathways",
       "card_bottom_sub": "TU Berlin • LMU Munich • RWTH Aachen • Charité",
-      "card_bottom_badge": "98.4% Visa Success"
+      "card_bottom_badge": "Official German Standards"
     },
     "trust": {
-      "s1_num": "+1,240",
-      "s1_label": "Successful Student & Ausbildung Visas",
-      "s2_num": "98%",
-      "s2_label": "University & Studienkolleg Admission Rate",
-      "s3_num": "+165",
-      "s3_label": "Partner Universities, Schools & Employers",
-      "s4_num": "24/7",
-      "s4_label": "On-Site Student Support in Germany"
+      "s1_num": "4 Languages",
+      "s1_label": "Multilingual Advisory (FA • DE • EN • AZ)",
+      "s2_num": "100% Clear",
+      "s2_label": "Milestone Contracts & Transparent Fees",
+      "s3_num": "Anabin / DAAD",
+      "s3_label": "Audited Against Official German Databases",
+      "s4_num": "Berlin Desk",
+      "s4_label": "On-Site Arrival & Settlement Coordination"
     },
     "pathways": {
       "eyebrow": "Study Pathways in Germany",
-      "title": "Five Proven Pathways into Germany’s World-Class Education System",
-      "subtitle": "Matched to your age, GPA, language proficiency, and financial goals, we architect the highest-probability route to Germany.",
+      "title": "Five Structured Pathways into Germany’s Education & Training System",
+      "subtitle": "Tailored to your age, GPA, language proficiency, and budget, we architect your application strategy. (Final admission and visa issuance decisions rest exclusively with German universities and embassies.)",
       "cta_evaluate": "Check Eligibility for This Pathway",
       "cta_consult": "Speak with a Pathway Advisor",
       "tabs": [
@@ -1876,7 +2012,7 @@ window.SABKE_I18N = {
           "m3_label": "Public Kolleg Tuition",
           "m3_val": "Tuition-Free (Semester ticket only)",
           "m4_label": "Outcome",
-          "m4_val": "Guaranteed Eligibility for All German Unis",
+          "m4_val": "Direct University Eligibility Upon Passing the FSP Exam",
           "image": "/assets/images/hero-campus.jpg"
         },
         {
@@ -2145,14 +2281,14 @@ window.SABKE_I18N = {
     },
     "pricing": {
       "eyebrow": "Transparent Pricing Packages",
-      "title": "Clear Service Tiers Backed by Official Contracts",
-      "subtitle": "Milestone-based payment plans with zero hidden fees.",
+      "title": "Clear Service Tiers Backed by Written Milestone Contracts",
+      "subtitle": "Transparent process commitments with milestone payments. Final admission and visa decisions rest with German universities and embassies.",
       "popular_badge": "Most Popular Choice",
       "cta_select": "Select Package & Consult",
       "tiers": [
         {
           "name": "Starter (Admission Only)",
-          "tagline": "Designed for applicants who need guaranteed university or Studienkolleg admission letters.",
+          "tagline": "Designed for applicants seeking structured dossier preparation and official university or Studienkolleg applications.",
           "price": "€950",
           "period": "Split in 2 milestones",
           "popular": false,
@@ -2161,7 +2297,7 @@ window.SABKE_I18N = {
             "Bespoke German CV (Lebenslauf) & SOP (Motivationsschreiben)",
             "Full Uni-Assist VPD filing and university portal management",
             "Direct correspondence with international admissions offices",
-            "Delivery of official admission letter (Zulassungsbescheid)"
+            "End-to-end tracking until official university decision (Zulassungsbescheid)"
           ]
         },
         {
@@ -2270,7 +2406,7 @@ window.SABKE_I18N = {
       "items": [
         {
           "q": "What is the required Blocked Account (Sperrkonto) amount for 2026?",
-          "a": "For university, Studienkolleg, and language course applicants, the mandatory blocked account amount is €11,904 per year (€992 per month), held in your own name at Fintiba, Expatrio, or Coracle and paid out monthly once you arrive in Germany. However, dual Ausbildung applicants whose training contract pays roughly €950–€1,000+ gross per month do NOT need a blocked account."
+          "a": "According to the German Federal Foreign Office (Auswärtiges Amt) and Make it in Germany, there are two official monthly Sperrkonto rates: 1) Admitted University Students (Bachelor / Master holding an official Zulassung): €992/month (€5,952 for 6 months / €11,904 for 12 months). 2) University Applicants (Studienbewerber), Studienkolleg, and Intensive Language Visas: €1,091/month (€6,546 for 6 months / €13,092 for 12 months). 3) Salaried Duale Ausbildung: €0 blocked account required when your monthly training salary meets the embassy threshold."
         },
         {
           "q": "Are there age limits or study gap restrictions for German student visas?",
@@ -2295,54 +2431,53 @@ window.SABKE_I18N = {
       ]
     },
     "contact": {
-      "eyebrow": "Direct Contact & Document Assessment",
-      "title": "Request a Consultation & Upload Your Academic Documents",
-      "subtitle": "Submit your profile and upload your CV or transcripts in PDF format for a formal evaluation by our Berlin admissions team within 24 hours, or message us directly on WhatsApp.",
+      "eyebrow": "Direct Contact & Initial Profile Review",
+      "title": "Consultation Request & Privacy-First Assessment",
+      "subtitle": "Submit your contact details, target pathway, and a brief summary of your GPA and language level for a tailored review within 24 business hours — or start a direct WhatsApp chat.",
       "info_card_title": "Direct Line to Our Berlin Advisory Desk",
-      "info_card_desc": "Prefer instant messaging? Connect directly with a senior education advisor on WhatsApp with one click.",
-      "wa_card_badge": "Fast Response (< 15 mins)",
+      "info_card_desc": "Prefer to speak with an advisor right away? Click below to message our team directly on WhatsApp.",
+      "wa_card_badge": "Responsive During Office Hours",
       "wa_cta_btn": "Chat Directly on WhatsApp",
-      "whatsapp_greeting": "Hello Sabke German team, I would like to request a consultation regarding studying / Ausbildung in Germany.",
-      "office_hours_label": "Advisory Hours (Berlin, Tehran & Baku)",
-      "office_hours_val": "Monday – Saturday: 09:00 – 20:00 (CET)",
-      "form_title": "Consultation Request & Document Upload (PDF)",
+      "whatsapp_greeting": "Hello Sabke German team, I would like to book an educational consultation for studying / Ausbildung in Germany.",
+      "office_hours_label": "Office Hours (Berlin, Tehran & Baku)",
+      "office_hours_val": "Mon – Sat: 09:00 – 20:00 (CET)",
+      "form_title": "Lightweight Initial Consultation Form",
       "name_label": "Full Name *",
-      "name_placeholder": "e.g., Sara Rezaei",
+      "name_placeholder": "e.g. Sara Rezaei",
       "email_label": "Email Address *",
       "email_placeholder": "name@example.com",
       "phone_label": "WhatsApp / Phone Number *",
-      "phone_placeholder": "+49 157 00000000 / +98 ...",
-      "pathway_label": "Target Pathway *",
+      "phone_placeholder": "+49 157 00000000",
+      "pathway_label": "Target German Pathway *",
       "pathway_options": {
-        "studienkolleg": "Studienkolleg (Foundation Year)",
-        "bachelor": "Bachelor",
-        "master": "Master",
-        "ausbildung": "Ausbildung (Salaried Vocational Training)",
-        "language": "Language Course (German in Germany)"
+        "studienkolleg": "Studienkolleg (Preparatory College)",
+        "bachelor": "Bachelor's Degree (Bachelor)",
+        "master": "Master's Degree (Master)",
+        "ausbildung": "Salaried Duale Ausbildung (Ausbildung)",
+        "language": "Intensive German Language Course"
       },
-      "message_label": "Your Message",
-      "message_placeholder": "Share your age, latest degree, GPA, language level, and preferred field of study...",
-      "pdf_label": "Upload PDF Document (CV / Transcripts — Max 10MB, PDF only)",
-      "pdf_drop_title": "Click to select a PDF file or drag and drop here",
-      "pdf_drop_hint": "Accepted format: .pdf only (CV, academic transcripts, or language certificate — max 10MB)",
-      "pdf_remove_btn": "Remove file",
-      "pdf_err_type": "Error: Please upload a valid PDF file (.pdf) only.",
-      "pdf_err_size": "Error: File size exceeds the 10MB maximum limit. Please choose a smaller PDF.",
+      "message_label": "GPA, Highest Degree & Language Level Summary *",
+      "message_placeholder": "Briefly share your age, highest diploma/degree, cumulative GPA, and current German/English proficiency...",
+      "cloud_link_label": "Optional Cloud Folder Link (Google Drive / Dropbox for CV or Transcripts)",
+      "cloud_link_placeholder": "https://drive.google.com/... (Optional — please do not upload passport scans here)",
+      "gdpr_box_title": "GDPR / DSGVO Document Privacy Notice",
+      "gdpr_box_text": "To protect your personal identity data, this public form does not collect raw file uploads. Sensitive identity documents (passports, civil records, and certified transcripts) are only requested via encrypted channels after your initial consultation.",
       "submit_btn": "Submit Consultation Request",
       "direct_wa_btn": "Direct WhatsApp Chat",
-      "feedback_success": "✓ Your consultation request has been received! Our Berlin admissions advisors will review your details within 24 business hours. You can also reach us immediately via WhatsApp.",
-      "feedback_error": "Please fill in all required fields (Full Name, Email Address, and WhatsApp/Phone Number) correctly.",
-      "privacy_note": "🔒 Your documents and personal data are encrypted and strictly protected under German GDPR (DSGVO) law."
+      "feedback_success": "✓ Your consultation request has been received! Our Berlin advisors will contact you within 24 business hours.",
+      "feedback_error": "Please complete all required fields (Name, Email, and WhatsApp/Phone number) accurately.",
+      "privacy_note": "🔒 Your information is processed confidentially in strict compliance with German & EU GDPR (DSGVO)."
     },
     "footer": {
-      "about": "Sabke German Educational Migration Agency — Premier advisory for German universities, boarding schools, Studienkolleg, and dual Ausbildung with coordination hubs in Berlin, Tehran, and Baku.",
+      "about": "Sabke German — Multilingual educational and vocational migration advisory for German universities, boarding schools, Studienkolleg, and dual Ausbildung with coordination hubs in Berlin, Tehran, and Baku.",
       "col_links": "Quick Navigation",
       "col_pathways": "Study Pathways",
       "col_offices": "Offices & Direct Contact",
       "rights": "© 2026 Sabke German. All rights reserved.",
       "impressum_btn": "Impressum (Legal Notice)",
       "privacy_btn": "Datenschutzerklärung (GDPR Privacy)",
-      "cookie_settings_btn": "Cookie Preferences"
+      "cookie_settings_btn": "Cookie Preferences",
+      "transparency_btn": "Transparency & Standards"
     },
     "modals": {
       "consult_title": "Book a 1-on-1 Strategy Consultation",
@@ -2457,8 +2592,8 @@ window.SABKE_I18N = {
       "fin_options": [
         {
           "id": "full_blocked",
-          "title": "Full Blocked Account Ready (€11,904 / year)",
-          "sub": "Ready to fund Fintiba / Expatrio Sperrkonto (€992/month)"
+          "title": "Full Blocked Account Ready (€11,904 or €13,092 / year)",
+          "sub": "Ready to fund Fintiba / Expatrio Sperrkonto (€992/mo admitted student or €1,091/mo Studienkolleg/Language)"
         },
         {
           "id": "partial_ausbildung",
@@ -2489,7 +2624,7 @@ window.SABKE_I18N = {
           "requirements": [
             "Recognized 12-year high school diploma with competitive GPA",
             "German B1 or B2 certificate for the Studienkolleg entrance exam (Aufnahmetest)",
-            "Blocked Account (Sperrkonto) of €11,904 (€992/month) via Fintiba or Expatrio",
+            "Blocked Account (Sperrkonto) of €1,091/month (€13,092 for 12 months / €6,546 for 6 months) via Fintiba or Expatrio",
             "Conditional university admission (Bedingte Zulassung) via Uni-Assist"
           ]
         },
@@ -2537,39 +2672,47 @@ window.SABKE_I18N = {
           "requirements": [
             "Confirmed enrollment at an accredited German language school (18+ hrs/week)",
             "Basic A1 foundation (recommended for embassy interview) & clear study plan",
-            "Blocked Account matching course duration (€5,952 for 6 months / €11,904 for 12 months)",
+            "Blocked Account matching course duration at the €1,091/month rate (€6,546 for 6 months / €13,092 for 12 months)",
             "Valid health insurance and accommodation confirmation in Germany"
           ]
         }
       }
     },
     "cost_calc": {
-      "eyebrow": "SPERRKONTO & GERMANY STUDY COST CALCULATOR • 2026 RATES",
-      "title": "Interactive Blocked Account & Study Budget Calculator",
-      "subtitle": "Select your target pathway (Studienkolleg, Bachelor, Master, or Ausbildung) and duration (6 or 12 months) to calculate the exact Blocked Account requirement (€992/month = €11,904/year), embassy visa fee, health insurance, and semester contribution.",
-      "pathway_label": "1. Select Target Pathway:",
+      "eyebrow": "BLOCKED ACCOUNT & STUDY COST CALCULATOR • OFFICIAL 2026 RATES",
+      "updated_badge": "Last Updated: November 2026 (Source: German Federal Foreign Office / Make it in Germany)",
+      "title": "Interactive Blocked Account (Sperrkonto) & Study Cost Calculator",
+      "subtitle": "Under official German Federal Foreign Office (Auswärtiges Amt) and Make it in Germany rules, the monthly Blocked Account requirement distinguishes between Admitted University Students (Bachelor / Master with Zulassung) at €992/month (€11,904/year) and University Applicants, Studienkolleg, or Language Visa applicants (Studienbewerber) at €1,091/month (€13,092/year).",
+      "pathway_label": "1. Select Study Pathway & Visa Category:",
       "duration_label": "2. Select Duration:",
       "months_6": "6 Months (1 Semester)",
-      "months_12": "12 Months (Full Year)",
+      "months_12": "12 Months (1 Full Year)",
       "pathways": {
-        "Studienkolleg": "Studienkolleg",
-        "Bachelor": "Bachelor",
-        "Master": "Master",
-        "Ausbildung": "Ausbildung (Salaried)"
+        "Master": "Admitted Master's Student (€992/mo)",
+        "Bachelor": "Admitted Bachelor's Student (€992/mo)",
+        "Studienkolleg": "Studienkolleg / Language / Applicant (€1,091/mo)",
+        "Ausbildung": "Salaried Ausbildung (€0 Blocked Account)"
       },
-      "sperrkonto_label": "Blocked Account / Sperrkonto (€992 / month official rate)",
-      "sperrkonto_sub": "Held in your personal German account and paid out at €992/month for living expenses",
-      "sperrkonto_ausbildung_note": "€0 (Waived with full Ausbildung contract paying €1,050–€1,400/month salary)",
+      "sperrkonto_label": "Blocked Account / Sperrkonto (Official Admitted Student Rate: €992 / month)",
+      "sperrkonto_label_admitted": "Blocked Account / Sperrkonto (Admitted University Student: €992 / month)",
+      "sperrkonto_label_applicant": "Blocked Account / Sperrkonto (University Applicant / Studienkolleg / Language Visa: €1,091 / month)",
+      "sperrkonto_label_ausbildung": "Blocked Account / Sperrkonto (Salaried Duale Ausbildung)",
+      "sperrkonto_sub": "Deposited in your personal German blocked account and paid back to you monthly",
+      "sperrkonto_sub_admitted": "Official rate for Admitted University Students (Bachelor / Master with Zulassung): €992/month (€5,952 for 6 months / €11,904 for 12 months)",
+      "sperrkonto_sub_applicant": "Official rate for University Applicants (Studienbewerber), Studienkolleg & Language Visas (+10% rule): €1,091/month (€6,546 for 6 months / €13,092 for 12 months)",
+      "sperrkonto_ausbildung_note": "€0 (No Blocked Account required when monthly gross Ausbildung salary meets the embassy threshold)",
       "visa_fee_label": "German Embassy National D-Visa Fee",
       "visa_fee_sub": "Official one-time embassy visa processing fee (€75)",
       "insurance_label": "German Student Health Insurance (Krankenversicherung)",
-      "insurance_sub": "~€130/month statutory student insurance (covered via payroll for Ausbildung)",
+      "insurance_sub": "Approx. €130/month statutory student rate (covered via payroll in Duale Ausbildung)",
       "semester_label": "University Semester Contribution (Semesterbeitrag)",
-      "semester_sub": "~€300/semester admin & public transit pass (0€ tuition at public universities)",
-      "total_label": "Total Estimated Upfront Budget (EUR)",
-      "total_note_study": "Note: The €11,904 Sperrkonto amount is not a fee—it remains your own money in Germany and is released back to you in monthly €992 installments.",
-      "total_note_ausbildung": "With a salaried Duale Ausbildung contract (€1,050–€1,400/month gross), no €11,904 blocked account deposit is required.",
-      "cta_btn": "Get Help Opening Your Sperrkonto (Fintiba / Expatrio)"
+      "semester_sub": "Approx. €300/semester (includes public transit ticket; €0 tuition at public universities)",
+      "total_label": "Estimated Initial Financial Requirement (EUR)",
+      "total_note_study": "Important Note: The €11,904 (€992/month) Sperrkonto deposit for admitted university students is not a fee — it remains your personal money in Germany and is released back to you monthly for living expenses.",
+      "total_note_applicant": "Important Note: Under German Federal Foreign Office rules, Studienkolleg, Intensive Language Visa, and University Applicant (Studienbewerber) visas require €1,091/month (€6,546 for 6 months / €13,092 for 12 months) in your personal blocked account.",
+      "total_note_ausbildung": "In a salaried Duale Ausbildung, you earn a monthly training salary of €1,050–€1,400 gross from month one — €0 blocked account is required when your contract salary meets the embassy threshold.",
+      "source_citation": "Official Reference: German Federal Foreign Office (Auswärtiges Amt) & Make it in Germany — €992/month for admitted university students (Bachelor/Master with Zulassung) and €1,091/month for Studienbewerber, Studienkolleg & Language Course Visas.",
+      "cta_btn": "Get Guidance on Opening Your Sperrkonto (Fintiba / Expatrio)"
     },
     "checklist_lead": {
       "eyebrow": "FREE EMBASSY RESOURCE • 2026 VISA CHECKLIST",
@@ -2599,8 +2742,8 @@ window.SABKE_I18N = {
           "detail": "Unconditional/conditional Zulassungsbescheid or signed Ausbildungsvertrag with ZAV pre-approval."
         },
         {
-          "title": "4. Proof of Financial Means (Sperrkonto — €11,904 / year)",
-          "detail": "Official Fintiba or Expatrio blocking confirmation (€992/month) or salaried Ausbildung contract."
+          "title": "4. Proof of Financial Means (Sperrkonto — €992/mo or €1,091/mo)",
+          "detail": "Official Fintiba/Expatrio blocking confirmation: €992/month (€11,904/yr) for admitted university students; €1,091/month (€13,092/yr) for Studienkolleg/Language/Applicants; or salaried Ausbildung contract."
         },
         {
           "title": "5. Certified & Legalized Academic Transcripts and Diplomas",
@@ -2623,6 +2766,67 @@ window.SABKE_I18N = {
           "detail": "Printed appointment confirmation + 2 complete sets of A4 photocopies sorted in embassy order."
         }
       ]
+    },
+    "transparency": {
+      "meta_title": "Transparency & Verification Standards | Sabke German — Official German Sources",
+      "meta_desc": "Discover Sabke German's verification standards, milestone contract workflow, GDPR data protection rules, and official German government sources (DAAD, Anabin, Uni-Assist, Hochschulkompass).",
+      "eyebrow": "LEGAL SAFETY, ACCURACY & TRANSPARENCY • SABKE GERMAN",
+      "title": "Sabke German Transparency & Verification Standards",
+      "subtitle": "At Sabke German, we believe planning your academic or vocational future in Germany requires verifiable government data, clear milestone contracts, and strict GDPR privacy — never unverified claims.",
+      "cards": [
+        {
+          "title": "1. Verifiable Process Commitments vs. Sovereign Decisions",
+          "body": "Sabke German guarantees rigorous academic auditing, German-standard CV (Lebenslauf) and SOP drafting, accurate Uni-Assist/portal submissions, and structured embassy interview preparation. However, final admission decisions (Zulassung) rest exclusively with German universities and Studienkollegs, and final visa decisions rest solely with German embassies, consulates, and immigration offices (Ausländerbehörde)."
+        },
+        {
+          "title": "2. Written Contract Workflow & Milestone Payments",
+          "body": "Every client relationship is governed by a transparent written agreement with clearly defined deliverables and milestone-based payments. Official third-party or statutory costs (such as the €75 embassy visa fee, Uni-Assist VPD fees, or your personal Sperrkonto deposit at Fintiba/Expatrio) are always kept separate from advisory fees."
+        },
+        {
+          "title": "3. GDPR / DSGVO Privacy & Encrypted Document Handling",
+          "body": "In accordance with GDPR Article 5 (Data Minimization), our public web forms never collect raw passport scans or sensitive identity files. Initial evaluations rely only on your academic summary, and official identity documents are requested exclusively through encrypted channels after your initial consultation."
+        },
+        {
+          "title": "4. Accurate Blocked Account (Sperrkonto) Figures (November 2026)",
+          "body": "Our financial calculators reflect the exact statutory distinction established by the German Federal Foreign Office: €992/month (€11,904/year) for admitted university students (Bachelor/Master with Zulassung) and €1,091/month (€13,092/year) for university applicants (Studienbewerber), Studienkolleg, and intensive language visas."
+        }
+      ],
+      "sources_title": "Official German Authorities & Verification Databases",
+      "sources_subtitle": "All degree recognitions, university accreditations, and visa requirements cited by Sabke German are verified against these official German bodies:",
+      "sources": [
+        {
+          "name": "DAAD (German Academic Exchange Service)",
+          "desc": "Official database of international degree programs, admission requirements, and scholarships in Germany",
+          "url": "https://www.daad.de"
+        },
+        {
+          "name": "Anabin (KMK Database for Foreign Qualifications)",
+          "desc": "Official German database for evaluating foreign university accreditation (H+ status) and degree equivalence",
+          "url": "https://anabin.kmk.org"
+        },
+        {
+          "name": "Uni-Assist e.V.",
+          "desc": "Official preliminary documentation review service (VPD) for international applications to German universities",
+          "url": "https://www.uni-assist.de"
+        },
+        {
+          "name": "Hochschulkompass (German Rectors' Conference — HRK)",
+          "desc": "Official directory of state and state-recognized universities and degree programs across Germany",
+          "url": "https://www.hochschulkompass.de"
+        },
+        {
+          "name": "Make it in Germany (Federal Government Portal)",
+          "desc": "Official German Federal Government portal for international students, vocational trainees, and Sperrkonto rules",
+          "url": "https://www.make-it-in-germany.com"
+        },
+        {
+          "name": "Auswärtiges Amt (German Federal Foreign Office)",
+          "desc": "Official consular regulations, national D-Visa rules, and VIDEX application portals",
+          "url": "https://www.auswaertiges-amt.de"
+        }
+      ],
+      "cta_home": "Back to Homepage",
+      "cta_contact": "Book Initial Consultation"
     }
   },
   "az": {
@@ -2645,7 +2849,7 @@ window.SABKE_I18N = {
       "pricing": "Paketlər",
       "stories": "Uğur Hekayələri",
       "faq": "Suallar (FAQ)",
-      "contact": "Əlaqə və Sənədlər",
+      "contact": "Əlaqə və Konsultasiya",
       "cta_book": "Konsultasiya Bron Et"
     },
     "hero": {
@@ -2655,28 +2859,28 @@ window.SABKE_I18N = {
       "cta_primary": "Pulsuz Uyğunluq Yoxlanışı",
       "cta_secondary": "Konsultasiya Vaxtı Bron Et",
       "h1": "4 Dildə Peşəkar Dəstək (AZ, FA, DE, EN)",
-      "h2": "Rəsmi Qəbul (Zulassung) və İş Müqaviləsi Zəmanəti",
+      "h2": "Şəffaf Müqavilə Prosesi və Peşəkar Sənəd Yoxlanışı",
       "h3": "Berlində Yerləşən Komanda ilə Qarşılama və Qeydiyyat",
-      "card_top_title": "Qış və Yay Semestri Qəbulları Açıqdır",
-      "card_top_sub": "Hər profil üçün fərdi hüquqi və akademik strategiya",
-      "card_bottom_title": "2026-cı ilin Uğurlu Qəbulları",
+      "card_top_title": "Qış və Yay Semestri Müraciətləri",
+      "card_top_sub": "Hər profil üçün fərdi akademik və hüquqi strategiya",
+      "card_bottom_title": "2026 Universitet və Ausbildung İstiqamətləri",
       "card_bottom_sub": "TU Berlin • LMU München • RWTH Aachen • Charité",
-      "card_bottom_badge": "98.4% Viza Uğuru"
+      "card_bottom_badge": "Rəsmi Alman Standartları"
     },
     "trust": {
-      "s1_num": "+1,240",
-      "s1_label": "Uğurlu Təhsil və Ausbildung Vizası",
-      "s2_num": "98%",
-      "s2_label": "Universitet və Kollec Qəbul Göstəricisi",
-      "s3_num": "+165",
-      "s3_label": "Tərəfdaş Universitet, Məktəb və İşəgötürən",
-      "s4_num": "24/7",
-      "s4_label": "Berlin və Münhendə Yerli Dəstək"
+      "s1_num": "4 Dildə",
+      "s1_label": "Peşəkar Dəstək (AZ • FA • DE • EN)",
+      "s2_num": "100% Şəffaf",
+      "s2_label": "Rəsmi Müqavilə və Mərhələli Ödəniş",
+      "s3_num": "Anabin / DAAD",
+      "s3_label": "Almaniyanın Rəsmi Mənbələri Əsasında",
+      "s4_num": "Berlin Ofisi",
+      "s4_label": "Almaniyada Qarşılama və Yerləşmə Dəstəyi"
     },
     "pathways": {
       "eyebrow": "Almaniyada Təhsil İstiqamətləri",
-      "title": "Almaniya Təhsil Sisteminə Qanuni və Zəmanətli 5 Qızıl İstiqamət",
-      "subtitle": "Yaşınıza, ortalama balınıza (GPA), dil səviyyənizə və büdcənizə uyğun ən optimal proqramı seçirik.",
+      "title": "Almaniya Təhsil və Peşə Sisteminə Qanuni və Strukturlaşdırılmış 5 İstiqamət",
+      "subtitle": "Yaşınıza, ortalama balınıza (GPA), dil səviyyənizə və büdcənizə uyğun ən doğru müraciət strategiyasını hazırlayırıq. (Yekun qəbul və viza qərarları müstəsna olaraq Almaniya universitetləri və səfirliyinin səlahiyyətindədir.)",
       "cta_evaluate": "Bu İstiqamət Üzrə Şansını Yoxla",
       "cta_consult": "Mütəxəssislə Əlaqə",
       "tabs": [
@@ -2746,7 +2950,7 @@ window.SABKE_I18N = {
           "m3_label": "Dövlət Kolleci Xərci",
           "m3_val": "Ödənişsiz (Yalnız semestr bileti)",
           "m4_label": "Nəticə",
-          "m4_val": "Bütün Almaniya Universitetlərinə Birbaşa Keçid",
+          "m4_val": "FSP İmtahanından Sonra Alman Universitetlərinə Müraciət Hüququ",
           "image": "/assets/images/hero-campus.jpg"
         },
         {
@@ -3015,14 +3219,14 @@ window.SABKE_I18N = {
     },
     "pricing": {
       "eyebrow": "Şəffaf Xidmət Paketləri",
-      "title": "Rəsmi Müqavilə və Mərhələli Ödəniş İmkanı",
-      "subtitle": "Gizli xərc olmadan, hədəfinizə uyğun xidmət paketini seçin.",
+      "title": "Rəsmi Müqavilə və Şəffaf Mərhələli Ödəniş Paketləri",
+      "subtitle": "Gizli xərc olmadan şəffaf proses öhdəliyi. Yekun qəbul və viza qərarları Almaniya universitetləri və səfirliyi tərəfindən verilir.",
       "popular_badge": "Ən Çox Seçilən Paket",
       "cta_select": "Paketi Seç və Müraciət Et",
       "tiers": [
         {
           "name": "Starter (Yalnız Qəbul)",
-          "tagline": "Yalnız universitet və ya Studienkolleg qəbul məktubu əldə etmək istəyənlər üçün.",
+          "tagline": "Universitet və ya Studienkolleg müraciətlərinin rəsmi standartlarla hazırlanmasını istəyən namizədlər üçün.",
           "price": "€950",
           "period": "2 mərhələli ödəniş",
           "popular": false,
@@ -3031,7 +3235,7 @@ window.SABKE_I18N = {
             "Peşəkar Alman CV-si (Lebenslauf) və Motivasiya məktubu (SOP)",
             "Uni-Assist (VPD) və daxili portallarda tam qeydiyyat",
             "Universitetlərin beynəlxalq şöbələri ilə birbaşa yazışma",
-            "Rəsmi qəbul sənədinin (Zulassungsbescheid) təhvil verilməsi"
+            "Universitetin rəsmi qərarı (Zulassungsbescheid) çıxana qədər tam izləmə"
           ]
         },
         {
@@ -3140,7 +3344,7 @@ window.SABKE_I18N = {
       "items": [
         {
           "q": "2026-cı il üçün Bloklanmış Hesab (Sperrkonto) məbləği nə qədərdir?",
-          "a": "Universitet, Studienkolleg və dil kursu tələbələri üçün illik bloklanmış hesab məbləği 11.904 Avro (ayda 992 Avro) təşkil edir. Bu məbləğ Fintiba, Expatrio və ya Coracle-da öz adınıza açılan hesabda saxlanılır və Almaniyaya çatdıqdan sonra hər ay sizə geri ödənilir. Lakin Ausbildung müqavilənizdə aylıq maaş təxminən 950–1.000€-dan yüksəkdirsə, bloklanmış hesab tələb olunmur."
+          "a": "Almaniya Xarici İşlər Nazirliyi və Make it in Germany qaydalarına əsasən 2 rəsmi Sperrkonto məbləği tətbiq edilir: 1) Rəsmi universitet qəbulu (Zulassung) olan Bakalavr və Magistr tələbələri: ayda €992 (6 ay üçün €5,952 / 12 ay üçün €11,904). 2) Studienkolleg, Dil Kursu Vizası və Studienbewerber (universitet axtarışı): ayda €1,091 (6 ay üçün €6,546 / 12 ay üçün €13,092). 3) Maaşlı Ausbildung: aylıq müqavilə maaşı səfirlik həddini ödədikdə €0 bloklanmış hesab."
         },
         {
           "q": "Almaniyada təhsil və ya Ausbildung üçün yaş həddi varmı?",
@@ -3165,17 +3369,17 @@ window.SABKE_I18N = {
       ]
     },
     "contact": {
-      "eyebrow": "Birbaşa Əlaqə və Sənədlərin Qiymətləndirilməsi",
-      "title": "Konsultasiya Sorğusu və Sənədlərin Yüklənməsi",
-      "subtitle": "Məlumatlarınızı və CV/diplom PDF faylınızı göndərin, Berlin komandamız 24 saat ərzində sənədlərinizi qiymətləndirsin və ya birbaşa WhatsApp vasitəsilə bizimlə əlaqə saxlayın.",
+      "eyebrow": "Birbaşa Əlaqə və İlkin Profil Qiymətləndirilməsi",
+      "title": "Konsultasiya Sorğusu və Təhlükəsiz Müraciət",
+      "subtitle": "Əlaqə məlumatlarınızı, hədəf istiqamətinizi, ortalama bal (GPA) və dil səviyyəniz barədə qısa məlumatı göndərin — Berlin komandamız 24 iş saatı ərzində sizinlə əlaqə saxlasın.",
       "info_card_title": "Berlin Mərkəzi Ofisi ilə Birbaşa Əlaqə",
-      "info_card_desc": "Dərhal məsləhətçi ilə danışmaq istəyirsiniz? Aşağıdakı düymə ilə birbaşa WhatsApp çatına keçin.",
-      "wa_card_badge": "Sürətli Cavab (< 15 dəq.)",
+      "info_card_desc": "Birbaşa məsləhətçi ilə yazışmaq istəyirsiniz? Aşağıdakı düymə ilə rəsmi WhatsApp kanalımıza keçin.",
+      "wa_card_badge": "İş Saatlarında Aktiv Dəstək",
       "wa_cta_btn": "Birbaşa WhatsApp-da Yazın",
       "whatsapp_greeting": "Salam Sabke German komandası, Almaniyada təhsil və Ausbildung üzrə konsultasiya almaq istəyirəm.",
       "office_hours_label": "İş Saatları (Berlin, Tehran və Bakı)",
       "office_hours_val": "Bazar ertəsi – Şənbə: 09:00 – 20:00 (CET)",
-      "form_title": "Konsultasiya Sorğusu və Sənəd Yükləmə (PDF)",
+      "form_title": "Yüngül və Təhlükəsiz İlkin Konsultasiya Forması",
       "name_label": "Ad və Soyad *",
       "name_placeholder": "Məsələn: Sara Rzayeva",
       "email_label": "E-poçt Ünvanı *",
@@ -3190,29 +3394,28 @@ window.SABKE_I18N = {
         "ausbildung": "Ausbildung (Maaşlı Peşə Təhsili)",
         "language": "Almaniyada Dil Kursu (Language Course)"
       },
-      "message_label": "Mesajınız və Suallarınız",
-      "message_placeholder": "Yaşınız, son təhsil pilləniz, ortalama balınız (GPA) və dil səviyyəniz haqqında qısa məlumat yazın...",
-      "pdf_label": "PDF Sənəd Yükləyin (CV / Diplom — Maks. 10MB, yalnız PDF)",
-      "pdf_drop_title": "PDF faylı seçmək üçün klikləyin və ya bura sürüşdürün",
-      "pdf_drop_hint": "Qəbul edilən format: yalnız .pdf (CV, transkript və ya dil sertifikatı — maks. 10MB)",
-      "pdf_remove_btn": "Faylı sil",
-      "pdf_err_type": "Xəta: Zəhmət olmasa yalnız PDF (.pdf) formatında fayl seçin.",
-      "pdf_err_size": "Xəta: Faylın həcmi 10MB limitini keçir. Zəhmət olmasa daha kiçik PDF faylı seçin.",
-      "submit_btn": "Sorğunu və Sənədi Göndər",
+      "message_label": "GPA (Ortalama Bal), Təhsil və Dil Səviyyəsi Xülasəsi *",
+      "message_placeholder": "Yaşınız, son təhsil pilləniz, ortalama balınız (GPA) və Alman/İngilis dili səviyyəniz haqqında qısa məlumat yazın...",
+      "cloud_link_label": "Bulud Qovluğu Linki (İstəyə bağlı — CV üçün Google Drive / Dropbox)",
+      "cloud_link_placeholder": "https://drive.google.com/... (İstəyə bağlı — pasport skanı yükləməyin)",
+      "gdpr_box_title": "GDPR / DSGVO Sənəd Məxfiliyi Bildirişi",
+      "gdpr_box_text": "Şəxsi məlumatlarınızın təhlükəsizliyi üçün bu açıq veb-forma birbaşa fayl yükləməsi qəbul etmir. Pasport və rəsmi şəxsiyyət sənədləri yalnız ilkin konsultasiyadan sonra şifrələnmiş kanallar vasitəsilə tələb olunur.",
+      "submit_btn": "Konsultasiya Sorğusunu Göndər",
       "direct_wa_btn": "Birbaşa WhatsApp Çatı",
-      "feedback_success": "✓ Konsultasiya sorğunuz uğurla qeydə alındı! Berlin komandamız 24 iş saatı ərzində sizinlə əlaqə saxlayacaq. Dərhal cavab üçün WhatsApp düyməsindən də istifadə edə bilərsiniz.",
+      "feedback_success": "✓ Konsultasiya sorğunuz uğurla qeydə alındı! Berlin komandamız 24 iş saatı ərzində sizinlə əlaqə saxlayacaq.",
       "feedback_error": "Zəhmət olmasa bütün tələb olunan xanaları (Ad, E-poçt və WhatsApp nömrəsi) düzgün doldurun.",
-      "privacy_note": "🔒 Sənədləriniz və şəxsi məlumatlarınız Almaniya GDPR (DSGVO) qanunvericiliyinə uyğun olaraq tam məxfi qorunur."
+      "privacy_note": "🔒 Məlumatlarınız Almaniya GDPR (DSGVO) qanunvericiliyinə uyğun olaraq tam məxfi qorunur."
     },
     "footer": {
-      "about": "Sabke German Beynəlxalq Təhsil və Miqrasiya Agentliyi — Berlin, Bakı və Tehranda yerləşən ofislərimizlə Almaniya universitetləri, internat məktəbləri, Studienkolleg və Ausbildung üzrə rəsmi bələdçiniz.",
+      "about": "Sabke German — Berlin, Bakı və Tehranda koordinasiya mərkəzləri ilə Almaniya universitetləri, internat məktəbləri, Studienkolleg və Ausbildung üzrə təhsil məsləhətçiniz.",
       "col_links": "Sürətli Keçidlər",
       "col_pathways": "Təhsil İstiqamətləri",
       "col_offices": "Ofislər və Əlaqə",
       "rights": "© 2026 Sabke German. Bütün hüquqlar qorunur.",
       "impressum_btn": "Impressum (Hüquqi Məlumat)",
       "privacy_btn": "Datenschutzerklärung (GDPR Məxfilik)",
-      "cookie_settings_btn": "Kuki Tənzimləmələri"
+      "cookie_settings_btn": "Kuki Tənzimləmələri",
+      "transparency_btn": "Şəffaflıq və Standartlar"
     },
     "modals": {
       "consult_title": "Mütəxəssislə Fərdi Konsultasiya Bron Edin",
@@ -3327,8 +3530,8 @@ window.SABKE_I18N = {
       "fin_options": [
         {
           "id": "full_blocked",
-          "title": "Tam Bloklanmış Hesab hazırdır (€11,904 / il)",
-          "sub": "Fintiba / Expatrio hesabına €992/ay yatırmağa hazıram"
+          "title": "Tam Bloklanmış Hesab Hazırdır (€11,904 və ya €13,092 / il)",
+          "sub": "Fintiba / Expatrio Sperrkonto (€992/ay universitet və ya €1,091/ay Studienkolleg/Dil)"
         },
         {
           "id": "partial_ausbildung",
@@ -3359,7 +3562,7 @@ window.SABKE_I18N = {
           "requirements": [
             "Orta məktəb attestatı və yüksək qiymət ortalaması",
             "Qəbul imtahanı (Aufnahmetest) üçün ən azı Alman dili B1 və ya B2 sertifikatı",
-            "Fintiba və ya Expatrio-da €11,904 məbləğində bloklanmış hesab (Sperrkonto)",
+            "Fintiba və ya Expatrio vasitəsilə ayda €1,091 (12 ay üçün €13,092 / 6 ay üçün €6,546) bloklanmış hesab (Sperrkonto)",
             "Uni-Assist vasitəsilə şərti universitet qəbulu (Bedingte Zulassung)"
           ]
         },
@@ -3407,38 +3610,46 @@ window.SABKE_I18N = {
           "requirements": [
             "Almaniyada akkreditə olunmuş dil məktəbindən rəsmi qəbul (həftədə 18+ saat)",
             "İlkin A1 baza bilikləri (səfirlik müsahibəsi üçün tövsiyə olunur)",
-            "Kurs müddətinə uyğun bloklanmış hesab (6 ay üçün €5,952 / 12 ay üçün €11,904)",
+            "Kurs müddətinə uyğun €1,091/ay tarifi ilə bloklanmış hesab (6 ay üçün €6,546 / 12 ay üçün €13,092)",
             "Tibbi sığorta və yaşayış yeri təsdiqi"
           ]
         }
       }
     },
     "cost_calc": {
-      "eyebrow": "BLOKLANMIŞ HESAB VƏ TƏHSİL XƏRCLƏRİ KALKULYATORU • 2026",
+      "eyebrow": "BLOKLANMIŞ HESAB VƏ TƏHSİL XƏRCLƏRİ KALKULYATORU • RƏSMİ 2026 TARİFLƏRİ",
+      "updated_badge": "Son Yenilənmə: Noyabr 2026 (Mənbə: Almaniya XİN / Make it in Germany)",
       "title": "Bloklanmış Hesab (Sperrkonto) və Büdcə Kalkulyatoru",
-      "subtitle": "Təhsil istiqamətinizi (Studienkolleg, Bakalavr, Magistratura və ya Ausbildung) və müddəti (6 və ya 12 ay) seçin — rəsmi €992/ay (€11,904/il) bloklanmış hesab məbləğini, viza rüsumunu, tibbi sığorta və semestr ödənişini dərhal hesablayın.",
-      "pathway_label": "1. Təhsil İstiqamətini Seçin:",
+      "subtitle": "Almaniya Xarici İşlər Nazirliyi (Auswärtiges Amt) və Make it in Germany qaydalarına əsasən iki rəsmi aylıq tarif fərqləndirilir: Birbaşa Universitet Qəbulu Olan Tələbələr (Zulassung ilə Bakalavr / Magistratura) üçün €992/ay (€11,904/il) və Universitet Namizədləri (Studienbewerber), Studienkolleg və Dil Kursu Vizası üçün €1,091/ay (€13,092/il).",
+      "pathway_label": "1. Təhsil İstiqamətini və Viza Növünü Seçin:",
       "duration_label": "2. Müddəti Seçin:",
       "months_6": "6 Ay (1 Semestr)",
       "months_12": "12 Ay (Tam 1 İl)",
       "pathways": {
-        "Studienkolleg": "Studienkolleg",
-        "Bachelor": "Bakalavr (Bachelor)",
-        "Master": "Magistratura (Master)",
-        "Ausbildung": "Ausbildung (Maaşlı)"
+        "Master": "Magistratura — Qəbul ilə (€992/ay)",
+        "Bachelor": "Bakalavr — Qəbul ilə (€992/ay)",
+        "Studienkolleg": "Studienkolleg / Dil Vizası / Namizəd (€1,091/ay)",
+        "Ausbildung": "Maaşlı Ausbildung (€0 Bloklanmış Hesab)"
       },
-      "sperrkonto_label": "Bloklanmış Hesab / Sperrkonto (rəsmi €992 / ay)",
-      "sperrkonto_sub": "Almaniyada şəxsi hesabınızda saxlanılır və hər ay €992 olaraq sizə qaytarılır",
-      "sperrkonto_ausbildung_note": "€0 (Aylıq €1,050–€1,400 maaşlı Ausbildung müqaviləsi ilə tələb olunmur)",
+      "sperrkonto_label": "Bloklanmış Hesab / Sperrkonto (Qəbulu olan tələbə tarifi: €992 / ay)",
+      "sperrkonto_label_admitted": "Bloklanmış Hesab / Sperrkonto (Birbaşa Universitet Qəbulu — Bakalavr/Magistr: €992 / ay)",
+      "sperrkonto_label_applicant": "Bloklanmış Hesab / Sperrkonto (Studienkolleg / Dil Vizası / Studienbewerber: €1,091 / ay)",
+      "sperrkonto_label_ausbildung": "Bloklanmış Hesab / Sperrkonto (Maaşlı Duale Ausbildung)",
+      "sperrkonto_sub": "Almaniyada şəxsi hesabınızda saxlanılır və hər ay sizə geri ödənilir",
+      "sperrkonto_sub_admitted": "Rəsmi qəbul məktubu (Zulassung) olan Bakalavr və Magistr tələbələri üçün: €992/ay (6 ay üçün €5,952 / 12 ay üçün €11,904)",
+      "sperrkonto_sub_applicant": "Studienkolleg, Dil Kursu Vizası və Studienbewerber (+10% səfirlik qaydası) üçün: €1,091/ay (6 ay üçün €6,546 / 12 ay üçün €13,092)",
+      "sperrkonto_ausbildung_note": "€0 (Aylıq maaş səfirliyin minimum həddini qarşıladıqda bloklanmış hesab tələb olunmur)",
       "visa_fee_label": "Almaniya Səfirliyi Milli D-Viza Rüsumu",
       "visa_fee_sub": "Rəsmi birdəfəlik səfirlik viza rüsumu (€75)",
       "insurance_label": "Almaniya Tələbə Tibbi Sığortası (Krankenversicherung)",
       "insurance_sub": "Aylıq ~€130 dövlət tələbə sığortası (Ausbildung-da maaşdan tutulur)",
       "semester_label": "Universitet Semestr Ödənişi (Semesterbeitrag)",
-      "semester_sub": "Semestr üzrə ~€300 (ictimai nəqliyyat bileti daxil, təhsil haqqı 0€)",
-      "total_label": "Ümumi İlkin Büdcə Təxmini (EUR)",
-      "total_note_study": "Qeyd: €11,904 Sperrkonto məbləği xərc deyil — şəxsi hesabınızda bloklanır və Almaniyada yaşayış üçün hər ay €992 olaraq özünüzə ödənilir.",
-      "total_note_ausbildung": "Maaşlı Duale Ausbildung proqramında ilk aydan €1,050–€1,400 maaş aldığınız üçün bloklanmış hesab tələb olunmur.",
+      "semester_sub": "Semestr üzrə ~€300 (ictimai nəqliyyat bileti daxil, dövlət universitetlərində təhsil haqqı 0€)",
+      "total_label": "Ümumi İlkin Maliyyə Tələbi (EUR)",
+      "total_note_study": "Vacib Qeyd: €11,904 (€992/ay) Sperrkonto məbləği xərc deyil — şəxsi hesabınızda bloklanır və Almaniyada yaşayış üçün hər ay €992 olaraq özünüzə ödənilir.",
+      "total_note_applicant": "Vacib Qeyd: Almaniya XİN qaydalarına əsasən Studienkolleg, Dil Kursu Vizası və Studienbewerber müraciətçiləri üçün bloklanmış hesab tələbi ayda €1,091 (6 ay üçün €6,546 / 12 ay üçün €13,092) təşkil edir.",
+      "total_note_ausbildung": "Maaşlı Duale Ausbildung proqramında ilk aydan €1,050–€1,400 maaş aldığınız üçün müqavilə məbləği səfirlik normasını ödədikdə bloklanmış hesab (€0) tələb olunmur.",
+      "source_citation": "Rəsmi Mənbə: Almaniya Xarici İşlər Nazirliyi (Auswärtiges Amt) və Make it in Germany — Qəbulu olan universitet tələbələri üçün €992/ay, Studienkolleg, Dil Vizası və Studienbewerber üçün €1,091/ay.",
       "cta_btn": "Sperrkonto Açılışı Üzrə Məsləhət Al (Fintiba / Expatrio)"
     },
     "checklist_lead": {
@@ -3469,8 +3680,8 @@ window.SABKE_I18N = {
           "detail": "Zulassungsbescheid (şərti və ya birbaşa qəbul) və ya ZAV təsdiqli Ausbildungsvertrag."
         },
         {
-          "title": "4. Maliyyə Təminatı Sübutu (Sperrkonto — €11,904 / il)",
-          "detail": "Fintiba və ya Expatrio rəsmi bloklanma təsdiqi (€992/ay) və ya maaşlı Ausbildung müqaviləsi."
+          "title": "4. Maliyyə Təminatı Sübutu (Sperrkonto — €992/ay və ya €1,091/ay)",
+          "detail": "Rəsmi Fintiba/Expatrio təsdiqi: universitet qəbulu ilə €992/ay (€11,904/il); Studienkolleg və dil vizası üçün €1,091/ay (€13,092/il); və ya maaşlı Ausbildung müqaviləsi."
         },
         {
           "title": "5. Təsdiqlənmiş (Apostil) Diplom, Attestat və Qiymət Cədvəli",
@@ -3493,6 +3704,67 @@ window.SABKE_I18N = {
           "detail": "Səfirlik/Visametric görüş təsdiqi və A4 formatında 2 tam sənəd dəsti."
         }
       ]
+    },
+    "transparency": {
+      "meta_title": "Şəffaflıq və Yoxlama Standartları | Sabke German — Rəsmi Almaniya Mənbələri",
+      "meta_desc": "Sabke German-ın şəffaflıq prinsipləri, müqavilə iş axını, GDPR məlumat təhlükəsizliyi və rəsmi Almaniya dövlət mənbələri (DAAD, Anabin, Uni-Assist, Hochschulkompass).",
+      "eyebrow": "HÜQUQİ TƏHLÜKƏSİZLİK VƏ ŞƏFFAFLIQ • SABKE GERMAN",
+      "title": "Sabke German Şəffaflıq və Yoxlama Standartları",
+      "subtitle": "Sabke German olaraq Almaniyada təhsil və karyera planlamasının yalnız rəsmi dövlət mənbələrinə, şəffaf müqavilələrə və GDPR məxfilik standartlarına əsaslanmalı olduğuna inanırıq.",
+      "cards": [
+        {
+          "title": "1. Məsləhət Öhdəlikləri və Rəsmi Qurumların Qərarları",
+          "body": "Sabke German akademik sənədlərin yoxlanılması, Alman standartlarına uyğun CV (Lebenslauf) və motivasiya məktubunun hazırlanması, Uni-Assist müraciətləri və səfirlik müsahibə hazırlığını yüksək dəqiqliklə icra edir. Lakin yekun qəbul qərarı (Zulassung) yalnız Almaniya universitetləri və kolleclərinə, viza qərarı isə müstəsna olaraq Almaniya səfirliyi və miqrasiya idarələrinə (Ausländerbehörde) aiddir."
+        },
+        {
+          "title": "2. Rəsmi Yazılı Müqavilə və Mərhələli Ödəniş",
+          "body": "Bütün xidmətlərimiz öhdəlikləri və mərhələli ödəniş (Milestone) cədvəlini açıq şəkildə göstərən yazılı müqavilə ilə tənzimlənir. Rəsmi dövlət və üçüncü tərəf rüsumları (€75 səfirlik rüsumu, Uni-Assist ödənişi və ya şəxsi Fintiba/Expatrio bloklanmış hesab depoziti) məsləhət xidmət haqqından tamamilə ayrıdır."
+        },
+        {
+          "title": "3. GDPR / DSGVO Məlumat Məxfiliyi",
+          "body": "Avropa İttifaqı GDPR Maddə 5 (Məlumatların Minimallaşdırılması) prinsipinə uyğun olaraq açıq veb-formamızda pasport skanı və ya həssas sənəd yükləməsi tələb edilmir. Həssas şəxsiyyət sənədləri yalnız ilkin konsultasiyadan sonra şifrələnmiş kanallar vasitəsilə qəbul olunur."
+        },
+        {
+          "title": "4. Dəqiq Bloklanmış Hesab (Sperrkonto) Rəqəmləri (Noyabr 2026)",
+          "body": "Kalkulyatorumuz Almaniya Xarici İşlər Nazirliyinin iki rəsmi tarifini dəqiq fərqləndirir: Qəbul məktubu (Zulassung) olan universitet tələbələri üçün €992/ay (€11,904/il) və Studienkolleg, Dil Kursu Vizası və Studienbewerber üçün €1,091/ay (€13,092/il)."
+        }
+      ],
+      "sources_title": "Almaniyanın Rəsmi Dövlət və Akademik Mənbələri",
+      "sources_subtitle": "Bütün diplom ekvivalentliyi, universitet akkreditasiyası və viza tələbləri aşağıdakı rəsmi Almaniya portalları vasitəsilə yoxlanılır:",
+      "sources": [
+        {
+          "name": "DAAD (Alman Akademik Mübadilə Xidməti)",
+          "desc": "Almaniyada beynəlxalq tədris proqramları, qəbul şərtləri və təqaüdlər üzrə rəsmi baza",
+          "url": "https://www.daad.de"
+        },
+        {
+          "name": "Anabin (Xarici Diplomların Tanınması Bazası — KMK)",
+          "desc": "Xarici universitetlərin statusunu (H+) və diplomların Almaniya ekvivalentliyini yoxlayan rəsmi portal",
+          "url": "https://anabin.kmk.org"
+        },
+        {
+          "name": "Uni-Assist e.V.",
+          "desc": "Almaniya dövlət universitetlərinə beynəlxalq sənədlərin ilkin yoxlanılması (VPD) təşkilatı",
+          "url": "https://www.uni-assist.de"
+        },
+        {
+          "name": "Hochschulkompass (Almaniya Rektorlar Konfransı — HRK)",
+          "desc": "Almaniyanın bütün dövlət və dövlət tərəfindən tanınan universitetlərinin rəsmi reyestri",
+          "url": "https://www.hochschulkompass.de"
+        },
+        {
+          "name": "Make it in Germany (Federal Hökumətin Rəsmi Portalı)",
+          "desc": "Beynəlxalq tələbələr, Ausbildung və Sperrkonto qaydaları üzrə Almaniya hökumətinin rəsmi bələdçisi",
+          "url": "https://www.make-it-in-germany.com"
+        },
+        {
+          "name": "Auswärtiges Amt (Almaniya Xarici İşlər Nazirliyi)",
+          "desc": "Milli D-Viza qaydaları, konsulluq təlimatları və VIDEX анket sistemi",
+          "url": "https://www.auswaertiges-amt.de"
+        }
+      ],
+      "cta_home": "Ana Səhifəyə Qayıt",
+      "cta_contact": "İlkin Konsultasiya Bron Et"
     }
   }
 };

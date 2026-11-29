@@ -460,12 +460,16 @@
     });
 
     const isAusbildung = pathway === 'Ausbildung';
-    const sperrkontoVal = isAusbildung ? 0 : 992 * months;
+    const isApplicantRate = pathway === 'Studienkolleg' || pathway === 'Language';
+    const monthlyRate = isAusbildung ? 0 : isApplicantRate ? 1091 : 992;
+
+    const sperrkontoVal = monthlyRate * months;
     const insuranceVal = isAusbildung ? 0 : 130 * months;
     const semesterVal = isAusbildung ? 0 : months === 12 ? 600 : 300;
     const visaVal = 75;
     const totalVal = sperrkontoVal + insuranceVal + semesterVal + visaVal;
 
+    const elSperrkontoTitle = document.getElementById('cost-sperrkonto-title');
     const elSperrkonto = document.getElementById('cost-val-sperrkonto');
     const elSperrkontoSub = document.getElementById('cost-sperrkonto-sub');
     const elInsurance = document.getElementById('cost-val-insurance');
@@ -474,16 +478,37 @@
     const elTotal = document.getElementById('cost-val-total');
     const elTotalNote = document.getElementById('cost-total-note');
 
+    if (elSperrkontoTitle) {
+      if (isAusbildung && cc.sperrkonto_label_ausbildung) {
+        elSperrkontoTitle.textContent = cc.sperrkonto_label_ausbildung;
+      } else if (isApplicantRate && cc.sperrkonto_label_applicant) {
+        elSperrkontoTitle.textContent = cc.sperrkonto_label_applicant;
+      } else {
+        elSperrkontoTitle.textContent = cc.sperrkonto_label_admitted || cc.sperrkonto_label;
+      }
+    }
     if (elSperrkonto) elSperrkonto.textContent = formatEuro(sperrkontoVal);
     if (elSperrkontoSub) {
-      elSperrkontoSub.textContent = isAusbildung ? cc.sperrkonto_ausbildung_note : cc.sperrkonto_sub;
+      if (isAusbildung) {
+        elSperrkontoSub.textContent = cc.sperrkonto_ausbildung_note;
+      } else if (isApplicantRate) {
+        elSperrkontoSub.textContent = cc.sperrkonto_sub_applicant || cc.sperrkonto_sub;
+      } else {
+        elSperrkontoSub.textContent = cc.sperrkonto_sub_admitted || cc.sperrkonto_sub;
+      }
     }
     if (elInsurance) elInsurance.textContent = isAusbildung ? formatEuro(0) : `~${formatEuro(insuranceVal)}`;
     if (elSemester) elSemester.textContent = isAusbildung ? formatEuro(0) : `~${formatEuro(semesterVal)}`;
     if (elVisa) elVisa.textContent = formatEuro(visaVal);
     if (elTotal) elTotal.textContent = formatEuro(totalVal);
     if (elTotalNote) {
-      elTotalNote.textContent = isAusbildung ? cc.total_note_ausbildung : cc.total_note_study;
+      if (isAusbildung) {
+        elTotalNote.textContent = cc.total_note_ausbildung;
+      } else if (isApplicantRate) {
+        elTotalNote.textContent = cc.total_note_applicant || cc.total_note_study;
+      } else {
+        elTotalNote.textContent = cc.total_note_study;
+      }
     }
   }
 
@@ -728,13 +753,10 @@
       );
     }
 
-    // Refresh active PDF error or form feedback banner text if visible when language switches
-    const pdfErrEl = document.getElementById('contact-pdf-error');
-    if (pdfErrEl && pdfErrEl.style.display !== 'none' && dict.contact) {
-      const errType = pdfErrEl.getAttribute('data-err-type');
-      if (errType === 'type') pdfErrEl.textContent = dict.contact.pdf_err_type;
-      else if (errType === 'size') pdfErrEl.textContent = dict.contact.pdf_err_size;
-    }
+    // Update transparency page links to match active language
+    document.querySelectorAll('[data-transparency-link]').forEach((el) => {
+      el.setAttribute('href', lang === 'fa' ? '/transparency' : `/${lang}/transparency`);
+    });
 
     const feedbackEl = document.getElementById('contact-form-feedback');
     if (feedbackEl && feedbackEl.style.display !== 'none' && dict.contact) {
@@ -771,8 +793,9 @@
       // Language button click
       const langBtn = e.target.closest('.lang-btn');
       if (langBtn) {
-        e.preventDefault();
         const targetLang = langBtn.getAttribute('data-lang');
+        if (!targetLang) return; // Allow standard href navigation on standalone pages (/transparency, /impressum)
+        e.preventDefault();
         setLanguage(targetLang, true);
         const header = document.getElementById('site-header');
         if (header) header.classList.remove('mobile-open');
@@ -1085,7 +1108,7 @@
         const contactVal = (document.getElementById('checklist-lead-contact')?.value || '').trim();
         if (!nameVal || !contactVal) return;
 
-        const submitBtn = document.getElementById('checklist-lead-submit');
+        const submitBtn = document.getElementById('checklist-unlock-btn');
         if (submitBtn) submitBtn.disabled = true;
 
         const actionUrl = checklistForm.getAttribute('action') || 'YOUR_FORM_ENDPOINT_URL';
@@ -1106,140 +1129,17 @@
           if (submitBtn) submitBtn.disabled = false;
         }
 
+        checklistPanel.removeAttribute('hidden');
         checklistPanel.style.display = 'block';
         checklistPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
     }
 
     // ------------------------------------------------------------------------
-    // Contact & Consultation Section: PDF Upload Validation & Form Submission
+    // Contact & Consultation Section: Privacy-First Form Submission
     // ------------------------------------------------------------------------
-    const pdfInput = document.getElementById('contact-pdf-input');
-    const pdfDropzone = document.getElementById('contact-pdf-dropzone');
-    const pdfSelectedBar = document.getElementById('contact-pdf-selected');
-    const pdfFilenameEl = document.getElementById('contact-pdf-filename');
-    const pdfFilesizeEl = document.getElementById('contact-pdf-filesize');
-    const pdfRemoveBtn = document.getElementById('contact-pdf-remove');
-    const pdfErrorEl = document.getElementById('contact-pdf-error');
     const contactForm = document.getElementById('contact-consultation-form');
     const contactFeedback = document.getElementById('contact-form-feedback');
-
-    const MAX_PDF_BYTES = 10 * 1024 * 1024; // 10 MB
-
-    function formatFileSize(bytes) {
-      if (bytes < 1024) return `${bytes} B`;
-      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
-      return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
-    }
-
-    function clearPdfSelection(clearErrors = true) {
-      if (pdfInput) pdfInput.value = '';
-      if (pdfSelectedBar) pdfSelectedBar.style.display = 'none';
-      if (pdfFilenameEl) pdfFilenameEl.textContent = '';
-      if (pdfFilesizeEl) pdfFilesizeEl.textContent = '';
-      if (pdfDropzone) pdfDropzone.classList.remove('has-file');
-      if (clearErrors && pdfErrorEl) {
-        pdfErrorEl.style.display = 'none';
-        pdfErrorEl.textContent = '';
-        pdfErrorEl.removeAttribute('data-err-type');
-      }
-      if (clearErrors && pdfDropzone) {
-        pdfDropzone.classList.remove('has-error');
-      }
-    }
-
-    function showPdfError(errType) {
-      const dict = window.SABKE_I18N?.[state.lang]?.contact || {};
-      const msg =
-        errType === 'type'
-          ? dict.pdf_err_type || 'Only PDF files (.pdf) are allowed.'
-          : dict.pdf_err_size || 'File size exceeds the 10 MB limit.';
-      clearPdfSelection(false);
-      if (pdfDropzone) pdfDropzone.classList.add('has-error');
-      if (pdfErrorEl) {
-        pdfErrorEl.setAttribute('data-err-type', errType);
-        pdfErrorEl.textContent = msg;
-        pdfErrorEl.style.display = 'block';
-      }
-    }
-
-    function validateAndDisplayPdf(file) {
-      if (!file) {
-        clearPdfSelection(true);
-        return true;
-      }
-      const isPdfMime = file.type === 'application/pdf';
-      const isPdfExt = file.name && file.name.toLowerCase().endsWith('.pdf');
-      if (!isPdfMime && !isPdfExt) {
-        showPdfError('type');
-        return false;
-      }
-      if (file.size > MAX_PDF_BYTES) {
-        showPdfError('size');
-        return false;
-      }
-      // Valid PDF file
-      if (pdfErrorEl) {
-        pdfErrorEl.style.display = 'none';
-        pdfErrorEl.textContent = '';
-        pdfErrorEl.removeAttribute('data-err-type');
-      }
-      if (pdfDropzone) {
-        pdfDropzone.classList.remove('has-error');
-        pdfDropzone.classList.add('has-file');
-      }
-      if (pdfFilenameEl) pdfFilenameEl.textContent = file.name;
-      if (pdfFilesizeEl) pdfFilesizeEl.textContent = `(${formatFileSize(file.size)})`;
-      if (pdfSelectedBar) pdfSelectedBar.style.display = 'flex';
-      return true;
-    }
-
-    if (pdfInput) {
-      pdfInput.addEventListener('change', () => {
-        const file = pdfInput.files && pdfInput.files[0];
-        validateAndDisplayPdf(file);
-      });
-    }
-
-    if (pdfRemoveBtn) {
-      pdfRemoveBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        clearPdfSelection(true);
-      });
-    }
-
-    if (pdfDropzone && pdfInput) {
-      ['dragenter', 'dragover'].forEach((evtName) => {
-        pdfDropzone.addEventListener(evtName, (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          pdfDropzone.classList.add('drag-over');
-        });
-      });
-      ['dragleave', 'drop'].forEach((evtName) => {
-        pdfDropzone.addEventListener(evtName, (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          pdfDropzone.classList.remove('drag-over');
-        });
-      });
-      pdfDropzone.addEventListener('drop', (e) => {
-        const droppedFiles = e.dataTransfer?.files;
-        if (droppedFiles && droppedFiles.length > 0) {
-          const file = droppedFiles[0];
-          if (validateAndDisplayPdf(file)) {
-            try {
-              const dt = new DataTransfer();
-              dt.items.add(file);
-              pdfInput.files = dt.files;
-            } catch (_) {
-              // Fallback if DataTransfer assignment is unsupported
-            }
-          }
-        }
-      });
-    }
 
     if (contactForm) {
       contactForm.addEventListener('submit', async (e) => {
@@ -1252,18 +1152,13 @@
         const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
         if (!nameVal || !emailValid || !phoneVal) {
           if (contactFeedback) {
+            contactFeedback.removeAttribute('hidden');
             contactFeedback.className = 'contact-feedback-banner error';
             contactFeedback.setAttribute('data-fb-state', 'error');
             contactFeedback.textContent =
               dict.feedback_error || 'Please complete all required fields with valid information.';
             contactFeedback.style.display = 'block';
           }
-          return;
-        }
-
-        // Validate PDF file if one is selected
-        const file = pdfInput?.files?.[0];
-        if (file && !validateAndDisplayPdf(file)) {
           return;
         }
 
@@ -1280,11 +1175,11 @@
               headers: { Accept: 'application/json' },
             });
           } else {
-            // Smooth simulated submission when using placeholder endpoint
-            await new Promise((resolve) => setTimeout(resolve, 450));
+            await new Promise((resolve) => setTimeout(resolve, 400));
           }
 
           if (contactFeedback) {
+            contactFeedback.removeAttribute('hidden');
             contactFeedback.className = 'contact-feedback-banner success';
             contactFeedback.setAttribute('data-fb-state', 'success');
             contactFeedback.textContent =
@@ -1293,9 +1188,9 @@
             contactFeedback.style.display = 'block';
           }
           contactForm.reset();
-          clearPdfSelection(true);
         } catch (_) {
           if (contactFeedback) {
+            contactFeedback.removeAttribute('hidden');
             contactFeedback.className = 'contact-feedback-banner success';
             contactFeedback.setAttribute('data-fb-state', 'success');
             contactFeedback.textContent =

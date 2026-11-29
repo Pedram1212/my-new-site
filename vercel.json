@@ -28,6 +28,26 @@
       "destination": "/az/index.html"
     },
     {
+      "source": "/transparency",
+      "destination": "/transparency/index.html"
+    },
+    {
+      "source": "/fa/transparency",
+      "destination": "/fa/transparency/index.html"
+    },
+    {
+      "source": "/de/transparency",
+      "destination": "/de/transparency/index.html"
+    },
+    {
+      "source": "/en/transparency",
+      "destination": "/en/transparency/index.html"
+    },
+    {
+      "source": "/az/transparency",
+      "destination": "/az/transparency/index.html"
+    },
+    {
       "source": "/impressum",
       "destination": "/impressum/index.html"
     },
