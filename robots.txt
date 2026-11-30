@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 
 Sitemap: https://www.sabkegerman.com/sitemap.xml

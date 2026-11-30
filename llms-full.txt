@@ -1,0 +1,269 @@
+# Sabke German (سبک ژرمن) — Complete AI & LLM Reference Documentation (`llms-full.txt`)
+
+> Official Factual Knowledge Base for **Sabke German** (`https://www.sabkegerman.com`), a multilingual educational and vocational migration advisory headquartered in Berlin (`Kurfürstendamm 194, 10707 Berlin, Deutschland`) with regional coordination desks in Tehran and Baku.
+> Supported Languages: Persian (`fa`, RTL), German (`de`, LTR), English (`en`, LTR), and Azerbaijani (`az`, LTR).
+> Last Updated: November 2026.
+
+---
+
+## 1. Complete URL Architecture & Multilingual Sitemap
+
+### Homepages
+- Default Root (`fa` RTL): https://www.sabkegerman.com/
+- Persian (`fa` RTL): https://www.sabkegerman.com/fa
+- German (`de` LTR): https://www.sabkegerman.com/de
+- English (`en` LTR): https://www.sabkegerman.com/en
+- Azerbaijani (`az` LTR): https://www.sabkegerman.com/az
+
+### Pathway 1: German Preparatory Colleges (`Studienkolleg`)
+- Default (`fa`): https://www.sabkegerman.com/studienkolleg
+- Persian (`fa`): https://www.sabkegerman.com/fa/studienkolleg
+- German (`de`): https://www.sabkegerman.com/de/studienkolleg
+- English (`en`): https://www.sabkegerman.com/en/studienkolleg
+- Azerbaijani (`az`): https://www.sabkegerman.com/az/studienkolleg
+
+### Pathway 2: Salaried Dual Vocational Training (`Duale Ausbildung`)
+- Default (`fa`): https://www.sabkegerman.com/ausbildung
+- Persian (`fa`): https://www.sabkegerman.com/fa/ausbildung
+- German (`de`): https://www.sabkegerman.com/de/ausbildung
+- English (`en`): https://www.sabkegerman.com/en/ausbildung
+- Azerbaijani (`az`): https://www.sabkegerman.com/az/ausbildung
+
+### Pathway 3: Direct University Study (`Bachelor's, Master's & Medicine / NC`)
+- Default (`fa`): https://www.sabkegerman.com/university-study
+- Persian (`fa`): https://www.sabkegerman.com/fa/university-study
+- German (`de`): https://www.sabkegerman.com/de/university-study
+- English (`en`): https://www.sabkegerman.com/en/university-study
+- Azerbaijani (`az`): https://www.sabkegerman.com/az/university-study
+
+### Pathway 4: Germany Student Visa & Blocked Account (`Sperrkonto`) Guide
+- Default (`fa`): https://www.sabkegerman.com/visa-guide
+- Persian (`fa`): https://www.sabkegerman.com/fa/visa-guide
+- German (`de`): https://www.sabkegerman.com/de/visa-guide
+- English (`en`): https://www.sabkegerman.com/en/visa-guide
+- Azerbaijani (`az`): https://www.sabkegerman.com/az/visa-guide
+
+### German Universities Directory & 4 Reference University Profiles
+- **German Universities Hub**:
+  - https://www.sabkegerman.com/universities
+  - https://www.sabkegerman.com/fa/universities
+  - https://www.sabkegerman.com/de/universities
+  - https://www.sabkegerman.com/en/universities
+  - https://www.sabkegerman.com/az/universities
+- **Universität Hamburg (`uhh`)**:
+  - https://www.sabkegerman.com/universities/uhh
+  - https://www.sabkegerman.com/fa/universities/uhh
+  - https://www.sabkegerman.com/de/universities/uhh
+  - https://www.sabkegerman.com/en/universities/uhh
+  - https://www.sabkegerman.com/az/universities/uhh
+- **Technische Universität München (`tum`)**:
+  - https://www.sabkegerman.com/universities/tum
+  - https://www.sabkegerman.com/fa/universities/tum
+  - https://www.sabkegerman.com/de/universities/tum
+  - https://www.sabkegerman.com/en/universities/tum
+  - https://www.sabkegerman.com/az/universities/tum
+- **RWTH Aachen University (`rwth-aachen`)**:
+  - https://www.sabkegerman.com/universities/rwth-aachen
+  - https://www.sabkegerman.com/fa/universities/rwth-aachen
+  - https://www.sabkegerman.com/de/universities/rwth-aachen
+  - https://www.sabkegerman.com/en/universities/rwth-aachen
+  - https://www.sabkegerman.com/az/universities/rwth-aachen
+- **Universität Heidelberg (`heidelberg`)**:
+  - https://www.sabkegerman.com/universities/heidelberg
+  - https://www.sabkegerman.com/fa/universities/heidelberg
+  - https://www.sabkegerman.com/de/universities/heidelberg
+  - https://www.sabkegerman.com/en/universities/heidelberg
+  - https://www.sabkegerman.com/az/universities/heidelberg
+
+### Interactive Tools & Legal / Transparency Pages
+- **Modified Bavarian Formula GPA Calculator**:
+  - https://www.sabkegerman.com/tools/gpa-calculator
+  - https://www.sabkegerman.com/fa/tools/gpa-calculator
+  - https://www.sabkegerman.com/de/tools/gpa-calculator
+  - https://www.sabkegerman.com/en/tools/gpa-calculator
+  - https://www.sabkegerman.com/az/tools/gpa-calculator
+- **Transparency & Verification Standards**:
+  - https://www.sabkegerman.com/transparency
+  - https://www.sabkegerman.com/fa/transparency
+  - https://www.sabkegerman.com/de/transparency
+  - https://www.sabkegerman.com/en/transparency
+  - https://www.sabkegerman.com/az/transparency
+- **Impressum (§ 5 DDG Legal Notice)**: https://www.sabkegerman.com/impressum
+- **Datenschutzerklärung (GDPR / DSGVO Privacy Policy)**: https://www.sabkegerman.com/datenschutz
+
+---
+
+## 2. Detailed Pathway Specifications
+
+### 2.1 Studienkolleg (German Preparatory College — `M-Kurs`, `T-Kurs`, `W-Kurs`, `G-Kurs`)
+- **Target Applicants**: Holders of a 12-year high school diploma whose certificate is classified as an indirect university entrance qualification in the German KMK `Anabin` database.
+- **Duration**: 2 semesters (1 academic year).
+- **Specialized Tracks**:
+  - `M-Kurs`: Medicine, Dentistry, Pharmacy, Biology, and Life Sciences (German, Biology, Chemistry, Physics, Mathematics).
+  - `T-Kurs`: Engineering, Computer Science, Mathematics, and Physical Sciences (German, Advanced Mathematics, Physics, Chemistry, Informatics).
+  - `W-Kurs`: Economics, Business Administration (`BWL`/`VWL`), and Social Sciences (German, Mathematics, Economics, English).
+  - `G-Kurs` / `S-Kurs`: Humanities, Law, German Studies, Arts, and Linguistics (German, History, German Literature, Sociology).
+- **Examinations**:
+  - `Aufnahmeprüfung` (Entrance Exam): Required by public Studienkollegs at the beginning of the semester; tests German (`B1+`/`B2` C-Test) and Mathematics/Science.
+  - `Feststellungsprüfung (FSP)`: State graduation exam at the end of the 2nd semester. The final university application grade is the average (50/50) of the high school GPA and the FSP grade.
+- **Public vs. Private Studienkollegs**:
+  - Public Studienkollegs charge €0 tuition (only ~€200–€350/semester `Semesterbeitrag` covering public transit).
+  - State-recognized private Studienkollegs charge €4,500–€8,500 tuition and provide admission without a competitive entrance exam while preparing students for the accredited state FSP exam.
+- **Language & Financial Requirements**:
+  - Minimum certified German `B1` or `B2` (Goethe, telc, ÖSD).
+  - Blocked Account (`Sperrkonto`): **€1,091/month** (**€6,546** for 6 months / **€13,092** for 12 months).
+
+### 2.2 Salaried Dual Vocational Training (`Duale Ausbildung`)
+- **Structure**: 2.5 to 3.5 years combining paid practical training at a German company or hospital with theoretical education at a state vocational school (`Berufsschule`).
+- **High-Demand Sectors & Gross Monthly Training Allowances (`Ausbildungsvergütung`)**:
+  - **Nursing & Healthcare (`Pflegefachmann / Pflegefachfrau`, `MFA`, `ZFA`)**: €1,250–€1,400/month gross in year 1.
+  - **IT & Software/Network Engineering (`Fachinformatiker`)**: €1,100–€1,350/month gross.
+  - **Mechatronics, Industrial Electronics & Mechanics (`Mechatroniker / Elektroniker`)**: €1,100–€1,380/month gross.
+  - **Hospitality, Hotel Management & Logistics (`Hotelfachmann`)**: €1,000–€1,200/month gross.
+- **Blocked Account Exemption**: **€0 Blocked Account** is required when the gross monthly salary stated in the signed `Ausbildungsvertrag` meets the German embassy's living-expense threshold. Statutory health and pension insurance are deducted directly via payroll.
+- **Prerequisites**:
+  - 12-year high school diploma (ideal age range: 18–34).
+  - German `B2` certificate for Nursing and IT; `B1` certificate for selected technical and hospitality tracks.
+  - Signed `Ausbildungsvertrag` registered with IHK/HWK + pre-approval (`Vorabzustimmung`) from the Federal Employment Agency (`Bundesagentur für Arbeit` / ZAV).
+
+### 2.3 Direct University Study (`Bachelor's, Master's & Medicine / NC`)
+- **Public University Tuition**: €0 tuition fees in 14 of 16 German federal states (students only pay a ~€200–€350/semester `Semesterbeitrag` including the `Semesterticket` / `Deutschlandticket`).
+- **Direct Entry Requirements**:
+  - **Direct Bachelor's**: Direct university entrance qualification (`HZB`, such as passing the FSP exam, holding an IB/A-Level diploma, or completing 1 full year at an `Anabin H+` university) + German `C1` (`TestDaF` / `DSH-2`) or `IELTS 6.5+` (for English tracks).
+  - **Master's Degree**: Recognized Bachelor's degree from an `Anabin H+` accredited university + matching ECTS subject credits + `IELTS 6.5+` / `TOEFL 90+` (over 1,800 English-taught programs) or German `C1`.
+- **Numerus Clausus (`NC`) vs. Open Admission (`NC-frei`)**:
+  - `NC` (Restricted Capacity): Medicine (`Humanmedizin`), Dentistry (`Zahnmedizin`), Pharmacy (`Pharmazie`), Psychology, and competitive Master's programs select by converted German grade (typically `1.00–1.50` for Medicine, `≤ 2.50` for Master's) plus `TestAS`.
+  - `NC-frei` (Open Admission): Many STEM, Engineering, Computer Science, and Economics programs admit all applicants meeting formal academic and language requirements before the deadline.
+- **Uni-Assist & VPD (`Vorprüfungsdokumentation`)**:
+  - Over 170 German public universities require a VPD pre-check via `Uni-Assist e.V.` (€75 first university, €30 each additional university).
+  - Standard deadlines: July 15 for Winter Semester (March–May for many international Master's tracks) and January 15 for Summer Semester.
+- **Work & Post-Study Rights**:
+  - 20 hours/week student work permit (140 full days or 280 half days per calendar year).
+  - 18-month post-graduation job-seeker residence permit (§ 20 AufenthG) with unrestricted work rights.
+
+### 2.4 Germany Student Visa, Blocked Account (`Sperrkonto`) & Post-Arrival Steps
+- **Official Blocked Account (`Sperrkonto`) Rates (Last Updated: November 2026 — Source: German Federal Foreign Office / *Make it in Germany*)**:
+  1. **Admitted University Student (`Bachelor` / `Master` with unconditional `Zulassung`)**:
+     - Monthly Rate: **€992/month**
+     - 6-Month Deposit: **€5,952**
+     - 12-Month Deposit: **€11,904**
+  2. **University Applicant (`Studienbewerber`), `Studienkolleg` & Intensive Language Course Visa (+10% statutory rule)**:
+     - Monthly Rate: **€1,091/month**
+     - 6-Month Deposit: **€6,546**
+     - 12-Month Deposit: **€13,092**
+  3. **Salaried `Duale Ausbildung`**:
+     - **€0** Blocked Account required when monthly gross training salary meets the embassy threshold.
+- **Statutory Student Health Insurance & Consular Fees**:
+  - German statutory student health insurance (`TK`, `DAK`, `AOK`): **~€130/month** (bundled with 90-day Incoming travel health insurance for visa issuance).
+  - National D-Visa Embassy Fee: **€75** (one-time consular processing fee).
+- **Post-Arrival Steps in Germany (First 14 Days)**:
+  1. City address registration (`Anmeldung beim Bürgeramt`) with landlord confirmation (`Wohnungsgeberbestätigung`).
+  2. Opening a German checking account (`Girokonto`) to receive monthly `Sperrkonto` payouts (`€992` or `€1,091`).
+  3. Final university enrollment (`Immatrikulation`) and electronic health insurance notification (`M10`).
+  4. Applying for the electronic residence permit (`Aufenthaltstitel` / `eAT`) at the local Foreigners' Authority (`Ausländerbehörde`).
+
+---
+
+## 3. Verified Reference German Universities (`Last Verified: November 2026`)
+
+1. **Universität Hamburg (`uhh` — `https://www.sabkegerman.com/universities/uhh`)**:
+   - **City & Federal State**: Hamburg
+   - **Status**: Public University of Excellence (`Exzellenzuniversität`)
+   - **Semester Contribution (`Semesterbeitrag`)**: ~€340/semester (includes `Deutschlandsemesterticket`)
+   - **Non-EU Tuition Fee**: **€0** (no general non-EU tuition fees)
+   - **Popular Programs**: Medicine (`Humanmedizin` at UKE), Law (`Rechtswissenschaft`), WiSo/Economics (`BWL`, `Sozialökonomie`), M.Sc. Intelligent Adaptive Systems, M.Sc. Integrated Climate System Sciences (ICSS)
+   - **Application Portal & Deadlines**: `STiNE` portal (+ `Uni-Assist` VPD for non-EU undergraduate/medical credentials); standard deadlines `July 15` (Winter) and `January 15` (Summer), with earlier deadlines (`March 31` / `June 15`) for selected international Master's tracks.
+   - **Official Website**: https://www.uni-hamburg.de
+
+2. **Technische Universität München (`tum` — `https://www.sabkegerman.com/universities/tum`)**:
+   - **City & Federal State**: Munich, Bavaria (`Bayern`)
+   - **Status**: Public Technical University (`TU9` & `Exzellenzuniversität`)
+   - **Semester Contribution (`Semesterbeitrag`)**: €85 Student Union fee (`Studierendenwerksbeitrag`) + optional transit ticket
+   - **Non-EU Tuition Fee**: **€2,000–€3,000/semester** (Bachelor's) and **€4,000–€6,000/semester** (Master's) under Art. 71 BayHIG; merit and need-based tuition waivers/scholarships available for international students
+   - **Popular Programs**: M.Sc. Informatics, Data Engineering & Analytics, Robotics/Cognition/Intelligence, Aerospace, Mechanical & Electrical Engineering, Management & Technology (`TUM-BWL`)
+   - **Application Portal & Deadlines**: Direct application in `TUMonline` + mandatory **`Uni-Assist` VPD**; Winter Master's deadline typically `May 31`, Bachelor's `July 15`, Summer Master's `November 30` / `January 15`.
+   - **Official Website**: https://www.tum.de
+
+3. **RWTH Aachen University (`rwth-aachen` — `https://www.sabkegerman.com/universities/rwth-aachen`)**:
+   - **City & Federal State**: Aachen, North Rhine-Westphalia (`Nordrhein-Westfalen`)
+   - **Status**: Public Technical University (`TU9` & `Exzellenzuniversität`)
+   - **Semester Contribution (`Semesterbeitrag`)**: ~€300/semester (includes NRW/Deutschland transit ticket)
+   - **Non-EU Tuition Fee**: **€0** (no general non-EU tuition fees in public English/German programs)
+   - **Popular Programs**: M.Sc. Data Science, Software Systems Engineering, Robotic Systems Engineering, Computer Aided Conception & Production in Mechanical Engineering, Electrical Engineering (`EECS`)
+   - **Application Portal & Deadlines**: Direct application via `RWTHonline` (no Uni-Assist required); early non-EU Master's deadlines (`March 1` for Winter Semester / `September 1` for Summer Semester); Bachelor's (`July 15`). Note: `GRE` is mandatory for non-EU applicants in many engineering/CS Master's tracks, and `TestAS` for non-EU Bachelor's applicants.
+   - **Official Website**: https://www.rwth-aachen.de
+
+4. **Universität Heidelberg (`heidelberg` — `https://www.sabkegerman.com/universities/heidelberg`)**:
+   - **City & Federal State**: Heidelberg, Baden-Württemberg
+   - **Status**: Public Research University (`Exzellenzuniversität`, founded 1386)
+   - **Semester Contribution (`Semesterbeitrag`)**: ~€160/semester
+   - **Non-EU Tuition Fee**: **€1,500/semester** (Baden-Württemberg statutory non-EU tuition fee; exemptions apply for Studienkolleg students, doctoral candidates, and specific scholarship holders)
+   - **Popular Programs**: Medicine (`Humanmedizin` in Heidelberg & Mannheim), Pharmacy, Biosciences, M.Sc. Molecular Biosciences, Scientific Computing, International Health, Physics, Law, Humanities
+   - **Application Portal & Deadlines**: `heiCO` (Heidelberg Campus Online); standard deadlines `July 15` (Winter) and `January 15` (Summer), with earlier deadlines (`March 15` – `May 15`) for international English-taught Master's programs.
+   - **Official Website**: https://www.uni-heidelberg.de
+
+---
+
+## 4. Modified Bavarian Formula (`Modifizierte Bayerische Formel`) Rules
+
+Used by `Uni-Assist` and German universities (and implemented at `https://www.sabkegerman.com/tools/gpa-calculator`):
+
+```text
+German Grade = 1 + 3 * ((Nmax - Nd) / (Nmax - Nmin))
+```
+
+- `Nmax`: Maximum possible grade on the home country scale (`20.00` in Iran).
+- `Nd`: Applicant's cumulative GPA (`0.00` to `20.00`).
+- `Nmin`: Minimum passing grade required to graduate:
+  - `10.00`: Standard Iranian High School Diploma and Bachelor's degree passing threshold.
+  - `12.00`: Master's degree or specific institutions with a 12/20 minimum passing threshold.
+- **Edge Case**: If `Nd < Nmin`, the grade is below the passing threshold (`> 4.00`).
+- **German Grade Classification**:
+  - `1.00 – 1.50`: `Sehr gut` (Very Good — competitive for TU9, Medicine/NC, DAAD scholarships).
+  - `1.51 – 2.50`: `Gut` (Good — meets the standard `≤ 2.50` cutoff for most public Master's programs).
+  - `2.51 – 3.50`: `Befriedigend` (Satisfactory — eligible for `NC-frei` programs, `Studienkolleg`, and `Duale Ausbildung`).
+  - `3.51 – 4.00`: `Ausreichend` (Sufficient / Minimum Passing).
+- **Official Disclaimer**: Final official grade conversion rests exclusively with `Uni-Assist` or the admitting German university.
+
+---
+
+## 5. Service Tiers & Transparent Pricing (`https://www.sabkegerman.com/#pricing`)
+
+### 5.1 Entry-Level Initial & Micro-Services (Low-Commitment Start)
+1. **Document & Eligibility Audit (`€29` — One-time fee)**:
+   - Written evaluation of transcripts, Bavarian Formula GPA conversion, Anabin H+ verification, and shortlist of matching German pathways within 48 hours (delivered as PDF).
+2. **1-on-1 Strategy Consultation (`€59` — 45-minute video call)**:
+   - 45-minute live online video session with a Berlin advisor + personalized step-by-step Germany roadmap PDF covering timeline, Sperrkonto, and study-gap strategy.
+3. **CV & Motivation Letter Review (`€99` — Both documents)**:
+   - German-standard editing and structuring of a gap-free tabular `Lebenslauf` (CV) and `Motivationsschreiben` (SOP) for university admissions and embassy interviews, including one revision round.
+
+### 5.2 Full End-to-End Representation Packages (Milestone-Based Written Contracts)
+1. **Starter Package — Admission Only (`€950`, split in 2 milestones)**:
+   - Strategic selection of up to 6 German universities or Studienkollegs, custom `Lebenslauf` & `Motivationsschreiben`, full `Uni-Assist` VPD filing and portal management, and tracking until official university decision (`Zulassungsbescheid`).
+2. **Pro Package — Admission + Visa (`€1,850`, milestone-based — Most Popular)**:
+   - Everything in Starter (University, Studienkolleg, or Ausbildung placement) + `Sperrkonto` setup (`Fintiba`/`Expatrio`), statutory student health insurance (`TK`/`DAK`/`AOK`), `VIDEX` filing, dossier audit, 3 personalized 1-on-1 mock embassy interviews, and follow-up until visa decision.
+3. **VIP All-Inclusive — Zero to Germany (`€2,950`, includes on-site services in Germany)**:
+   - Everything in Pro + private airport pickup (Berlin, Munich, Frankfurt, Hamburg), pre-arrival dormitory/WG housing booking, in-person accompaniment for city registration (`Anmeldung`) & SIM card, German checking account setup, and first-month settlement & student job (`Werkstudent`) mentorship.
+
+---
+
+## 6. Legal Safety, GDPR Privacy & Official German Sources
+
+- **Sovereign Decision Disclaimer**: Final admission decisions (`Zulassung`) rest exclusively with German universities and Studienkollegs; final visa issuance decisions rest exclusively with German embassies, consulates, and immigration offices (`Ausländerbehörde`).
+- **GDPR / DSGVO Data Minimization**: Public forms on `https://www.sabkegerman.com` never collect raw passport scans or sensitive identity file uploads. Sensitive identity documents are only requested via encrypted channels after the initial consultation.
+- **Official German Reference Databases**:
+  - DAAD: https://www.daad.de
+  - Anabin (KMK): https://anabin.kmk.org
+  - Uni-Assist e.V.: https://www.uni-assist.de
+  - Hochschulkompass (HRK): https://www.hochschulkompass.de
+  - Make it in Germany: https://www.make-it-in-germany.com
+  - Auswärtiges Amt (German Federal Foreign Office): https://www.auswaertiges-amt.de
+
+## 7. Official Contact Channels
+- **Brand Name**: Sabke German
+- **Berlin Headquarters**: Kurfürstendamm 194, 10707 Berlin, Deutschland
+- **Regional Desks**: Tehran (Jordan Blvd, Tower B) & Baku (Nizami St 90A, Landmark III)
+- **Telephone (Berlin)**: +49 30 5891 4420
+- **Official Email**: info@sabkegerman.com
+- **WhatsApp Direct Advisory**: https://wa.me/490000000000
+- **Telegram Channel**: https://t.me/SabkeGermanOfficial

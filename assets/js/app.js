@@ -460,12 +460,16 @@
     });
 
     const isAusbildung = pathway === 'Ausbildung';
-    const sperrkontoVal = isAusbildung ? 0 : 992 * months;
+    const isApplicantRate = pathway === 'Studienkolleg' || pathway === 'Language';
+    const monthlyRate = isAusbildung ? 0 : isApplicantRate ? 1091 : 992;
+
+    const sperrkontoVal = monthlyRate * months;
     const insuranceVal = isAusbildung ? 0 : 130 * months;
     const semesterVal = isAusbildung ? 0 : months === 12 ? 600 : 300;
     const visaVal = 75;
     const totalVal = sperrkontoVal + insuranceVal + semesterVal + visaVal;
 
+    const elSperrkontoTitle = document.getElementById('cost-sperrkonto-title');
     const elSperrkonto = document.getElementById('cost-val-sperrkonto');
     const elSperrkontoSub = document.getElementById('cost-sperrkonto-sub');
     const elInsurance = document.getElementById('cost-val-insurance');
@@ -474,16 +478,37 @@
     const elTotal = document.getElementById('cost-val-total');
     const elTotalNote = document.getElementById('cost-total-note');
 
+    if (elSperrkontoTitle) {
+      if (isAusbildung && cc.sperrkonto_label_ausbildung) {
+        elSperrkontoTitle.textContent = cc.sperrkonto_label_ausbildung;
+      } else if (isApplicantRate && cc.sperrkonto_label_applicant) {
+        elSperrkontoTitle.textContent = cc.sperrkonto_label_applicant;
+      } else {
+        elSperrkontoTitle.textContent = cc.sperrkonto_label_admitted || cc.sperrkonto_label;
+      }
+    }
     if (elSperrkonto) elSperrkonto.textContent = formatEuro(sperrkontoVal);
     if (elSperrkontoSub) {
-      elSperrkontoSub.textContent = isAusbildung ? cc.sperrkonto_ausbildung_note : cc.sperrkonto_sub;
+      if (isAusbildung) {
+        elSperrkontoSub.textContent = cc.sperrkonto_ausbildung_note;
+      } else if (isApplicantRate) {
+        elSperrkontoSub.textContent = cc.sperrkonto_sub_applicant || cc.sperrkonto_sub;
+      } else {
+        elSperrkontoSub.textContent = cc.sperrkonto_sub_admitted || cc.sperrkonto_sub;
+      }
     }
     if (elInsurance) elInsurance.textContent = isAusbildung ? formatEuro(0) : `~${formatEuro(insuranceVal)}`;
     if (elSemester) elSemester.textContent = isAusbildung ? formatEuro(0) : `~${formatEuro(semesterVal)}`;
     if (elVisa) elVisa.textContent = formatEuro(visaVal);
     if (elTotal) elTotal.textContent = formatEuro(totalVal);
     if (elTotalNote) {
-      elTotalNote.textContent = isAusbildung ? cc.total_note_ausbildung : cc.total_note_study;
+      if (isAusbildung) {
+        elTotalNote.textContent = cc.total_note_ausbildung;
+      } else if (isApplicantRate) {
+        elTotalNote.textContent = cc.total_note_applicant || cc.total_note_study;
+      } else {
+        elTotalNote.textContent = cc.total_note_study;
+      }
     }
   }
 
@@ -537,40 +562,92 @@
   function renderPricing() {
     const dict = getDict();
     const grid = document.getElementById('pricing-grid');
-    if (!dict || !grid) return;
+    const microGrid = document.getElementById('micro-services-grid');
+    if (!dict || !dict.pricing) return;
 
-    grid.innerHTML = dict.pricing.tiers
-      .map(
-        (t) => `
-      <div class="pricing-card ${t.popular ? 'popular' : ''}">
-        ${t.popular ? `<span class="popular-badge">${dict.pricing.popular_badge}</span>` : ''}
-        <div>
-          <h3 class="pricing-tier-name">${t.name}</h3>
-          <p class="pricing-tier-tagline">${t.tagline}</p>
-          <div class="pricing-price-box">
-            <span class="pricing-amount">${t.price}</span>
-            <span class="pricing-period">/ ${t.period}</span>
+    const waNumber = window.SABKE_CONFIG ? window.SABKE_CONFIG.whatsapp_number : '490000000000';
+
+    if (microGrid && dict.pricing.micro_services) {
+      microGrid.innerHTML = dict.pricing.micro_services
+        .map(
+          (ms) => `
+        <article class="micro-card">
+          <div>
+            <div class="micro-card-top">
+              <span class="micro-badge">${ms.badge}</span>
+              <div class="micro-price-wrap" dir="ltr">
+                <span class="micro-price">${ms.price}</span>
+                <span class="micro-period">/ ${ms.period}</span>
+              </div>
+            </div>
+            <h3 class="micro-title">${ms.name}</h3>
+            <p class="micro-desc">${ms.desc}</p>
+            <ul class="micro-features">
+              ${ms.features
+                .map(
+                  (f) => `
+                <li class="pricing-feature-li">
+                  <span class="feature-check">✓</span>
+                  <span>${f}</span>
+                </li>
+              `
+                )
+                .join('')}
+            </ul>
           </div>
-          <ul class="pricing-features">
-            ${t.features
-              .map(
-                (f) => `
-              <li class="pricing-feature-li">
-                <span class="feature-check">✓</span>
-                <span>${f}</span>
-              </li>
-            `
-              )
-              .join('')}
-          </ul>
+          <div class="micro-card-actions">
+            <button type="button" class="btn btn-primary" data-book-service="${ms.form_value}" data-book-msg="${ms.booking_msg.replace(/"/g, '&quot;')}">
+              <span>${dict.pricing.micro_cta}</span>
+            </button>
+            <a href="https://wa.me/${waNumber}?text=${encodeURIComponent(ms.booking_msg)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp micro-wa-btn">
+              <span>💬 ${dict.pricing.wa_shortcut}</span>
+            </a>
+          </div>
+        </article>
+      `
+        )
+        .join('');
+    }
+
+    if (grid && dict.pricing.tiers) {
+      grid.innerHTML = dict.pricing.tiers
+        .map(
+          (t) => `
+        <div class="pricing-card ${t.popular ? 'popular' : ''}">
+          ${t.popular ? `<span class="popular-badge">${dict.pricing.popular_badge}</span>` : ''}
+          <div>
+            <h3 class="pricing-tier-name">${t.name}</h3>
+            <p class="pricing-tier-tagline">${t.tagline}</p>
+            <div class="pricing-price-box">
+              <span class="pricing-amount">${t.price}</span>
+              <span class="pricing-period">/ ${t.period}</span>
+            </div>
+            <ul class="pricing-features">
+              ${t.features
+                .map(
+                  (f) => `
+                <li class="pricing-feature-li">
+                  <span class="feature-check">✓</span>
+                  <span>${f}</span>
+                </li>
+              `
+                )
+                .join('')}
+            </ul>
+          </div>
+          <div class="pricing-card-actions">
+            <button type="button" class="btn ${t.popular ? 'btn-primary' : 'btn-outline'}" style="width:100%;" data-book-service="${t.form_value}" data-book-msg="${t.booking_msg.replace(/"/g, '&quot;')}">
+              <span>${dict.pricing.cta_select}</span>
+            </button>
+            <a href="https://wa.me/${waNumber}?text=${encodeURIComponent(t.booking_msg)}" target="_blank" rel="noopener noreferrer" class="pricing-wa-link">
+              <span>💬 ${dict.pricing.wa_shortcut}</span>
+            </a>
+          </div>
         </div>
-        <button type="button" class="btn ${t.popular ? 'btn-primary' : 'btn-outline'}" style="width:100%;" data-open-modal="consult-modal" data-preselect-pathway="${t.name}">
-          <span>${dict.pricing.cta_select}</span>
-        </button>
-      </div>
-    `
-      )
-      .join('');
+      `
+        )
+        .join('');
+    }
   }
 
   function renderStories() {
@@ -715,6 +792,18 @@
         .join('');
     }
 
+    // Update contact form service/package dropdown
+    const contactServiceSelect = document.getElementById('contact-service');
+    if (contactServiceSelect && dict.contact && dict.contact.service_options) {
+      const prevVal = contactServiceSelect.value;
+      contactServiceSelect.innerHTML = Object.keys(dict.contact.service_options)
+        .map((k) => `<option value="${k}">${dict.contact.service_options[k]}</option>`)
+        .join('');
+      if (prevVal && dict.contact.service_options[prevVal]) {
+        contactServiceSelect.value = prevVal;
+      }
+    }
+
     // Update localized WhatsApp direct links (floating button + contact section buttons)
     if (dict.contact && dict.contact.whatsapp_greeting && window.SABKE_CONFIG) {
       const waUrl = `https://wa.me/${window.SABKE_CONFIG.whatsapp_number}?text=${encodeURIComponent(
@@ -728,13 +817,19 @@
       );
     }
 
-    // Refresh active PDF error or form feedback banner text if visible when language switches
-    const pdfErrEl = document.getElementById('contact-pdf-error');
-    if (pdfErrEl && pdfErrEl.style.display !== 'none' && dict.contact) {
-      const errType = pdfErrEl.getAttribute('data-err-type');
-      if (errType === 'type') pdfErrEl.textContent = dict.contact.pdf_err_type;
-      else if (errType === 'size') pdfErrEl.textContent = dict.contact.pdf_err_size;
-    }
+    // Update transparency, GPA tool & dedicated pathway page links to match active language
+    document.querySelectorAll('[data-transparency-link]').forEach((el) => {
+      el.setAttribute('href', lang === 'fa' ? '/transparency' : `/${lang}/transparency`);
+    });
+    document.querySelectorAll('[data-gpa-tool-link]').forEach((el) => {
+      el.setAttribute('href', lang === 'fa' ? '/tools/gpa-calculator' : `/${lang}/tools/gpa-calculator`);
+    });
+    document.querySelectorAll('[data-page-slug]').forEach((el) => {
+      const slug = el.getAttribute('data-page-slug');
+      if (slug) {
+        el.setAttribute('href', lang === 'fa' ? `/${slug}` : `/${lang}/${slug}`);
+      }
+    });
 
     const feedbackEl = document.getElementById('contact-form-feedback');
     if (feedbackEl && feedbackEl.style.display !== 'none' && dict.contact) {
@@ -771,8 +866,9 @@
       // Language button click
       const langBtn = e.target.closest('.lang-btn');
       if (langBtn) {
-        e.preventDefault();
         const targetLang = langBtn.getAttribute('data-lang');
+        if (!targetLang) return; // Allow standard href navigation on standalone pages (/transparency, /impressum)
+        e.preventDefault();
         setLanguage(targetLang, true);
         const header = document.getElementById('site-header');
         if (header) header.classList.remove('mobile-open');
@@ -990,6 +1086,26 @@
         return;
       }
 
+      // One-Click Micro-Service & Package Booking Routing -> #contact
+      const bookServiceBtn = e.target.closest('[data-book-service]');
+      if (bookServiceBtn) {
+        const serviceVal = bookServiceBtn.getAttribute('data-book-service');
+        const bookMsg = bookServiceBtn.getAttribute('data-book-msg');
+        const serviceSelect = document.getElementById('contact-service');
+        if (serviceSelect && serviceVal) {
+          serviceSelect.value = serviceVal;
+        }
+        const msgBox = document.getElementById('contact-message');
+        if (msgBox && bookMsg) {
+          msgBox.value = bookMsg;
+        }
+        const contactSec = document.getElementById('contact');
+        if (contactSec) {
+          contactSec.scrollIntoView({ behavior: 'smooth' });
+        }
+        return;
+      }
+
       // Open Modals (Consultation, Impressum, Privacy)
       const openModalBtn = e.target.closest('[data-open-modal]');
       if (openModalBtn) {
@@ -1085,7 +1201,7 @@
         const contactVal = (document.getElementById('checklist-lead-contact')?.value || '').trim();
         if (!nameVal || !contactVal) return;
 
-        const submitBtn = document.getElementById('checklist-lead-submit');
+        const submitBtn = document.getElementById('checklist-unlock-btn');
         if (submitBtn) submitBtn.disabled = true;
 
         const actionUrl = checklistForm.getAttribute('action') || 'YOUR_FORM_ENDPOINT_URL';
@@ -1106,140 +1222,17 @@
           if (submitBtn) submitBtn.disabled = false;
         }
 
+        checklistPanel.removeAttribute('hidden');
         checklistPanel.style.display = 'block';
         checklistPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
     }
 
     // ------------------------------------------------------------------------
-    // Contact & Consultation Section: PDF Upload Validation & Form Submission
+    // Contact & Consultation Section: Privacy-First Form Submission
     // ------------------------------------------------------------------------
-    const pdfInput = document.getElementById('contact-pdf-input');
-    const pdfDropzone = document.getElementById('contact-pdf-dropzone');
-    const pdfSelectedBar = document.getElementById('contact-pdf-selected');
-    const pdfFilenameEl = document.getElementById('contact-pdf-filename');
-    const pdfFilesizeEl = document.getElementById('contact-pdf-filesize');
-    const pdfRemoveBtn = document.getElementById('contact-pdf-remove');
-    const pdfErrorEl = document.getElementById('contact-pdf-error');
     const contactForm = document.getElementById('contact-consultation-form');
     const contactFeedback = document.getElementById('contact-form-feedback');
-
-    const MAX_PDF_BYTES = 10 * 1024 * 1024; // 10 MB
-
-    function formatFileSize(bytes) {
-      if (bytes < 1024) return `${bytes} B`;
-      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
-      return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
-    }
-
-    function clearPdfSelection(clearErrors = true) {
-      if (pdfInput) pdfInput.value = '';
-      if (pdfSelectedBar) pdfSelectedBar.style.display = 'none';
-      if (pdfFilenameEl) pdfFilenameEl.textContent = '';
-      if (pdfFilesizeEl) pdfFilesizeEl.textContent = '';
-      if (pdfDropzone) pdfDropzone.classList.remove('has-file');
-      if (clearErrors && pdfErrorEl) {
-        pdfErrorEl.style.display = 'none';
-        pdfErrorEl.textContent = '';
-        pdfErrorEl.removeAttribute('data-err-type');
-      }
-      if (clearErrors && pdfDropzone) {
-        pdfDropzone.classList.remove('has-error');
-      }
-    }
-
-    function showPdfError(errType) {
-      const dict = window.SABKE_I18N?.[state.lang]?.contact || {};
-      const msg =
-        errType === 'type'
-          ? dict.pdf_err_type || 'Only PDF files (.pdf) are allowed.'
-          : dict.pdf_err_size || 'File size exceeds the 10 MB limit.';
-      clearPdfSelection(false);
-      if (pdfDropzone) pdfDropzone.classList.add('has-error');
-      if (pdfErrorEl) {
-        pdfErrorEl.setAttribute('data-err-type', errType);
-        pdfErrorEl.textContent = msg;
-        pdfErrorEl.style.display = 'block';
-      }
-    }
-
-    function validateAndDisplayPdf(file) {
-      if (!file) {
-        clearPdfSelection(true);
-        return true;
-      }
-      const isPdfMime = file.type === 'application/pdf';
-      const isPdfExt = file.name && file.name.toLowerCase().endsWith('.pdf');
-      if (!isPdfMime && !isPdfExt) {
-        showPdfError('type');
-        return false;
-      }
-      if (file.size > MAX_PDF_BYTES) {
-        showPdfError('size');
-        return false;
-      }
-      // Valid PDF file
-      if (pdfErrorEl) {
-        pdfErrorEl.style.display = 'none';
-        pdfErrorEl.textContent = '';
-        pdfErrorEl.removeAttribute('data-err-type');
-      }
-      if (pdfDropzone) {
-        pdfDropzone.classList.remove('has-error');
-        pdfDropzone.classList.add('has-file');
-      }
-      if (pdfFilenameEl) pdfFilenameEl.textContent = file.name;
-      if (pdfFilesizeEl) pdfFilesizeEl.textContent = `(${formatFileSize(file.size)})`;
-      if (pdfSelectedBar) pdfSelectedBar.style.display = 'flex';
-      return true;
-    }
-
-    if (pdfInput) {
-      pdfInput.addEventListener('change', () => {
-        const file = pdfInput.files && pdfInput.files[0];
-        validateAndDisplayPdf(file);
-      });
-    }
-
-    if (pdfRemoveBtn) {
-      pdfRemoveBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        clearPdfSelection(true);
-      });
-    }
-
-    if (pdfDropzone && pdfInput) {
-      ['dragenter', 'dragover'].forEach((evtName) => {
-        pdfDropzone.addEventListener(evtName, (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          pdfDropzone.classList.add('drag-over');
-        });
-      });
-      ['dragleave', 'drop'].forEach((evtName) => {
-        pdfDropzone.addEventListener(evtName, (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          pdfDropzone.classList.remove('drag-over');
-        });
-      });
-      pdfDropzone.addEventListener('drop', (e) => {
-        const droppedFiles = e.dataTransfer?.files;
-        if (droppedFiles && droppedFiles.length > 0) {
-          const file = droppedFiles[0];
-          if (validateAndDisplayPdf(file)) {
-            try {
-              const dt = new DataTransfer();
-              dt.items.add(file);
-              pdfInput.files = dt.files;
-            } catch (_) {
-              // Fallback if DataTransfer assignment is unsupported
-            }
-          }
-        }
-      });
-    }
 
     if (contactForm) {
       contactForm.addEventListener('submit', async (e) => {
@@ -1252,18 +1245,13 @@
         const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
         if (!nameVal || !emailValid || !phoneVal) {
           if (contactFeedback) {
+            contactFeedback.removeAttribute('hidden');
             contactFeedback.className = 'contact-feedback-banner error';
             contactFeedback.setAttribute('data-fb-state', 'error');
             contactFeedback.textContent =
               dict.feedback_error || 'Please complete all required fields with valid information.';
             contactFeedback.style.display = 'block';
           }
-          return;
-        }
-
-        // Validate PDF file if one is selected
-        const file = pdfInput?.files?.[0];
-        if (file && !validateAndDisplayPdf(file)) {
           return;
         }
 
@@ -1280,11 +1268,11 @@
               headers: { Accept: 'application/json' },
             });
           } else {
-            // Smooth simulated submission when using placeholder endpoint
-            await new Promise((resolve) => setTimeout(resolve, 450));
+            await new Promise((resolve) => setTimeout(resolve, 400));
           }
 
           if (contactFeedback) {
+            contactFeedback.removeAttribute('hidden');
             contactFeedback.className = 'contact-feedback-banner success';
             contactFeedback.setAttribute('data-fb-state', 'success');
             contactFeedback.textContent =
@@ -1293,9 +1281,9 @@
             contactFeedback.style.display = 'block';
           }
           contactForm.reset();
-          clearPdfSelection(true);
         } catch (_) {
           if (contactFeedback) {
+            contactFeedback.removeAttribute('hidden');
             contactFeedback.className = 'contact-feedback-banner success';
             contactFeedback.setAttribute('data-fb-state', 'success');
             contactFeedback.textContent =
@@ -1310,6 +1298,124 @@
     }
   }
 
+  /* --------------------------------------------------------------------------
+     10. STANDALONE GERMAN GPA CALCULATOR (Modifizierte Bayerische Formel)
+     -------------------------------------------------------------------------- */
+  function initGpaCalculator() {
+    const toolRoot = document.getElementById('gpa-calculator-tool');
+    if (!toolRoot) return;
+
+    const ndInput = document.getElementById('gpa-nd-input');
+    const ndSlider = document.getElementById('gpa-nd-slider');
+    const nminBtns = document.querySelectorAll('[data-nmin]');
+    const valEl = document.getElementById('gpa-german-value');
+    const badgeEl = document.getElementById('gpa-grade-badge');
+    const tipEl = document.getElementById('gpa-grade-tip');
+    const formulaEl = document.getElementById('gpa-formula-preview');
+    const ctaEl = document.getElementById('gpa-to-assessment-cta');
+
+    let nMin = 10;
+    const nMax = 20;
+
+    function updateGpaOutput(rawVal) {
+      const dict = getDict();
+      const g = dict && dict.gpa_tool ? dict.gpa_tool : null;
+      let nd = parseFloat(rawVal);
+      if (Number.isNaN(nd)) nd = 17.0;
+      nd = Math.max(0, Math.min(20, nd));
+
+      if (ndInput && document.activeElement !== ndInput) {
+        ndInput.value = nd.toFixed(2);
+      }
+      if (ndSlider) {
+        ndSlider.value = nd.toFixed(2);
+      }
+
+      if (ctaEl) {
+        const base = ctaEl.getAttribute('data-assessment-base') || '/#assessment';
+        const parts = base.split('#');
+        const path = parts[0] || '/';
+        const hash = parts[1] ? `#${parts[1]}` : '#assessment';
+        ctaEl.setAttribute('href', `${path}?gpa=${nd.toFixed(2)}${hash}`);
+      }
+
+      if (nd < nMin) {
+        if (valEl) valEl.textContent = '> 4.00';
+        if (formulaEl) {
+          formulaEl.textContent = `Nd (${nd.toFixed(2)}) < Nmin (${nMin.toFixed(2)}) → > 4.00`;
+        }
+        if (badgeEl && g) {
+          badgeEl.textContent = g.below_min_badge;
+          badgeEl.className = 'gpa-grade-badge below-min';
+        }
+        if (tipEl && g) {
+          tipEl.textContent = g.below_min_tip;
+        }
+        return;
+      }
+
+      // Official Modified Bavarian Formula: 1 + 3 * ((Nmax - Nd) / (Nmax - Nmin))
+      const rawGerman = 1 + 3 * ((nMax - nd) / (nMax - nMin));
+      const clampedGerman = Math.max(1.0, Math.min(4.0, rawGerman));
+      const formattedGerman = clampedGerman.toFixed(2);
+
+      if (valEl) valEl.textContent = formattedGerman;
+      if (formulaEl) {
+        formulaEl.textContent = `1 + 3 × ((20.00 − ${nd.toFixed(2)}) / (20.00 − ${nMin.toFixed(2)})) = ${formattedGerman}`;
+      }
+
+      if (g && g.grades) {
+        let tier = g.grades.ausreichend;
+        let cls = 'ausreichend';
+        if (clampedGerman <= 1.5) {
+          tier = g.grades.sehr_gut;
+          cls = 'sehr-gut';
+        } else if (clampedGerman <= 2.5) {
+          tier = g.grades.gut;
+          cls = 'gut';
+        } else if (clampedGerman <= 3.5) {
+          tier = g.grades.befriedigend;
+          cls = 'befriedigend';
+        }
+        if (badgeEl) {
+          badgeEl.textContent = tier.badge;
+          badgeEl.className = `gpa-grade-badge ${cls}`;
+        }
+        if (tipEl) {
+          tipEl.textContent = tier.tip;
+        }
+      }
+    }
+
+    if (ndInput) {
+      ndInput.addEventListener('input', () => updateGpaOutput(ndInput.value));
+      ndInput.addEventListener('blur', () => {
+        let v = parseFloat(ndInput.value);
+        if (Number.isNaN(v)) v = 17.0;
+        v = Math.max(0, Math.min(20, v));
+        ndInput.value = v.toFixed(2);
+        updateGpaOutput(v);
+      });
+    }
+
+    if (ndSlider) {
+      ndSlider.addEventListener('input', () => {
+        if (ndInput) ndInput.value = parseFloat(ndSlider.value).toFixed(2);
+        updateGpaOutput(ndSlider.value);
+      });
+    }
+
+    nminBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        nMin = parseInt(btn.getAttribute('data-nmin'), 10) || 10;
+        nminBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        updateGpaOutput(ndInput ? ndInput.value : 17.0);
+      });
+    });
+
+    updateGpaOutput(ndInput ? ndInput.value : 17.0);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     applyTheme(state.theme);
 
@@ -1321,8 +1427,18 @@
         ? queryLang
         : document.documentElement.lang || 'fa';
 
+    // If arriving from GPA Calculator (?gpa=...), pre-select matching GPA option in #assessment
+    const queryGpa = parseFloat(params.get('gpa'));
+    if (!Number.isNaN(queryGpa)) {
+      if (queryGpa >= 18) state.wizard.gpa = 'above_18';
+      else if (queryGpa >= 16) state.wizard.gpa = '16_18';
+      else if (queryGpa >= 14) state.wizard.gpa = '14_16';
+      else state.wizard.gpa = 'below_14';
+    }
+
     setLanguage(initialLang, false);
     initEvents();
+    initGpaCalculator();
 
     // Show GDPR Cookie Consent banner if not yet accepted
     if (!localStorage.getItem('sabke_cookie_consent')) {

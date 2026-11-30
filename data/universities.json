@@ -1,0 +1,858 @@
+{
+  "hub": {
+    "fa": {
+      "meta_title": "بانک اطلاعات دانشگاه‌های آلمان (شهریه، ددلاین و شرایط پذیرش ۲۰۲۶) | سبک ژرمن",
+      "meta_desc": "راهنمای جامع و راستی‌آزمایی‌شده برترین دانشگاه‌های آلمان: دانشگاه هامبورگ (UHH)، دانشگاه صنعتی مونیخ (TUM)، دانشگاه RWTH آخن و دانشگاه هایدلبرگ به همراه شهریه، ددلاین و مدارک VPD.",
+      "meta_keywords": "دانشگاه های آلمان, دانشگاه هامبورگ, دانشگاه صنعتی مونیخ TUM, دانشگاه آخن RWTH, دانشگاه هایدلبرگ, پذیرش دانشگاه آلمان",
+      "breadcrumb": "بانک دانشگاه‌های آلمان",
+      "eyebrow": "مرجع رسمی دانشگاه‌های دولتی آلمان • آخرین راستی‌آزمایی: نوامبر ۲۰۲۶",
+      "title": "بانک اطلاعات و راهنمای پذیرش برترین دانشگاه‌های آلمان",
+      "subtitle": "مشخصات کامل شهریه دانشجویان غیراروپایی (Non-EU)، هزینه خدمات ترم (Semesterbeitrag)، رشته‌های انگلیسی و آلمانی، پیش‌نیاز Uni-Assist / VPD و ددلاین‌های ترم زمستان و تابستان برای ۴ دانشگاه مرجع آلمان.",
+      "verified_badge": "آخرین راستی‌آزمایی: نوامبر ۲۰۲۶",
+      "reviewer_label": "بررسی و راستی‌آزمایی علمی توسط:",
+      "reviewer_val": "تیم آکادمیک سبک ژرمن (برلین) — منطبق با داده‌های DAAD و Hochschulkompass",
+      "labels": {
+        "city_state": "شهر و ایالت",
+        "type_status": "نوع دانشگاه",
+        "semester_fee": "هزینه ترم (Semesterbeitrag)",
+        "tuition_non_eu": "شهریه دانشجویان غیراروپایی (Non-EU)",
+        "deadlines": "ددلاین‌های اپلای (زمستان / تابستان)",
+        "vpd_portal": "پورتال اپلای و VPD",
+        "popular_en": "برترین رشته‌های انگلیسی‌زبان (International Programs)",
+        "popular_de": "برترین رشته‌های آلمانی‌زبان (Deutschsprachige Studiengänge)",
+        "lang_vpd_req": "پیش‌نیازهای زبان، آزمون‌ها (GRE/TestAS) و فرآیند VPD",
+        "tuition_details": "جزئیات شهریه، هزینه ترم و بورسیه / معافیت",
+        "official_links": "لینک‌های رسمی دانشگاه و DAAD",
+        "official_web": "وب‌سایت رسمی دانشگاه",
+        "daad_profile": "پروفایل در DAAD / Hochschulkompass",
+        "view_profile": "مشاهده پروفایل کامل و شرایط پذیرش ←",
+        "back_hub": "بازگشت به بانک دانشگاه‌های آلمان",
+        "cta_assess": "ارزیابی شانس پذیرش در این دانشگاه",
+        "cta_gpa": "تبدیل معدل به سیستم آلمان (فرمول باواریا)",
+        "cta_audit": "رزرو ارزیابی کتبی مدارک (€29)",
+        "faq_heading": "سوالات متداول درباره پذیرش این دانشگاه"
+      },
+      "faqs": [
+        {
+          "q": "آیا همه دانشگاه‌های دولتی آلمان برای دانشجویان غیراروپایی رایگان هستند؟",
+          "a": "در ۱۴ ایالت آلمان (مانند هامبورگ و نوردراین-وستفالن/آخن) تحصیل در دانشگاه‌های دولتی بدون شهریه است و فقط حدود ۳۰۰ تا ۳۴۰ یورو هزینه ترم پرداخت می‌شود. اما در ایالت بادن-وورتمبرگ (مانند دانشگاه هایدلبرگ: ۱,۵۰۰ یورو در ترم) و دانشگاه صنعتی مونیخ (TUM: بین ۲,۰۰۰ تا ۶,۰۰۰ یورو در ترم) شهریه Non-EU اعمال می‌شود."
+        },
+        {
+          "q": "گواهی VPD چیست و کدام دانشگاه‌ها آن را می‌خواهند؟",
+          "a": "گواهی VPD (Vorprüfungsdokumentation) سند رسمی بررسی اولیه مدارک و تبدیل معدل توسط Uni-Assist است که دانشگاه‌هایی مانند TUM و دانشگاه هامبورگ (در برخی رشته‌ها) پیش از ثبت‌نام نهایی در پورتال خود الزام می‌کنند."
+        },
+        {
+          "q": "ددلاین ترم زمستان و تابستان دانشگاه‌های آلمان چه زمانی است؟",
+          "a": "ددلاین استاندارد ترم زمستان ۱۵ جولای و ترم تابستان ۱۵ ژانویه است؛ اما بسیاری از رشته‌های ارشد بین‌المللی (در TUM، RWTH آخن و هایدلبرگ) ددلاین زودهنگام (۱ مارس تا ۳۱ می) دارند."
+        }
+      ]
+    },
+    "de": {
+      "meta_title": "Deutsche Universitäten Datenbank (Semesterbeitrag, Fristen & Zulassung 2026) | Sabke German",
+      "meta_desc": "Verifizierte Profile führender deutscher Universitäten: Universität Hamburg (UHH), TU München (TUM), RWTH Aachen und Universität Heidelberg mit Semesterbeiträgen, Studiengebühren, VPD-Regeln und Bewerbungsfristen.",
+      "meta_keywords": "Deutsche Universitäten, Universität Hamburg, TU München TUM, RWTH Aachen, Universität Heidelberg, Semesterbeitrag Studiengebühren Non-EU",
+      "breadcrumb": "Universitätsdatenbank Deutschland",
+      "eyebrow": "REFERENZDATENBANK DEUTSCHER UNIVERSITÄTEN • ZULETZT GEPRÜFT: NOVEMBER 2026",
+      "title": "Führende Deutsche Universitäten — Zulassung, Gebühren & Bewerbungsfristen",
+      "subtitle": "Detaillierte und geprüfte Informationen zu Semesterbeiträgen, Non-EU-Studiengebühren, englisch- und deutschsprachigen Studiengängen, Uni-Assist/VPD-Vorgaben und Fristen unserer 4 Referenzuniversitäten.",
+      "verified_badge": "Zuletzt geprüft: November 2026",
+      "reviewer_label": "Fachliche Prüfung & Verifizierung:",
+      "reviewer_val": "Sabke German Akademisches Beratungsteam (Berlin) — Abgeglichen mit DAAD & Hochschulkompass",
+      "labels": {
+        "city_state": "Stadt & Bundesland",
+        "type_status": "Hochschulform",
+        "semester_fee": "Semesterbeitrag",
+        "tuition_non_eu": "Studiengebühren (Nicht-EU)",
+        "deadlines": "Bewerbungsfristen (WiSe / SoSe)",
+        "vpd_portal": "Bewerbungsportal & VPD",
+        "popular_en": "Gefragte englischsprachige Studiengänge (Master / International)",
+        "popular_de": "Gefragte deutschsprachige Studiengänge (Bachelor / Master / Staatsexamen)",
+        "lang_vpd_req": "Sprachnachweise, Eignungstests (GRE/TestAS) & VPD-Verfahren",
+        "tuition_details": "Studiengebühren, Semesterbeitrag & Erlass-/Stipendienoptionen",
+        "official_links": "Offizielle Hochschul- & DAAD-Links",
+        "official_web": "Offizielle Website der Universität",
+        "daad_profile": "DAAD / Hochschulkompass Profil",
+        "view_profile": "Vollständiges Universitätsprofil & Zulassung ansehen →",
+        "back_hub": "Zurück zur Universitätsübersicht",
+        "cta_assess": "Zulassungschancen für diese Universität prüfen",
+        "cta_gpa": "Deutsche Note berechnen (Bayerische Formel)",
+        "cta_audit": "Dokumenten- & Eignungscheck buchen (€29)",
+        "faq_heading": "Häufige Fragen zur Bewerbung an dieser Universität"
+      },
+      "faqs": [
+        {
+          "q": "Erheben alle deutschen Universitäten Studiengebühren für Nicht-EU-Bewerber?",
+          "a": "Nein. In 14 von 16 Bundesländern (z. B. an der Universität Hamburg und der RWTH Aachen) gibt es keine allgemeinen Studiengebühren für Nicht-EU-Studierende (nur ca. 300–340 € Semesterbeitrag). Ausnahmen sind Baden-Württemberg (z. B. Universität Heidelberg mit 1.500 €/Semester) und die TU München (2.000–6.000 €/Semester)."
+        },
+        {
+          "q": "Was ist eine VPD von Uni-Assist?",
+          "a": "Die Vorprüfungsdokumentation (VPD) von Uni-Assist bestätigt die formale Hochschulzugangsberechtigung und die umgerechnete deutsche Durchschnittsnote (z. B. verpflichtend für internationale Bewerbungen an der TU München)."
+        },
+        {
+          "q": "Wann enden die Bewerbungsfristen für Winter- und Sommersemester?",
+          "a": "Die gesetzlichen Standardfristen sind der 15. Juli (Wintersemester) und der 15. Januar (Sommersemester). Viele internationale Masterstudiengänge an der RWTH Aachen, TUM und in Heidelberg schließen jedoch bereits zwischen dem 1. März und 31. Mai."
+        }
+      ]
+    },
+    "en": {
+      "meta_title": "German Universities Database (Tuition, Semester Fees & Deadlines 2026) | Sabke German",
+      "meta_desc": "Verified profiles of top German public universities: University of Hamburg (UHH), Technical University of Munich (TUM), RWTH Aachen University, and Heidelberg University—covering semester contributions, non-EU tuition rules, VPD, and deadlines.",
+      "meta_keywords": "German universities database, University of Hamburg UHH, Technical University of Munich TUM tuition, RWTH Aachen admission, Heidelberg University fees",
+      "breadcrumb": "German Universities Database",
+      "eyebrow": "OFFICIAL GERMAN UNIVERSITY DIRECTORY • LAST VERIFIED: NOVEMBER 2026",
+      "title": "Top German Public Universities — Admissions, Fees & Deadlines Guide",
+      "subtitle": "Compare verified Semesterbeitrag costs, non-EU tuition rules, English- and German-taught degree tracks, Uni-Assist VPD requirements, and winter/summer application deadlines across 4 flagship German universities.",
+      "verified_badge": "Last Verified: November 2026",
+      "reviewer_label": "E-E-A-T Academic Review & Verification:",
+      "reviewer_val": "Sabke German Berlin Academic Advisory Desk — Cross-verified against DAAD & Hochschulkompass",
+      "labels": {
+        "city_state": "City & Federal State",
+        "type_status": "Institution Status",
+        "semester_fee": "Semester Fee (Semesterbeitrag)",
+        "tuition_non_eu": "Non-EU Tuition Fee",
+        "deadlines": "Application Deadlines (Winter / Summer)",
+        "vpd_portal": "Application Portal & VPD",
+        "popular_en": "Popular English-Taught Programs",
+        "popular_de": "Popular German-Taught Programs",
+        "lang_vpd_req": "Language Certificates, Aptitude Tests (GRE/TestAS) & VPD Rules",
+        "tuition_details": "Semester Fee, Non-EU Tuition & Waiver / Scholarship Options",
+        "official_links": "Official University & DAAD Sources",
+        "official_web": "Official University Website",
+        "daad_profile": "DAAD / Hochschulkompass Directory",
+        "view_profile": "View Complete Admission Profile & Deadlines →",
+        "back_hub": "Back to German Universities Directory",
+        "cta_assess": "Check Your Eligibility for This University",
+        "cta_gpa": "Convert Your GPA (Modified Bavarian Formula)",
+        "cta_audit": "Book 48h Document Audit (€29)",
+        "faq_heading": "Frequently Asked Questions About Admission"
+      },
+      "faqs": [
+        {
+          "q": "Which German public universities charge non-EU tuition fees?",
+          "a": "Public universities in 14 of 16 German states (such as the University of Hamburg and RWTH Aachen) charge €0 general non-EU tuition fees—only a ~€300–€340 semester contribution. Exceptions include universities in Baden-Württemberg (such as Heidelberg University at €1,500/semester) and the Technical University of Munich (TUM at €2,000–€6,000/semester)."
+        },
+        {
+          "q": "Do I need a Uni-Assist VPD for all German universities?",
+          "a": "It depends on the university. TUM requires an official Uni-Assist VPD alongside its TUMonline application, whereas RWTH Aachen and Heidelberg University process international applications directly through their own portals (RWTHonline / heiCO)."
+        },
+        {
+          "q": "What are the standard German university application deadlines?",
+          "a": "Standard German deadlines are July 15 for the Winter Semester and January 15 for the Summer Semester, though many international Master's programs enforce earlier non-EU deadlines between March 1 and May 31."
+        }
+      ]
+    },
+    "az": {
+      "meta_title": "Almaniya Universitetləri Bazası (Təhsil Haqqı, Semestr Rüsumu və Son Tarixlər 2026) | Sabke German",
+      "meta_desc": "Almaniyanın aparıcı dövlət universitetlərinin rəsmi icmalı: Hamburq Universiteti (UHH), Münhen Texniki Universiteti (TUM), RWTH Aaxen və Heydelberq Universiteti — semestr rüsumları, Non-EU təhsil haqqı, VPD və son müraciət tarixləri.",
+      "meta_keywords": "Almaniya universitetləri, Hamburq Universiteti, Münhen Texniki Universiteti TUM, RWTH Aaxen, Heydelberq Universiteti, Almaniyada təhsil haqqı",
+      "breadcrumb": "Almaniya Universitetləri Bazası",
+      "eyebrow": "RƏSMİ ALMANİYA UNİVERSİTETLƏRİ KATALOQU • SON YOXLANIŞ: NOYABR 2026",
+      "title": "Almaniyanın Aparıcı Dövlət Universitetləri — Qəbul Şərtləri, Rüsumlar və Son Tarixlər",
+      "subtitle": "Almaniyanın 4 nüfuzlu dövlət universiteti üzrə semestr rüsumları (Semesterbeitrag), qeyri-Aİ təhsil haqqı qaydaları, İngilis və Alman dilli ixtisaslar, Uni-Assist/VPD tələbləri və müraciət tarixləri.",
+      "verified_badge": "Son Yoxlanış: Noyabr 2026",
+      "reviewer_label": "Akademik Yoxlama və Təsdiq (E-E-A-T):",
+      "reviewer_val": "Sabke German Berlin Akademik Komandası — DAAD və Hochschulkompass məlumatları əsasında",
+      "labels": {
+        "city_state": "Şəhər və Əyalət",
+        "type_status": "Universitet Statusu",
+        "semester_fee": "Semestr Rüsumu (Semesterbeitrag)",
+        "tuition_non_eu": "Qeyri-Aİ Təhsil Haqqı (Non-EU)",
+        "deadlines": "Son Müraciət Tarixləri (Qış / Yay)",
+        "vpd_portal": "Müraciət Portalı və VPD",
+        "popular_en": "Məşhur İngilis Dilli Proqramlar",
+        "popular_de": "Məşhur Alman Dilli Proqramlar",
+        "lang_vpd_req": "Dil Sertifikatları, İmtahanlar (GRE/TestAS) və VPD Qaydaları",
+        "tuition_details": "Semestr Rüsumu, Non-EU Təhsil Haqqı və Güzəşt / Təqaüd İmkanları",
+        "official_links": "Rəsmi Universitet və DAAD Keçidləri",
+        "official_web": "Universitetin Rəsmi Veb-saytı",
+        "daad_profile": "DAAD / Hochschulkompass Profili",
+        "view_profile": "Tam Universitet Profilinə və Qəbul Şərtlərinə Bax →",
+        "back_hub": "Universitetlər Kataloquna Qayıt",
+        "cta_assess": "Bu Universitet Üzrə Şansınızı Yoxlayın",
+        "cta_gpa": "Alman GPA Balınızı Hesablayın (Bavariya Formulu)",
+        "cta_audit": "48 Saatlıq Sənəd Yoxlanışı (€29)",
+        "faq_heading": "Bu Universitetə Qəbul Haqqında Tez-Tez Verilən Suallar"
+      },
+      "faqs": [
+        {
+          "q": "Almaniyanın bütün dövlət universitetləri qeyri-Aİ tələbələri üçün ödənişsizdir?",
+          "a": "16 əyalətin 14-də (məsələn, Hamburq Universiteti və RWTH Aaxen-də) təhsil haqqı €0-dır (yalnız ~€300–€340 semestr rüsumu). Lakin Baden-Vürtemberq əyalətində (Heydelberq Universiteti: semestrdə €1,500) və Münhen Texniki Universitetində (TUM: semestrdə €2,000–€6,000) Non-EU təhsil haqqı tətbiq edilir."
+        },
+        {
+          "q": "Uni-Assist VPD sənədi nədir?",
+          "a": "VPD (Vorprüfungsdokumentation) xarici diplomların və Alman GPA balının Uni-Assist tərəfindən rəsmi ilkin təsdiqidir (məsələn, TUM müraciətləri üçün məcburidir)."
+        },
+        {
+          "q": "Almaniya universitetlərində son müraciət tarixləri nə vaxtdır?",
+          "a": "Standart tarixlər Qış semestri üçün 15 İyul, Yay semestri üçün 15 Yanvardır; lakin bir çox beynəlxalq Magistr proqramlarında qeyri-Aİ namizədləri üçün son tarix 1 Mart – 31 May aralığındadır."
+        }
+      ]
+    }
+  },
+  "universities": [
+    {
+      "slug": "uhh",
+      "short_code": "UHH",
+      "official_url": "https://www.uni-hamburg.de",
+      "daad_url": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/",
+      "image": "/assets/images/hero-campus.jpg",
+      "last_verified": "2026-11",
+      "i18n": {
+        "fa": {
+          "name": "دانشگاه هامبورگ (Universität Hamburg — UHH)",
+          "city_state": "هامبورگ (Hamburg)",
+          "type_status": "دانشگاه دولتی و دانشگاه تراز اول (Exzellenzuniversität)",
+          "semester_fee": "حدود ۳۴۰ یورو در هر ترم (شامل Semesterticket حمل‌ونقل)",
+          "tuition_non_eu": "۰ یورو (بدون شهریه برای دانشجویان غیراروپایی)",
+          "deadlines": "ترم زمستان: ۱۵ جولای (برخی ارشدها ۱ می تا ۱۵ ژوئن) • ترم تابستان: ۱۵ ژانویه",
+          "vpd_portal": "پورتال STiNE دانشگاه هامبورگ (و VPD از Uni-Assist برای برخی مدارک خارج از اتحادیه اروپا)",
+          "tagline": "بزرگ‌ترین دانشگاه پژوهشی شمال آلمان با تحصیل کاملاً رایگان، دانشکده پزشکی تراز اول (UKE) و رشته‌های متنوع اقتصاد، حقوق و علوم پایه.",
+          "overview": "دانشگاه هامبورگ (Universität Hamburg - UHH) یکی از ۱۱ دانشگاه ممتاز آلمان (University of Excellence) است که بیش از ۴۳,۰۰۰ دانشجو دارد. برخلاف مونیخ (TUM) یا ایالت بادن-وورتمبرگ، دانشگاه هامبورگ هیچ‌گونه شهریه‌ای از دانشجویان غیراروپایی (Non-EU) دریافت نمی‌کند و دانشجویان تنها حدود ۳۴۰ یورو هزینه خدمات ترم و بلیط حمل‌ونقل پرداخت می‌کنند.",
+          "popular_en": [
+            "M.Sc. Economics & Politics / European and European Legal Studies",
+            "M.Sc. Integrated Climate System Sciences (ICSS) & Atmospheric Science",
+            "M.Sc. Intelligent Adaptive Systems (Computer Science / AI)",
+            "M.Sc. Molecular Life Sciences & Marine Ecosystem Sciences"
+          ],
+          "popular_de": [
+            "پزشکی عمومی و دندانپزشکی (Humanmedizin & Zahnmedizin در بیمارستان دانشگاهی UKE)",
+            "حقوق (Rechtswissenschaft — Staatsexamen) و مدیریت کسب‌وکار (BWL)",
+            "کارشناسی و ارشد انفورماتیک (Informatik)، فیزیک و روانشناسی",
+            "علوم تربیتی، جامعه‌شناسی و اقتصاد اجتماعی (Sozialökonomie — WiSo)"
+          ],
+          "lang_vpd_req": "برای رشته‌های آلمانی‌زبان مدرک آلمانی سطح C1 (مانند TestDaF 4x4، DSH-2 یا telc C1 Hochschule) و برای رشته‌های انگلیسی‌زبان مدرک IELTS 6.5+ یا TOEFL iBT 90+ الزامی است. ثبت‌نام اصلی از طریق سامانه STiNE دانشگاه انجام می‌شود (در رشته‌های کارشناسی و پزشکی بررسی اولیه VPD از طریق Uni-Assist مورد نیاز است).",
+          "tuition_details": "تحصیل در دانشگاه هامبورگ در مقاطع کارشناسی، کارشناسی ارشد و دکتری برای دانشجویان ایرانی و بین‌المللی بدون شهریه (۰ یورو) است. هزینه خدمات ترم (Semesterbeitrag) حدود ۳۴۰ یورو در هر ترم است که شامل بلیط رایگان حمل‌ونقل عمومی هامبورگ (Deutschlandsemesterticket) می‌شود.",
+          "faqs": [
+            {
+              "q": "آیا دانشگاه هامبورگ از دانشجویان غیراروپایی شهریه می‌گیرد؟",
+              "a": "خیر، ایالت هامبورگ هیچ شهریه‌ای برای دانشجویان بین‌المللی (Non-EU) در مقاطع کارشناسی و ارشد وضع نکرده است و تنها حدود ۳۴۰ یورو هزینه ترم پرداخت می‌شود."
+            },
+            {
+              "q": "نحوه اپلای به دانشگاه هامبورگ چگونه است؟",
+              "a": "اپلیکیشن‌ها از طریق پورتال اختصاصی دانشگاه هامبورگ به نام STiNE ثبت می‌شوند. برای متقاضیان دارای دیپلم یا مدرک خارج از اتحادیه اروپا در مقاطع کارشناسی/پزشکی، اخذ گواهی VPD از Uni-Assist نیز الزامی است."
+            },
+            {
+              "q": "ددلاین اپلای دانشگاه هامبورگ چه تاریخی است؟",
+              "a": "برای اکثر رشته‌های کارشناسی و NC ترم زمستان از ۱ ژوئن تا ۱۵ جولای (و ترم تابستان ۱ دسامبر تا ۱۵ ژانویه) است؛ اما بسیاری از رشته‌های کارشناسی ارشد بین‌المللی بازه اپلای زودهنگام (۱۵ فوریه تا ۳۱ مارس یا ۱ می تا ۱۵ ژوئن) دارند."
+            }
+          ]
+        },
+        "de": {
+          "name": "Universität Hamburg (UHH)",
+          "city_state": "Hamburg (Freie und Hansestadt Hamburg)",
+          "type_status": "Staatliche Exzellenzuniversität",
+          "semester_fee": "ca. 340 € pro Semester (inkl. Deutschlandsemesterticket)",
+          "tuition_non_eu": "0 € (Keine allgemeinen Studiengebühren für Nicht-EU-Studierende)",
+          "deadlines": "Wintersemester: 15. Juli (Master teils 31. März / 15. Juni) • Sommersemester: 15. Januar",
+          "vpd_portal": "STiNE-Bewerbungsportal (ggf. mit Uni-Assist VPD für Drittstaaten-Abschlüsse)",
+          "tagline": "Größte Forschungsuniversität Norddeutschlands und Exzellenzuniversität ohne Studiengebühren für internationale Studierende.",
+          "overview": "Die Universität Hamburg (UHH) zählt zu den führenden deutschen Exzellenzuniversitäten mit über 43.000 Studierenden. Besonders attraktiv für internationale Bewerber: In Hamburg fallen keine Studiengebühren für Nicht-EU-Studierende an – lediglich der reguläre Semesterbeitrag von rund 340 € inklusive ÖPNV-Ticket.",
+          "popular_en": [
+            "M.Sc. Economics & Politics",
+            "M.Sc. Integrated Climate System Sciences (ICSS)",
+            "M.Sc. Intelligent Adaptive Systems (Informatik / KI)",
+            "M.Sc. Molecular Life Sciences & Ocean and Climate Physics"
+          ],
+          "popular_de": [
+            "Humanmedizin & Zahnmedizin (Universitätsklinikum Hamburg-Eppendorf — UKE)",
+            "Rechtswissenschaft (Staatsexamen) & Betriebswirtschaftslehre (BWL)",
+            "Informatik, Physik, Psychologie & Mathematik",
+            "Sozialökonomie & Politikwissenschaft (WiSo-Fakultät)"
+          ],
+          "lang_vpd_req": "Deutschsprachige Studiengänge erfordern Deutsch C1 (TestDaF 4x4, DSH-2 oder telc C1 Hochschule); englischsprachige Masterprogramme meist IELTS 6.5+ oder TOEFL iBT 90+. Die Bewerbung erfolgt über das STiNE-Portal (bei grundständigen Studiengängen mit ausländischem Abschluss zusätzlich VPD über Uni-Assist).",
+          "tuition_details": "0 € Studiengebühren für Erststudierende im Bachelor und konsekutiven Master (auch aus Nicht-EU-Staaten). Der Semesterbeitrag beträgt ca. 340 € pro Semester und beinhaltet das Deutschlandsemesterticket.",
+          "faqs": [
+            {
+              "q": "Erhebt die Universität Hamburg Studiengebühren für Nicht-EU-Bewerber?",
+              "a": "Nein, an der Universität Hamburg gibt es keine allgemeinen Studiengebühren für internationale Studierende aus Nicht-EU-Ländern. Es fällt nur der Semesterbeitrag von ca. 340 € an."
+            },
+            {
+              "q": "Über welches Portal bewirbt man sich an der UHH?",
+              "a": "Alle Bewerbungen laufen über das hochschuleigene Portal STiNE. Bewerber mit Schul- oder Studienabschlüssen außerhalb der EU benötigen für viele Bachelor- und Staatsexamensfächer vorab eine VPD von Uni-Assist."
+            },
+            {
+              "q": "Wann sind die Bewerbungsfristen an der Universität Hamburg?",
+              "a": "Für grundständige Studiengänge endet die Frist am 15. Juli (WiSe) bzw. 15. Januar (SoSe). Zahlreiche internationale Masterstudiengänge haben abweichende Fristen (z. B. 15. Februar bis 31. März oder 1. Mai bis 15. Juni)."
+            }
+          ]
+        },
+        "en": {
+          "name": "University of Hamburg (Universität Hamburg — UHH)",
+          "city_state": "Hamburg (City-State of Hamburg)",
+          "type_status": "Public University of Excellence (Exzellenzuniversität)",
+          "semester_fee": "~€340 per semester (includes public transit Semesterticket)",
+          "tuition_non_eu": "€0 (No general non-EU tuition fees)",
+          "deadlines": "Winter: July 15 (some Master's March 31 / June 15) • Summer: January 15",
+          "vpd_portal": "STiNE Online Portal (+ Uni-Assist VPD for specific non-EU undergraduate tracks)",
+          "tagline": "Northern Germany's flagship University of Excellence offering tuition-free degrees in Medicine (UKE), Economics (WiSo), Law, Climate Sciences, and AI.",
+          "overview": "The University of Hamburg (UHH) is one of Germany's official Universities of Excellence and the largest research institution in Northern Germany. Unlike universities in Baden-Württemberg or TUM in Munich, UHH charges €0 non-EU tuition fees—international students only pay the ~€340 semester contribution covering administrative services and Hamburg public transportation.",
+          "popular_en": [
+            "M.Sc. Economics & Politics",
+            "M.Sc. Integrated Climate System Sciences (ICSS)",
+            "M.Sc. Intelligent Adaptive Systems (AI & Robotics)",
+            "M.Sc. Molecular Life Sciences & Ocean and Climate Physics"
+          ],
+          "popular_de": [
+            "Medicine & Dentistry (Humanmedizin & Zahnmedizin at UKE Medical Center)",
+            "Law (Rechtswissenschaft) & Business Administration (BWL)",
+            "Computer Science (Informatik), Physics, Psychology & Mathematics",
+            "Socioeconomics & Political Science (WiSo Faculty)"
+          ],
+          "lang_vpd_req": "German-taught tracks require German C1 (TestDaF 4x4, DSH-2, or telc C1 Hochschule); English-taught Master's tracks typically require IELTS 6.5+ or TOEFL iBT 90+. Applications are submitted via UHH's STiNE portal (non-EU Bachelor/Medicine applicants must also obtain a Uni-Assist VPD).",
+          "tuition_details": "€0 tuition fees for both EU and non-EU international students across Bachelor's, consecutive Master's, and PhD programs. The mandatory semester contribution (Semesterbeitrag) is approximately €340 per semester, which includes the nationwide Deutschlandsemesterticket transit pass.",
+          "faqs": [
+            {
+              "q": "Does the University of Hamburg charge tuition fees to non-EU students?",
+              "a": "No. The University of Hamburg charges €0 general tuition fees to non-EU international students; you only pay the ~€340 semester contribution each semester."
+            },
+            {
+              "q": "How do international students apply to the University of Hamburg?",
+              "a": "Applications are submitted online via UHH's STiNE portal. Non-EU applicants for Bachelor's and State Exam (Medicine/Law) programs must also request a VPD pre-check certificate from Uni-Assist."
+            },
+            {
+              "q": "What are the application deadlines at the University of Hamburg?",
+              "a": "Standard deadlines are July 15 for the Winter Semester and January 15 for the Summer Semester, while several international Master's programs enforce earlier windows (February 15 – March 31 or May 1 – June 15)."
+            }
+          ]
+        },
+        "az": {
+          "name": "Hamburq Universiteti (Universität Hamburg — UHH)",
+          "city_state": "Hamburq (Hamburg)",
+          "type_status": "Dövlət Mükəmməllik Universiteti (Exzellenzuniversität)",
+          "semester_fee": "Semestr üzrə ~€340 (nəqliyyat bileti daxil)",
+          "tuition_non_eu": "€0 (Qeyri-Aİ tələbələri üçün təhsil haqqı yoxdur)",
+          "deadlines": "Qış: 15 İyul (bəzi Magistr proqramları 31 Mart / 15 İyun) • Yay: 15 Yanvar",
+          "vpd_portal": "STiNE Portalı (bakalavr/tibb üzrə qeyri-Aİ diplomları üçün Uni-Assist VPD ilə)",
+          "tagline": "Şimali Almaniyanın ən böyük dövlət tədqiqat universiteti — €0 təhsil haqqı, güclü Tibb (UKE), İqtisadiyyat (WiSo), Hüquq və İT proqramları.",
+          "overview": "Hamburq Universiteti (UHH) Almaniyanın 11 rəsmi Mükəmməllik Universitetindən (Exzellenzuniversität) biridir. Xarici tələbələr üçün ən böyük üstünlüyü təhsil haqqının €0 olmasıdır — tələbələr yalnız ictimai nəqliyyat biletini də əhatə edən ~€340 semestr rüsumu ödəyirlər.",
+          "popular_en": [
+            "M.Sc. Economics & Politics",
+            "M.Sc. Integrated Climate System Sciences (ICSS)",
+            "M.Sc. Intelligent Adaptive Systems (Süni İntellekt və İT)",
+            "M.Sc. Molecular Life Sciences & Ocean and Climate Physics"
+          ],
+          "popular_de": [
+            "Ümumi Tibb və Stomatologiya (UKE Universitet Klinikası)",
+            "Hüquq (Rechtswissenschaft) və Biznesin İdarə Edilməsi (BWL)",
+            "İnformatika, Fizika, Psixologiya və Riyaziyyat",
+            "Sosial İqtisadiyyat və Politologiya (WiSo Fakültəsi)"
+          ],
+          "lang_vpd_req": "Alman dilli ixtisaslar üçün Alman dili C1 (TestDaF 4x4, DSH-2 və ya telc C1 Hochschule), İngilis dilli Magistr proqramları üçün IELTS 6.5+ və ya TOEFL iBT 90+ tələb olunur. Müraciətlər STiNE portalı üzərindən edilir (Bakalavr və Tibb üçün əlavə olaraq Uni-Assist VPD tələb olunur).",
+          "tuition_details": "Bakalavr və Magistratura pillələrində qeyri-Aİ tələbələri üçün təhsil haqqı €0-dır. Semestr rüsumu (Semesterbeitrag) təxminən €340 təşkil edir və Hamburq ictimai nəqliyyat biletini əhatə edir.",
+          "faqs": [
+            {
+              "q": "Hamburq Universitetində xarici tələbələr üçün təhsil haqqı varmı?",
+              "a": "Xeyr, Hamburq Universitetində qeyri-Aİ tələbələri üçün təhsil haqqı €0-dır; yalnız semestrdə ~€340 inzibati və nəqliyyat rüsumu ödənilir."
+            },
+            {
+              "q": "Hamburq Universitetinə müraciət necə edilir?",
+              "a": "Müraciətlər universitetin STiNE onlayn portalı vasitəsilə göndərilir. Bakalavr və Tibb müraciətçiləri əvvəlcə Uni-Assist-dən VPD sənədi almalıdırlar."
+            },
+            {
+              "q": "Son müraciət tarixləri nə vaxtdır?",
+              "a": "Standart son tarix Qış semestri üçün 15 İyul, Yay semestri üçün 15 Yanvardır; lakin bir sıra İngilis dilli Magistr proqramlarında müraciətlər 31 Mart və ya 15 İyunda bağlanır."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tum",
+      "short_code": "TUM",
+      "official_url": "https://www.tum.de",
+      "daad_url": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/",
+      "image": "/assets/images/hero-campus.jpg",
+      "last_verified": "2026-11",
+      "i18n": {
+        "fa": {
+          "name": "دانشگاه صنعتی مونیخ (Technische Universität München — TUM)",
+          "city_state": "مونیخ، گارشینگ و هایلبرون • ایالت بایرن (Bayern)",
+          "type_status": "دانشگاه صنعتی دولتی (عضو TU9 و Exzellenzuniversität)",
+          "semester_fee": "۸۵ یورو هزینه اتحادیه دانشجویی در هر ترم (به علاوه بلیط حمل‌ونقل اختیاری)",
+          "tuition_non_eu": "۲,۰۰۰ تا ۳,۰۰۰ یورو/ترم (کارشناسی) • ۴,۰۰۰ تا ۶,۰۰۰ یورو/ترم (ارشد) + گزینه بورسیه و معافیت",
+          "deadlines": "ترم زمستان: ۳۱ می (اکثر ارشدها و کارشناسی: ۱۵ جولای) • ترم تابستان: ۳۰ نوامبر / ۱۵ ژانویه",
+          "vpd_portal": "پورتال TUMonline + الزام گواهی VPD از Uni-Assist برای تمام مدارک خارج از آلمان",
+          "tagline": "رتبه اول دانشگاه‌های صنعتی آلمان و اتحادیه اروپا در مهندسی، هوش مصنوعی، علوم کامپیوتر و مدیریت؛ همراه با برنامه بورسیه و معافیت شهریه.",
+          "overview": "دانشگاه صنعتی مونیخ (TUM) عضو ائتلاف TU9 و برترین دانشگاه فنی آلمان در رتبه‌بندی‌های جهانی (QS و THE) است. توجه مهم حقوقی و مالی: از ترم زمستان ۲۰۲۴/۲۰۲۵، دانشگاه TUM بر اساس قانون نوآوری آموزش عالی بایرن از دانشجویان جدیدالورود غیراروپایی (Non-EU) شهریه دریافت می‌کند، اما همزمان سیستم معافیت از شهریه بر اساس نیاز مالی (Need-based Waiver) و بورسیه‌های شایستگی (Merit Scholarships) را ارائه می‌دهد.",
+          "popular_en": [
+            "M.Sc. Informatics (Computer Science), Data Engineering & Analytics, Robotics / AI",
+            "M.Sc. Management & Technology (TUM-BWL) & Finance and Information Management",
+            "M.Sc. Electrical Engineering and Information Technology & Aerospace",
+            "M.Sc. Biomedical Engineering and Medical Physics & Sustainable Resource Management"
+          ],
+          "popular_de": [
+            "کارشناسی مهندسی مکانیک (Maschinenwesen)، مهندسی برق و علوم کامپیوتر (Informatik)",
+            "کارشناسی مدیریت و فناوری (TUM-BWL) و مهندسی صنایع",
+            "پزشکی عمومی (Humanmedizin با همکاری کلینیک Rechts der Isar)",
+            "معماری، مهندسی عمران و علوم تغذیه و بیوتکنولوژی"
+          ],
+          "lang_vpd_req": "تمامی متقاضیانی که مدرک دیپلم یا کارشناسی خود را خارج از آلمان دریافت کرده‌اند، باید ابتدا در پورتال TUMonline ثبت‌نام کرده و همزمان درخواست گواهی VPD را در سامانه Uni-Assist ثبت نمایند. برای رشته‌های انگلیسی‌زبان مدرک IELTS 6.5+ یا TOEFL iBT 88+ (و در برخی رشته‌های مهندسی/کامپیوتر از ایران و کشورهای غیراروپایی نمره GRE General) و برای رشته‌های آلمانی مدرک C1 الزامی است.",
+          "tuition_details": "شهریه دانشجویان غیراروپایی (Non-EU) در TUM برای کارشناسی ۲,۰۰۰ یا ۳,۰۰۰ یورو در هر ترم و برای کارشناسی ارشد ۴,۰۰۰ یا ۶,۰۰۰ یورو در هر ترم است (به علاوه ۸۵ یورو هزینه پایه اتحادیه دانشجویی). با این حال، دانشجویانی که از طریق Studienkolleg آلمان وارد شوند یا واجد شرایط بورسیه‌های شایستگی (Merit-based) و معافیت‌های مالی TUM باشند، می‌توانند تا ۱۰۰٪ معافیت شهریه دریافت کنند.",
+          "faqs": [
+            {
+              "q": "شهریه دانشگاه صنعتی مونیخ (TUM) برای دانشجویان ایرانی چقدر است؟",
+              "a": "برای دانشجویان جدیدالورود با مدرک خارج از اتحادیه اروپا، شهریه کارشناسی ۲,۰۰۰ تا ۳,۰۰۰ یورو در ترم و کارشناسی ارشد ۴,۰۰۰ تا ۶,۰۰۰ یورو در ترم به علاوه ۸۵ یورو هزینه اتحادیه دانشجویی است."
+            },
+            {
+              "q": "آیا امکان معافیت از شهریه TUM وجود دارد؟",
+              "a": "بله، TUM برنامه‌های معافیت شهریه بر اساس وضعیت مالی (Need-based waivers) و بورسیه‌های معدل برتر (Merit scholarships) دارد. همچنین فارغ‌التحصیلان کالج‌های Studienkolleg آلمان در برخی موارد از شهریه کارشناسی معاف هستند."
+            },
+            {
+              "q": "آیا برای اپلای به TUM گرفتن VPD از Uni-Assist اجباری است؟",
+              "a": "بله، شما باید پیش از پایان ددلاین رشته (مثلاً ۳۱ می برای ارشد)، هم اپلیکیشن TUMonline را سابمیت کنید و هم درخواست VPD را در Uni-Assist ثبت کرده باشید."
+            }
+          ]
+        },
+        "de": {
+          "name": "Technische Universität München (TUM)",
+          "city_state": "München, Garching & Heilbronn • Bayern",
+          "type_status": "Staatliche Technische Universität (TU9 & Exzellenzuniversität)",
+          "semester_fee": "85 € Studentenwerksbeitrag pro Semester (zzgl. optionalem Semesterticket)",
+          "tuition_non_eu": "2.000–3.000 €/Semester (Bachelor) • 4.000–6.000 €/Semester (Master) + Erlass-/Stipendienoptionen",
+          "deadlines": "Wintersemester: 31. Mai (Master) / 15. Juli (Bachelor) • Sommersemester: 30. November / 15. Januar",
+          "vpd_portal": "TUMonline-Portal + verpflichtende Uni-Assist VPD für internationale Abschlüsse",
+          "tagline": "Deutschlands führende Technische Universität (TU9) für Informatik, Ingenieurwesen, KI und Management.",
+          "overview": "Die Technische Universität München (TUM) belegt regelmäßig Spitzenplätze in europäischen und weltweiten Hochschulrankings. Wichtiger Hinweis zu den Kosten: Die TUM erhebt für internationale Studierende aus Nicht-EU-Staaten Studiengebühren (2.000–6.000 € pro Semester je nach Studiengang) zuzüglich 85 € Grundbeitrag, bietet jedoch umfangreiche Gebührenerlasse (Waiver) und Leistungsstipendien an.",
+          "popular_en": [
+            "M.Sc. Informatics, Data Engineering & Analytics, Robotics / AI",
+            "M.Sc. Management & Technology (TUM-BWL) & Finance and Information Management",
+            "M.Sc. Electrical Engineering and Information Technology & Aerospace",
+            "M.Sc. Biomedical Engineering and Medical Physics"
+          ],
+          "popular_de": [
+            "B.Sc. Informatik, Maschinenwesen & Elektrotechnik",
+            "B.Sc. Management and Technology (TUM-BWL)",
+            "Humanmedizin (Klinikum rechts der Isar)",
+            "Architektur, Bauingenieurwesen & Brauwesen/Lebensmitteltechnologie"
+          ],
+          "lang_vpd_req": "Internationale Bewerber müssen sich fristgerecht in TUMonline bewerben und parallel eine Vorprüfungsdokumentation (VPD) bei Uni-Assist beantragen. Englischsprachige Master erfordern IELTS 6.5+ oder TOEFL iBT 88+ (sowie bei bestimmten Fakultäten einen GRE-Nachweis); deutschsprachige Studiengänge erfordern Deutsch C1.",
+          "tuition_details": "Studiengebühren für Nicht-EU-Studierende: 2.000 € oder 3.000 € pro Semester im Bachelor sowie 4.000 € oder 6.000 € pro Semester im Master, jeweils zzgl. 85 € Studentenwerksbeitrag. Über einkommensabhängige Gebührenerlasse (Need-based Waivers) und Leistungsstipendien (Merit Scholarships) können die Gebühren erlassen werden.",
+          "faqs": [
+            {
+              "q": "Wie hoch sind die Studiengebühren an der TU München für Nicht-EU-Studierende?",
+              "a": "Im Bachelor betragen die Gebühren 2.000 € bis 3.000 € pro Semester, im Master 4.000 € bis 6.000 € pro Semester zuzüglich 85 € Studentenwerksbeitrag."
+            },
+            {
+              "q": "Gibt es an der TUM Stipendien oder Gebührenerlasse?",
+              "a": "Ja, die TUM vergibt sowohl bedarfsorientierte Gebührenerlasse (Need-based Waivers) als auch leistungsbasierte Stipendien für Bewerber mit sehr gutem Notenschnitt."
+            },
+            {
+              "q": "Ist die VPD von Uni-Assist für die TUM Pflicht?",
+              "a": "Ja, alle Bewerber mit ausländischer Hochschulzugangsberechtigung bzw. ausländischem Bachelorabschluss müssen vor Ablauf der Bewerbungsfrist die VPD bei Uni-Assist beantragen und in TUMonline bestätigen."
+            }
+          ]
+        },
+        "en": {
+          "name": "Technical University of Munich (Technische Universität München — TUM)",
+          "city_state": "Munich, Garching & Heilbronn • Bavaria (Bayern)",
+          "type_status": "Public Technical University (TU9 Member & University of Excellence)",
+          "semester_fee": "€85 Student Union fee per semester (+ optional Deutschlandticket transit pass)",
+          "tuition_non_eu": "€2,000–€3,000/semester (Bachelor's) • €4,000–€6,000/semester (Master's) + Waiver options",
+          "deadlines": "Winter: May 31 (Master's) / July 15 (Bachelor's) • Summer: November 30 / January 15",
+          "vpd_portal": "TUMonline Portal + Mandatory Uni-Assist VPD for all non-German degrees",
+          "tagline": "Germany's #1 ranked technical university (TU9) for Computer Science, AI, Engineering, and Management & Technology.",
+          "overview": "The Technical University of Munich (TUM) is consistently ranked as the top technical university in Germany and the European Union. Important tuition note: Under the Bavarian Higher Education Innovation Act, TUM charges non-EU tuition fees (€2,000–€3,000/semester for Bachelor's and €4,000–€6,000/semester for Master's plus an €85 Student Union fee), while offering structured merit scholarships and need-based tuition waivers.",
+          "popular_en": [
+            "M.Sc. Informatics, Data Engineering & Analytics, Robotics / Cognition / Intelligence",
+            "M.Sc. Management & Technology (TUM-BWL) & Finance and Information Management (FIM)",
+            "M.Sc. Electrical Engineering and Information Technology & Aerospace Engineering",
+            "M.Sc. Biomedical Engineering and Medical Physics"
+          ],
+          "popular_de": [
+            "B.Sc. Informatics, Mechanical Engineering (Maschinenwesen) & Electrical Engineering",
+            "B.Sc. Management and Technology (TUM-BWL)",
+            "Medicine (Humanmedizin at Klinikum rechts der Isar)",
+            "Architecture, Civil Engineering & Life Sciences"
+          ],
+          "lang_vpd_req": "All international degree holders must submit their application via TUMonline and simultaneously apply for a VPD certificate via Uni-Assist before the deadline. English-taught Master's tracks require IELTS 6.5+ or TOEFL iBT 88+ (plus a competitive GRE General score for Informatics and Engineering applicants from non-EU countries); German tracks require C1 German.",
+          "tuition_details": "Non-EU tuition fees are €2,000–€3,000/semester for Bachelor's programs and €4,000–€6,000/semester for Master's programs, plus the €85 Student Union fee. TUM provides need-based tuition waivers, merit-based international scholarships, and exemptions for applicants who earned their HZB via a German Studienkolleg.",
+          "faqs": [
+            {
+              "q": "How much are non-EU tuition fees at TUM?",
+              "a": "Non-EU students pay €2,000–€3,000 per semester for Bachelor's programs and €4,000–€6,000 per semester for Master's programs, plus the mandatory €85 Student Union fee."
+            },
+            {
+              "q": "Does TUM offer tuition waivers for international students?",
+              "a": "Yes. TUM offers both need-based tuition fee waivers and merit-based scholarships for high-achieving non-EU applicants, as well as exemptions for graduates of German Studienkollegs."
+            },
+            {
+              "q": "How does the Uni-Assist VPD deadline work at TUM?",
+              "a": "You must submit your TUMonline application AND apply for your Uni-Assist VPD before the program deadline (typically May 31 for Winter Master's programs), even if Uni-Assist issues the final VPD document slightly later."
+            }
+          ]
+        },
+        "az": {
+          "name": "Münhen Texniki Universiteti (Technische Universität München — TUM)",
+          "city_state": "Münhen, Qarxinq və Haylbronn • Bavariya (Bayern)",
+          "type_status": "Dövlət Texniki Universiteti (TU9 Üzvü və Exzellenzuniversität)",
+          "semester_fee": "Semestrdə €85 Tələbə İttifaqı rüsumu (+ istəyə bağlı nəqliyyat bileti)",
+          "tuition_non_eu": "€2,000–€3,000/semestr (Bakalavr) • €4,000–€6,000/semestr (Magistr) + Təqaüd/Güzəşt imkanı",
+          "deadlines": "Qış: 31 May (Magistr) / 15 İyul (Bakalavr) • Yay: 30 Noyabr / 15 Yanvar",
+          "vpd_portal": "TUMonline Portalı + Xarici diplomlar üçün məcburi Uni-Assist VPD",
+          "tagline": "İnformatika, Süni İntellekt, Mühəndislik və Menecment sahəsində Almaniyanın və Avropa İttifaqının 1 nömrəli texniki universiteti.",
+          "overview": "Münhen Texniki Universiteti (TUM) dünya reytinqlərində Almaniyanın 1-ci universitetidir. Maliyyə qeydi: TUM qeyri-Aİ (Non-EU) tələbələri üçün Bakalavrda semestrdə €2,000–€3,000, Magistraturada isə €4,000–€6,000 təhsil haqqı (+ €85 Tələbə İttifaqı rüsumu) tətbiq edir, lakin yüksək GPA və ya maliyyə ehtiyacı əsasında təhsil haqqından azadolma (Waiver) təqdim edir.",
+          "popular_en": [
+            "M.Sc. Informatics, Data Engineering & Analytics, Robotics / AI",
+            "M.Sc. Management & Technology (TUM-BWL) & Finance and Information Management",
+            "M.Sc. Electrical Engineering and Information Technology & Aerospace",
+            "M.Sc. Biomedical Engineering and Medical Physics"
+          ],
+          "popular_de": [
+            "B.Sc. İnformatika, Maşınqayırma (Maschinenwesen) və Elektrotexnika",
+            "B.Sc. Management and Technology (TUM-BWL)",
+            "Ümumi Tibb (Klinikum rechts der Isar)",
+            "Memarlıq, İnşaat Mühəndisliyi və Biotexnologiya"
+          ],
+          "lang_vpd_req": "Bütün xarici namizədlər son tarixdən əvvəl həm TUMonline portalında müraciət etməli, həm də Uni-Assist vasitəsilə VPD sifariş etməlidirlər. İngilis dilli Magistr proqramları üçün IELTS 6.5+ və ya TOEFL iBT 88+ (bəzi mühəndislik/İT proqramlarında GRE balı), Alman dilli proqramlar üçün C1 tələb olunur.",
+          "tuition_details": "Qeyri-Aİ tələbələri üçün təhsil haqqı Bakalavrda €2,000–€3,000/semestr, Magistraturada €4,000–€6,000/semestr + €85 semestr rüsumudur. TUM ehtiyac əsaslı güzəştlər (Need-based waivers), yüksək GPA təqaüdləri və Alman Studienkolleg məzunları üçün azadolma imkanları təklif edir.",
+          "faqs": [
+            {
+              "q": "TUM-da qeyri-Aİ tələbələri üçün təhsil haqqı nə qədərdir?",
+              "a": "Bakalavr üzrə semestrdə €2,000–€3,000, Magistratura üzrə €4,000–€6,000 və əlavə olaraq €85 Tələbə İttifaqı rüsumu təşkil edir."
+            },
+            {
+              "q": "TUM-da təhsil haqqından azad olmaq mümkündürmü?",
+              "a": "Bəli, TUM həm maliyyə ehtiyacına görə təhsil haqqı güzəştləri (Waiver), həm də yüksək akademik göstəricilərə görə təqaüdlər verir."
+            },
+            {
+              "q": "TUM üçün Uni-Assist VPD məcburidirmi?",
+              "a": "Bəli, son müraciət tarixinə (məsələn, Magistr üçün 31 May) qədər həm TUMonline ərizəsi tamamlanmalı, həm də Uni-Assist-də VPD müraciəti edilməlidir."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "rwth-aachen",
+      "short_code": "RWTH",
+      "official_url": "https://www.rwth-aachen.de",
+      "daad_url": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/",
+      "image": "/assets/images/hero-campus.jpg",
+      "last_verified": "2026-11",
+      "i18n": {
+        "fa": {
+          "name": "دانشگاه صنعتی آخن (RWTH Aachen University)",
+          "city_state": "آخن • ایالت نوردراین-وستفالن (Nordrhein-Westfalen — NRW)",
+          "type_status": "دانشگاه صنعتی دولتی (عضو TU9 و Exzellenzuniversität)",
+          "semester_fee": "حدود ۳۰۰ یورو در هر ترم (شامل Semesterticket سراسر ایالت NRW)",
+          "tuition_non_eu": "۰ یورو (بدون شهریه در رشته‌های دولتی برای دانشجویان غیراروپایی)",
+          "deadlines": "ارشد غیراروپایی (Non-EU): ۱ مارس (زمستان) / ۱ سپتامبر (تابستان) • کارشناسی: ۱۵ جولای",
+          "vpd_portal": "پورتال مستقیم RWTHonline (بدون نیاز به VPD از Uni-Assist)",
+          "tagline": "قطب مهندسی مکانیک، برق، خودرو و علوم کامپیوتر اروپا با تحصیل رایگان (۰ یورو شهریه) و ارتباط مستقیم با صنایع بزرگ آلمان.",
+          "overview": "دانشگاه RWTH آخن بزرگ‌ترین دانشگاه صنعتی آلمان از نظر جذب بودجه پژوهشی صنعتی و عضو برجسته ائتلاف TU9 است. مزیت فوق‌العاده RWTH آخن نسبت به TUM این است که در ایالت نوردراین-وستفالن (NRW) واقع شده و هیچ شهریه‌ای از دانشجویان غیراروپایی در رشته‌های دولتی دریافت نمی‌کند (فقط حدود ۳۰۰ یورو هزینه خدمات ترم و بلیط حمل‌ونقل). نکته بسیار مهم: ددلاین ارشد برای متقاضیان غیراروپایی بسیار زودهنگام است (۱ مارس برای ترم زمستان و ۱ سپتامبر برای ترم تابستان).",
+          "popular_en": [
+            "M.Sc. Computer Science, Data Science & Software Systems Engineering",
+            "M.Sc. Electrical Engineering, Information Technology and Computer Engineering (EEIT)",
+            "M.Sc. Automotive Engineering, Robotic Systems & Production Systems Engineering",
+            "M.Sc. Simulation Sciences, Materials Engineering & Sustainable Energy Supply"
+          ],
+          "popular_de": [
+            "کارشناسی و ارشد مهندسی مکانیک (Maschinenbau) و مهندسی صنایع (Wirtschaftsingenieurwesen)",
+            "مهندسی برق، مهندسی عمران و مهندسی شیمی/مواد",
+            "علوم کامپیوتر (Informatik)، فیزیک و ریاضیات",
+            "پزشکی عمومی و دندانپزشکی (Modellstudiengang Medizin در بیمارستان دانشگاهی آخن)"
+          ],
+          "lang_vpd_req": "اپلیکیشن RWTH آخن مستقیماً در پورتال RWTHonline ثبت می‌شود و نیازی به Uni-Assist نیست. توجه مهم: برای پذیرش در اکثر رشته‌های کارشناسی ارشد مهندسی و علوم کامپیوتر، متقاضیان غیراروپایی (از جمله ایران و آذربایجان) علاوه بر مدرک IELTS 6.5+ یا TOEFL 90+ ملزم به ارائه نمره رسمی آزمون GRE General (با حد نصاب مشخص در بخش Quantitative، معمولاً بالای ۱۶۰) هستند. برای کارشناسی نیز مدرک آلمانی C1 و گاهی گواهی TestAS مورد توجه است.",
+          "tuition_details": "تمامی رشته‌های کارشناسی و کارشناسی ارشد دولتی (Consecutive Master's) در RWTH آخن برای دانشجویان غیراروپایی کاملاً رایگان (۰ یورو شهریه) هستند و تنها حدود ۳۰۰ یورو هزینه خدمات ترم (Semesterbeitrag شامل بلیط حمل‌ونقل) پرداخت می‌شود. (تنها دوره‌های خاص اجرایی در آکادمی خصوصی RWTH International Academy دارای شهریه هستند).",
+          "faqs": [
+            {
+              "q": "ددلاین دانشگاه RWTH آخن برای دانشجویان ایرانی و غیراروپایی کی است؟",
+              "a": "برای مقاطع کارشناسی ارشد، ددلاین متقاضیان خارج از اتحادیه اروپا بسیار زودتر از سایر دانشگاه‌هاست: ۱ مارس برای ترم زمستان و ۱ سپتامبر برای ترم تابستان. برای کارشناسی ددلاین استاندارد ۱۵ جولای است."
+            },
+            {
+              "q": "آیا برای کارشناسی ارشد RWTH آخن مدرک GRE الزامی است؟",
+              "a": "بله، دانشکده‌های مهندسی مکانیک، مهندسی برق، علوم کامپیوتر و مهندسی مواد RWTH آخن از متقاضیان غیراروپایی نمره رسمی GRE General با درصد بالای بخش کمی (Quantitative) مطالبه می‌کنند."
+            },
+            {
+              "q": "آیا دانشگاه RWTH آخن رایگان است یا شهریه دارد؟",
+              "a": "تمامی رشته‌های دولتی کارشناسی و ارشد RWTH آخن بدون شهریه (۰ یورو) هستند و فقط حدود ۳۰۰ یورو هزینه ترم پرداخت می‌شود."
+            }
+          ]
+        },
+        "de": {
+          "name": "RWTH Aachen University",
+          "city_state": "Aachen • Nordrhein-Westfalen (NRW)",
+          "type_status": "Staatliche Technische Hochschule (TU9 & Exzellenzuniversität)",
+          "semester_fee": "ca. 300 € pro Semester (inkl. Semesterticket NRW)",
+          "tuition_non_eu": "0 € (Keine allgemeinen Studiengebühren in staatlichen Studiengängen)",
+          "deadlines": "Master (Nicht-EU): 1. März (WiSe) / 1. September (SoSe) • Bachelor: 15. Juli",
+          "vpd_portal": "Direktbewerbung über RWTHonline (kein Uni-Assist erforderlich)",
+          "tagline": "Europas führende Adresse für Maschinenbau, Elektrotechnik, Fahrzeugtechnik und Informatik — gebührenfrei in NRW.",
+          "overview": "Die RWTH Aachen ist eine der traditionsreichsten und drittmittelstärksten Technischen Universitäten Europas (TU9 & Exzellenzuniversität). Da die RWTH in Nordrhein-Westfalen liegt, erhebt sie in ihren staatlichen Bachelor- und konsekutiven Masterstudiengängen keine Studiengebühren für Nicht-EU-Studierende (lediglich ca. 300 € Semesterbeitrag). Wichtig: Für Masterbewerber aus Nicht-EU-Staaten gelten frühe Bewerbungsfristen (1. März für das Wintersemester, 1. September für das Sommersemester).",
+          "popular_en": [
+            "M.Sc. Computer Science, Data Science & Software Systems Engineering",
+            "M.Sc. Electrical Engineering, Information Technology and Computer Engineering",
+            "M.Sc. Automotive Engineering & Sustainable Energy Supply",
+            "M.Sc. Simulation Sciences & Materials Engineering"
+          ],
+          "popular_de": [
+            "B.Sc. / M.Sc. Maschinenbau & Wirtschaftsingenieurwesen",
+            "Elektrotechnik, Bauingenieurwesen & Werkstoffingenieurwesen",
+            "Informatik, Physik & Mathematik",
+            "Humanmedizin (Modellstudiengang) & Zahnmedizin"
+          ],
+          "lang_vpd_req": "Die Bewerbung erfolgt direkt über das Portal RWTHonline (ohne Uni-Assist). Für viele technische und Informatik-Masterstudiengänge müssen Bewerber aus Nicht-EU-Staaten neben IELTS 6.5+ / TOEFL 90+ (bzw. Deutsch C1) ein offizielles GRE-General-Zertifikat mit hohen Prozenträngen im quantitativen Teil einreichen.",
+          "tuition_details": "0 € Studiengebühren für staatliche Bachelor- und konsekutive Masterstudiengänge (lediglich ca. 300 € Semesterbeitrag inkl. Mobilitätsticket). Gebühren fallen nur bei speziellen Weiterbildungsprogrammen der privaten RWTH International Academy an.",
+          "faqs": [
+            {
+              "q": "Wann endet die Bewerbungsfrist an der RWTH Aachen für Nicht-EU-Masterbewerber?",
+              "a": "Für Masterbewerber aus Drittstaaten endet die Frist bereits am 1. März für das Wintersemester und am 1. September für das Sommersemester. Für Bachelorstudiengänge gilt der 15. Juli."
+            },
+            {
+              "q": "Wird für den Master an der RWTH Aachen ein GRE-Test verlangt?",
+              "a": "Ja, in den Fakultäten für Maschinenbau, Elektrotechnik und Informatik ist für Nicht-EU-Absolventen ein offizieller GRE-General-Test verpflichtend."
+            },
+            {
+              "q": "Gibt es an der RWTH Aachen Studiengebühren für Nicht-EU-Studierende?",
+              "a": "Nein, alle regulären staatlichen Studiengänge an der RWTH Aachen sind gebührenfrei (nur ca. 300 € Semesterbeitrag)."
+            }
+          ]
+        },
+        "en": {
+          "name": "RWTH Aachen University",
+          "city_state": "Aachen • North Rhine-Westphalia (NRW)",
+          "type_status": "Public Technical University (TU9 Member & University of Excellence)",
+          "semester_fee": "~€300 per semester (includes NRW-wide public transit ticket)",
+          "tuition_non_eu": "€0 (No general non-EU tuition fees in state programs)",
+          "deadlines": "Non-EU Master's: March 1 (Winter) / September 1 (Summer) • Bachelor's: July 15",
+          "vpd_portal": "Direct application via RWTHonline (No Uni-Assist VPD required)",
+          "tagline": "Europe's powerhouse for Mechanical, Automotive, and Electrical Engineering & Computer Science—with €0 public tuition in NRW.",
+          "overview": "RWTH Aachen University is a flagship TU9 University of Excellence and Europe's top industry-funded engineering research university. Located in North Rhine-Westphalia (NRW), RWTH Aachen charges €0 general non-EU tuition fees for state Bachelor's and consecutive Master's degrees (students only pay the ~€300 semester contribution). Crucial deadline alert: non-EU Master's applicants must apply by March 1 for the Winter Semester and September 1 for the Summer Semester.",
+          "popular_en": [
+            "M.Sc. Computer Science, Data Science & Software Systems Engineering",
+            "M.Sc. Electrical Engineering, Information Technology and Computer Engineering (EEIT)",
+            "M.Sc. Automotive Engineering & Sustainable Energy Supply",
+            "M.Sc. Simulation Sciences & Metallurgical/Materials Engineering"
+          ],
+          "popular_de": [
+            "B.Sc. / M.Sc. Mechanical Engineering (Maschinenbau) & Industrial Engineering",
+            "Electrical Engineering, Civil Engineering & Chemical Engineering",
+            "Computer Science (Informatik), Physics & Mathematics",
+            "Medicine (Modellstudiengang Medizin) & Dentistry"
+          ],
+          "lang_vpd_req": "Applications are submitted directly via RWTHonline without Uni-Assist. For most engineering and computer science Master's degrees, non-EU applicants must provide an official GRE General score (meeting strict Quantitative Reasoning percentile thresholds) alongside IELTS 6.5+ / TOEFL 90+ (or German C1 for German tracks). Non-EU Bachelor's applicants require German C1 and often benefit from a strong TestAS certificate.",
+          "tuition_details": "€0 tuition fees for all state-funded Bachelor's and consecutive Master's programs (only ~€300/semester Semesterbeitrag covering public transit). Only specialized executive Master's programs hosted by the private RWTH International Academy charge tuition.",
+          "faqs": [
+            {
+              "q": "What is the RWTH Aachen application deadline for non-EU Master's applicants?",
+              "a": "RWTH Aachen enforces early non-EU Master's deadlines: March 1 for the Winter Semester and September 1 for the Summer Semester. Non-EU Bachelor's applications close on July 15."
+            },
+            {
+              "q": "Is the GRE required for RWTH Aachen Master's admission?",
+              "a": "Yes. Non-EU applicants to Mechanical Engineering, Electrical Engineering, Computer Science, and Materials Engineering Master's tracks must submit an official GRE General score meeting faculty-specific Quantitative percentiles."
+            },
+            {
+              "q": "Does RWTH Aachen charge non-EU tuition fees like TUM?",
+              "a": "No. Because RWTH Aachen is in North Rhine-Westphalia, all regular state Bachelor's and Master's programs charge €0 tuition fees (only the ~€300 semester contribution)."
+            }
+          ]
+        },
+        "az": {
+          "name": "RWTH Aaxen Universiteti (RWTH Aachen University)",
+          "city_state": "Aaxen • Şimali Reyn-Vestfaliya (NRW)",
+          "type_status": "Dövlət Texniki Universiteti (TU9 Üzvü və Exzellenzuniversität)",
+          "semester_fee": "Semestrdə ~€300 (NRW nəqliyyat bileti daxil)",
+          "tuition_non_eu": "€0 (Dövlət proqramlarında qeyri-Aİ təhsil haqqı yoxdur)",
+          "deadlines": "Qeyri-Aİ Magistr: 1 Mart (Qış) / 1 Sentyabr (Yay) • Bakalavr: 15 İyul",
+          "vpd_portal": "RWTHonline vasitəsilə birbaşa müraciət (Uni-Assist tələb olunmur)",
+          "tagline": "Maşınqayırma, Avtomobil Mühəndisliyi, Elektrotexnika və İnformatika üzrə Avropanın lider texniki universiteti — €0 təhsil haqqı ilə.",
+          "overview": "RWTH Aaxen Universiteti TU9 alyansının üzvü və Avropanın sənaye ilə ən sıx işləyən mühəndislik universitetidir. Şimali Reyn-Vestfaliya (NRW) əyalətində yerləşdiyi üçün dövlət Bakalavr və Magistr proqramlarında qeyri-Aİ tələbələrindən təhsil haqqı almır (yalnız ~€300 semestr rüsumu). Vacib qeyd: Qeyri-Aİ Magistr müraciətçiləri üçün son tarix Qış semestri üzrə 1 Mart, Yay semestri üzrə 1 Sentyabrdır.",
+          "popular_en": [
+            "M.Sc. Computer Science, Data Science & Software Systems Engineering",
+            "M.Sc. Electrical Engineering, Information Technology and Computer Engineering",
+            "M.Sc. Automotive Engineering & Sustainable Energy Supply",
+            "M.Sc. Simulation Sciences & Materials Engineering"
+          ],
+          "popular_de": [
+            "B.Sc. / M.Sc. Maşınqayırma (Maschinenbau) və Sənaye Mühəndisliyi",
+            "Elektrotexnika, İnşaat Mühəndisliyi və Kimya Mühəndisliyi",
+            "İnformatika, Fizika və Riyaziyyat",
+            "Ümumi Tibb (Modellstudiengang Medizin) və Stomatologiya"
+          ],
+          "lang_vpd_req": "Müraciətlər Uni-Assist olmadan birbaşa RWTHonline portalında edilir. Əksər mühəndislik və İT Magistr proqramları üçün qeyri-Aİ namizədlərdən IELTS 6.5+ / TOEFL 90+ ilə yanaşı rəsmi GRE General sertifikatı (yüksək Quantitative balı ilə) tələb olunur.",
+          "tuition_details": "Bütün dövlət Bakalavr və ardıcıl Magistr proqramlarında təhsil haqqı €0-dır (yalnız ~€300 semestr və nəqliyyat rüsumu). Yalnız özəl RWTH International Academy proqramları ödənişlidir.",
+          "faqs": [
+            {
+              "q": "RWTH Aaxen-də Magistratura üçün son müraciət tarixi nə vaxtdır?",
+              "a": "Qeyri-Aİ namizədləri üçün Magistr müraciətləri Qış semestri üzrə 1 Martda, Yay semestri üzrə isə 1 Sentyabrda başa çatır. Bakalavr üçün son tarix 15 İyuldur."
+            },
+            {
+              "q": "RWTH Aaxen-də GRE imtahanı məcburidirmi?",
+              "a": "Bəli, Maşınqayırma, Elektrotexnika və İnformatika fakültələrinin Magistr proqramlarına müraciət edən qeyri-Aİ məzunlarından rəsmi GRE General nəticəsi tələb olunur."
+            },
+            {
+              "q": "RWTH Aaxen Universitetində təhsil ödənişlidirmi?",
+              "a": "Xeyr, bütün dövlət Bakalavr və Magistr proqramlarında təhsil haqqı €0-dır (yalnız semestrdə ~€300 inzibati və nəqliyyat rüsumu ödənilir)."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "heidelberg",
+      "short_code": "UNI HD",
+      "official_url": "https://www.uni-heidelberg.de",
+      "daad_url": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/",
+      "image": "/assets/images/hero-campus.jpg",
+      "last_verified": "2026-11",
+      "i18n": {
+        "fa": {
+          "name": "دانشگاه هایدلبرگ (Ruprecht-Karls-Universität Heidelberg)",
+          "city_state": "هایدلبرگ • ایالت بادن-وورتمبرگ (Baden-Württemberg)",
+          "type_status": "قدیمی‌ترین دانشگاه دولتی آلمان (تاسیس ۱۳۸۶ • Exzellenzuniversität)",
+          "semester_fee": "حدود ۱۶۰ یورو هزینه خدمات ترم (Semesterbeitrag)",
+          "tuition_non_eu": "۱,۵۰۰ یورو در هر ترم (شهریه مصوب ایالت بادن-وورتمبرگ برای دانشجویان غیراروپایی)",
+          "deadlines": "ترم زمستان: ۱۵ جولای (ارشدهای بین‌المللی: ۱۵ مارس تا ۱۵ ژوئن) • ترم تابستان: ۱۵ ژانویه",
+          "vpd_portal": "پورتال مستقیم heiCO دانشگاه هایدلبرگ",
+          "tagline": "قدیمی‌ترین و پرافتخارترین دانشگاه آلمان در پزشکی، علوم زیستی، سرطان‌شناسی (DKFZ)، فیزیک، حقوق و علوم انسانی.",
+          "overview": "دانشگاه روپرشت-کارلز هایدلبرگ (تاسیس ۱۳۸۶ میلادی) قدیمی‌ترین دانشگاه آلمان و یکی از برترین مراکز جهان در رشته‌های پزشکی، علوم زیستی، فیزیک و علوم انسانی با ۵۶ برنده جایزه نوبل است. نکته مالی مهم: از آنجا که هایدلبرگ در ایالت بادن-وورتمبرگ قرار دارد، طبق قانون این ایالت از دانشجویان غیراروپایی (Non-EU) مبلغ ثابت ۱,۵۰۰ یورو در هر ترم شهریه به علاوه حدود ۱۶۰ یورو هزینه خدمات ترم دریافت می‌شود.",
+          "popular_en": [
+            "M.Sc. Molecular Biosciences (Major Cancer Biology, Neuroscience, Infectious Diseases)",
+            "M.Sc. Physics, Scientific Computing & Data and Computer Science",
+            "M.Sc. International Health & Biomedical Engineering",
+            "M.Sc. Economics & Transcultural Studies"
+          ],
+          "popular_de": [
+            "پزشکی عمومی (Humanmedizin در دانشکده‌های پزشکی هایدلبرگ و مانهایم) و دندانپزشکی",
+            "داروسازی (Pharmazie)، بیوشیمی و زیست‌شناسی مولکولی",
+            "حقوق (Rechtswissenschaft)، روانشناسی و فلسفه",
+            "کالج دولتی هایدلبرگ (Studienkolleg Heidelberg — به ویژه M-Kurs پزشکی)"
+          ],
+          "lang_vpd_req": "ثبت‌نام و ارسال مدارک مستقیماً از طریق پورتال جامع دانشگاه هایدلبرگ (heiCO) انجام می‌شود. برای رشته‌های آلمانی‌زبان و پزشکی مدرک آلمانی سطح C1 (DSH-2 یا TestDaF 4x4) و برای متقاضیان غیراروپایی کارشناسی/پزشکی آزمون TestAS اهمیت بالایی دارد. رشته‌های ارشد انگلیسی‌زبان نیازمند IELTS 6.5+ یا TOEFL 90+ هستند.",
+          "tuition_details": "طبق قانون آموزش عالی ایالت بادن-وورتمبرگ، تمامی دانشگاه‌های دولتی این ایالت از دانشجویان بین‌المللی خارج از اتحادیه اروپا (Non-EU) مبلغ ۱,۵۰۰ یورو در هر ترم شهریه دریافت می‌کنند (به علاوه حدود ۱۶۰ یورو هزینه خدمات دانشجویی). دانشجویانی که دیپلم Abitur آلمان دارند یا دارای اقامت دائم/پناهندگی در آلمان هستند از این شهریه معاف‌اند.",
+          "faqs": [
+            {
+              "q": "شهریه دانشگاه هایدلبرگ برای دانشجویان ایرانی چقدر است؟",
+              "a": "طبق قانون ایالت بادن-وورتمبرگ، شهریه دانشجویان غیراروپایی (Non-EU) در دانشگاه هایدلبرگ ۱,۵۰۰ یورو در هر ترم به علاوه حدود ۱۶۰ یورو هزینه خدمات ترم (مجموعاً حدود ۱,۶۶۰ یورو در ترم) است."
+            },
+            {
+              "q": "آیا کالج دانشگاه هایدلبرگ (Studienkolleg Heidelberg) هم شهریه دارد؟",
+              "a": "تحصیل در دو ترم کالج دولتی هایدلبرگ (M/T/W/G-Kurs) مشمول شهریه ۱,۵۰۰ یورویی دوره دانشگاهی نیست و فقط هزینه خدمات ترم پرداخت می‌شود؛ شهریه ۱,۵۰۰ یورو از زمان ورود به مقطع اصلی کارشناسی/پزشکی اعمال می‌گردد."
+            },
+            {
+              "q": "اپلای به دانشگاه هایدلبرگ از طریق Uni-Assist است یا پورتال مستقیم؟",
+              "a": "دانشگاه هایدلبرگ از پورتال اختصاصی خود به نام heiCO (Heidelberg Campus Online) برای دریافت مستقیم اپلیکیشن‌های بین‌المللی استفاده می‌کند."
+            }
+          ]
+        },
+        "de": {
+          "name": "Ruprecht-Karls-Universität Heidelberg",
+          "city_state": "Heidelberg • Baden-Württemberg",
+          "type_status": "Staatliche Exzellenzuniversität (gegründet 1386)",
+          "semester_fee": "ca. 160 € Verwaltungs- und Studierendenwerksbeitrag",
+          "tuition_non_eu": "1.500 € pro Semester (Landesstudiengebühr Baden-Württemberg für Nicht-EU-Studierende)",
+          "deadlines": "Wintersemester: 15. Juli (internationale Master teils 15. März – 15. Juni) • Sommersemester: 15. Januar",
+          "vpd_portal": "Direktbewerbung über das heiCO-Portal der Universität Heidelberg",
+          "tagline": "Älteste Universität Deutschlands und Weltspitze in Medizin, Biowissenschaften, Physik, Jura und Geisteswissenschaften.",
+          "overview": "Die 1386 gegründete Ruprecht-Karls-Universität Heidelberg ist die älteste Universität Deutschlands und eine international führende Exzellenzuniversität, insbesondere in der Medizin und den Lebenswissenschaften (in Kooperation mit dem DKFZ und EMBL). Da Heidelberg in Baden-Württemberg liegt, gilt für internationale Studierende aus Nicht-EU-Staaten die landesweite Studiengebühr von 1.500 € pro Semester zuzüglich ca. 160 € Semesterbeitrag.",
+          "popular_en": [
+            "M.Sc. Molecular Biosciences (Cancer Biology, Neuroscience, Molecular & Cellular Biology)",
+            "M.Sc. Physics, Scientific Computing & Data and Computer Science",
+            "M.Sc. International Health & Biomedical Engineering",
+            "M.Sc. Economics & Transcultural Studies"
+          ],
+          "popular_de": [
+            "Humanmedizin (Medizinische Fakultäten Heidelberg & Mannheim) & Zahnmedizin",
+            "Pharmazie, Biochemie & Molekulare Biotechnologie",
+            "Rechtswissenschaft (Staatsexamen), Psychologie & Philosophie",
+            "Studienkolleg der Universität Heidelberg (insb. M-Kurs für Medizin)"
+          ],
+          "lang_vpd_req": "Die Bewerbung erfolgt direkt über das Campus-Management-Portal heiCO. Für deutschsprachige Studiengänge und Medizin sind Deutsch C1 (DSH-2 / TestDaF 4x4) sowie für Nicht-EU-Bewerber im grundständigen Bereich häufig der TestAS erforderlich. Englischsprachige Masterprogramme setzen IELTS 6.5+ oder TOEFL iBT 90+ voraus.",
+          "tuition_details": "Im Bundesland Baden-Württemberg zahlen internationale Studierende aus Nicht-EU-/Nicht-EWR-Staaten gesetzlich 1.500 € Studiengebühren pro Semester zuzüglich ca. 160 € Semesterbeitrag. Der Besuch des staatlichen Studienkollegs Heidelberg vor Studienbeginn ist von der 1.500-€-Studiengebühr befreit.",
+          "faqs": [
+            {
+              "q": "Warum kostet das Studium an der Universität Heidelberg 1.500 € pro Semester?",
+              "a": "Das Land Baden-Württemberg erhebt seit 2017 an allen staatlichen Hochschulen des Bundeslandes eine pauschale Studiengebühr von 1.500 € pro Semester für neu immatrikulierte Nicht-EU-Studierende."
+            },
+            {
+              "q": "Fällt die 1.500 € Gebühr auch schon am Studienkolleg Heidelberg an?",
+              "a": "Nein, während des zweisemestrigen Besuchs des staatlichen Studienkollegs Heidelberg wird nur der reguläre Semesterbeitrag (~160 €) fällig; erst mit Beginn des Fachstudiums greift die Landesgebühr."
+            },
+            {
+              "q": "Bewirbt man sich in Heidelberg über Uni-Assist oder direkt?",
+              "a": "Die Universität Heidelberg wickelt Bewerbungen direkt über ihr eigenes Online-Portal heiCO (Heidelberg Campus Online) ab."
+            }
+          ]
+        },
+        "en": {
+          "name": "Heidelberg University (Ruprecht-Karls-Universität Heidelberg)",
+          "city_state": "Heidelberg • Baden-Württemberg",
+          "type_status": "Public University of Excellence (Founded 1386)",
+          "semester_fee": "~€160 administrative & student union fee per semester",
+          "tuition_non_eu": "€1,500 per semester (Baden-Württemberg statutory non-EU tuition fee)",
+          "deadlines": "Winter: July 15 (international Master's March 15 – June 15) • Summer: January 15",
+          "vpd_portal": "Direct application via Heidelberg's heiCO Portal",
+          "tagline": "Germany's oldest University of Excellence—globally renowned for Medicine, Molecular Biosciences, Physics, Law, and Humanities.",
+          "overview": "Founded in 1386, Heidelberg University is Germany's oldest university and an internationally acclaimed University of Excellence associated with 56 Nobel Laureates and premier research institutes (DKFZ German Cancer Research Center, EMBL, Max Planck). Because Heidelberg is located in the state of Baden-Württemberg, non-EU international students pay the state-mandated tuition fee of €1,500 per semester plus a ~€160 semester contribution.",
+          "popular_en": [
+            "M.Sc. Molecular Biosciences (Cancer Biology, Neuroscience, Infectious Diseases)",
+            "M.Sc. Physics, Scientific Computing & Data and Computer Science",
+            "M.Sc. International Health & Biomedical Engineering",
+            "M.Sc. Economics & Transcultural Studies"
+          ],
+          "popular_de": [
+            "Medicine (Humanmedizin at Heidelberg & Mannheim Faculties) & Dentistry",
+            "Pharmacy (Pharmazie), Biochemistry & Molecular Biotechnology",
+            "Law (Rechtswissenschaft), Psychology & Philosophy",
+            "Heidelberg Public Studienkolleg (renowned M-Kurs for Medical applicants)"
+          ],
+          "lang_vpd_req": "International applications are submitted directly via Heidelberg's heiCO online portal. German-taught Bachelor's and Medicine programs require German C1 (DSH-2 or TestDaF 4x4) and strongly weigh the TestAS aptitude exam for non-EU applicants. English-taught Master's degrees require IELTS 6.5+ or TOEFL iBT 90+.",
+          "tuition_details": "Under Baden-Württemberg state law, non-EU/non-EEA students pay €1,500 per semester in tuition fees plus ~€160 in semester administrative fees (~€1,660/semester total). Preparatory students enrolled in the two-semester public Studienkolleg Heidelberg only pay the ~€160 semester fee during their foundation year.",
+          "faqs": [
+            {
+              "q": "How much is tuition at Heidelberg University for non-EU students?",
+              "a": "As a public university in Baden-Württemberg, Heidelberg charges non-EU students €1,500 per semester in statutory state tuition plus approximately €160 in semester administrative fees."
+            },
+            {
+              "q": "Does the €1,500/semester fee apply during the Studienkolleg year at Heidelberg?",
+              "a": "No. Students attending the public Studienkolleg Heidelberg only pay the ~€160 semester contribution during their two preparatory semesters; the €1,500/semester fee begins upon entering the Bachelor's or Medicine degree."
+            },
+            {
+              "q": "Does Heidelberg University use Uni-Assist?",
+              "a": "No. Heidelberg University processes international applications directly through its own campus management system, heiCO (Heidelberg Campus Online)."
+            }
+          ]
+        },
+        "az": {
+          "name": "Heydelberq Universiteti (Ruprecht-Karls-Universität Heidelberg)",
+          "city_state": "Heydelberq • Baden-Vürtemberq (Baden-Württemberg)",
+          "type_status": "Dövlət Mükəmməllik Universiteti (Təsis ili: 1386)",
+          "semester_fee": "Semestrdə ~€160 inzibati və tələbə ittifaqı rüsumu",
+          "tuition_non_eu": "Semestrdə €1,500 (Baden-Vürtemberq əyalətinin qeyri-Aİ təhsil haqqı)",
+          "deadlines": "Qış: 15 İyul (beynəlxalq Magistr 15 Mart – 15 İyun) • Yay: 15 Yanvar",
+          "vpd_portal": "heiCO portalı vasitəsilə birbaşa müraciət",
+          "tagline": "Almaniyanın ən qədim universiteti (1386) — Tibb, Molekulyar Biologiya, Fizika, Hüquq və Humanitar elmlər üzrə dünya lideri.",
+          "overview": "1386-cı ildə təsis edilmiş Heydelberq Universiteti Almaniyanın ən qədim ali məktəbi və 56 Nobel mükafatçısı yetişdirmiş rəsmi Mükəmməllik Universitetidir. Maliyyə qeydi: Heydelberq Baden-Vürtemberq əyalətində yerləşdiyi üçün əyalət qanununa əsasən qeyri-Aİ (Non-EU) tələbələri üçün semestrdə €1,500 təhsil haqqı və ~€160 semestr rüsumu tətbiq edilir.",
+          "popular_en": [
+            "M.Sc. Molecular Biosciences (Xərçəng Biologiyası, Neyroelm, İnfeksion Xəstəliklər)",
+            "M.Sc. Physics, Scientific Computing & Data and Computer Science",
+            "M.Sc. International Health & Biomedical Engineering",
+            "M.Sc. Economics & Transcultural Studies"
+          ],
+          "popular_de": [
+            "Ümumi Tibb (Heydelberq və Manhaym Tibb Fakültələri) və Stomatologiya",
+            "Əczaçılıq (Pharmazie), Biokimya və Molekulyar Biotexnologiya",
+            "Hüquq (Rechtswissenschaft), Psixologiya və Fəlsəfə",
+            "Heydelberq Dövlət Studienkolleg-i (xüsusilə Tibb üzrə M-Kurs)"
+          ],
+          "lang_vpd_req": "Müraciətlər birbaşa universitetin heiCO onlayn portalı vasitəsilə qəbul edilir. Alman dilli proqramlar və Tibb üçün Alman dili C1 (DSH-2 və ya TestDaF 4x4) və TestAS imtahanı, İngilis dilli Magistr proqramları üçün isə IELTS 6.5+ və ya TOEFL iBT 90+ tələb olunur.",
+          "tuition_details": "Baden-Vürtemberq əyalət qanununa uyğun olaraq qeyri-Aİ tələbələri semestrdə €1,500 təhsil haqqı və ~€160 semestr rüsumu ödəyirlər. Lakin dövlət Studienkolleg Heidelberg-də hazırlıq oxuyan tələbələr həmin 2 semestr ərzində €1,500 təhsil haqqından azaddırlar.",
+          "faqs": [
+            {
+              "q": "Heydelberq Universitetində xarici tələbələr üçün təhsil haqqı nə qədərdir?",
+              "a": "Baden-Vürtemberq əyalətinin qanununa əsasən qeyri-Aİ tələbələri üçün təhsil haqqı semestrdə €1,500 + ~€160 inzibati semestr rüsumudur."
+            },
+            {
+              "q": "Heydelberq Studienkolleg-də oxuyarkən €1,500 təhsil haqqı ödənilirmi?",
+              "a": "Xeyr, dövlət Studienkolleg Heidelberg-də təhsil aldığınız 1 il ərzində yalnız ~€160 semestr rüsumu ödənilir; €1,500 təhsil haqqı yalnız universitetin əsas Bakalavr/Tibb pilləsinə keçdikdə başlayır."
+            },
+            {
+              "q": "Heydelberq Universitetinə müraciət Uni-Assist ilədir?",
+              "a": "Xeyr, müraciətlər birbaşa universitetin öz heiCO (Heidelberg Campus Online) portalı üzərindən aparılır."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
