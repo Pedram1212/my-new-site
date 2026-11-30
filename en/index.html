@@ -19,7 +19,7 @@
 
   <!-- OpenGraph / Social Metadata -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:site_name" content="Sabke German" />
   <meta property="og:title" content="Sabke German | Premier German University Admission, Boarding School &amp; Ausbildung Agency" />
   <meta property="og:description" content="Build your future in Germany with Sabke German. End-to-end university admission (Bachelor, Master, PhD), high school boarding, Studienkolleg, salaried Ausbildung, Sperrkonto, and Berlin post-arrival VIP care." />
   <meta property="og:url" content="https://www.sabkegerman.com/en" />
@@ -49,11 +49,10 @@
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
   "@id": "https://www.sabkegerman.com/#organization",
-  "name": "Sabke German (سبک ژرمن)",
+  "name": "Sabke German",
   "legalName": "Sabke German",
   "alternateName": [
     "Sabke German",
-    "سبک ژرمن",
     "Sabke German Bildungsberatung"
   ],
   "url": "https://www.sabkegerman.com/en",
@@ -213,7 +212,7 @@
   <div class="german-tricolor-bar" aria-hidden="true"></div>
 
   <!-- ========================================================================
-       STICKY HEADER & MULTILINGUAL NAVIGATION (3-Column Layout + 4x2 Nav Grid)
+       STICKY HEADER & MULTILINGUAL NAVIGATION (Single-Row 5-Item Desktop Bar)
        ======================================================================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
@@ -226,12 +225,20 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="/en/studienkolleg" class="nav-link" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">Studienkolleg</a>
-        <a href="/en/ausbildung" class="nav-link" data-page-slug="ausbildung" data-i18n="nav.ausbildung">Ausbildung</a>
-        <a href="/en/university-study" class="nav-link" data-page-slug="university-study" data-i18n="nav.university_study">University Study</a>
-        <a href="/en/visa-guide" class="nav-link" data-page-slug="visa-guide" data-i18n="nav.visa_guide">Visa &amp; Sperrkonto</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            <span data-i18n="nav.pathways">Pathways</span>
+            <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="/en/studienkolleg" class="nav-dropdown-item" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg" role="menuitem">Studienkolleg</a>
+            <a href="/en/ausbildung" class="nav-dropdown-item" data-page-slug="ausbildung" data-i18n="nav.ausbildung" role="menuitem">Ausbildung</a>
+            <a href="/en/university-study" class="nav-dropdown-item" data-page-slug="university-study" data-i18n="nav.university_study" role="menuitem">University Study</a>
+            <a href="/en/visa-guide" class="nav-dropdown-item" data-page-slug="visa-guide" data-i18n="nav.visa_guide" role="menuitem">Visa &amp; Sperrkonto</a>
+          </div>
+        </div>
         <a href="/en/universities" class="nav-link" data-page-slug="universities" data-i18n="nav.universities">Universities</a>
-        <a href="/en/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">German GPA Calculator</a>
+        <a href="/en/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">GPA Calculator</a>
         <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Packages</a>
         <a href="/en/transparency" class="nav-link" data-transparency-link data-i18n="nav.transparency">Transparency</a>
       </nav>
@@ -239,7 +246,7 @@
       <div class="header-controls">
         <!-- Single Horizontal Pill Language Bar (FA | DE | EN | AZ) -->
         <div class="lang-switcher" role="group" aria-label="Language Switcher">
-          <a href="/fa" class="lang-btn " data-lang="fa" id="lang-switch-fa" title="فارسی (Persian)">
+          <a href="/fa" class="lang-btn " data-lang="fa" id="lang-switch-fa" title="Persian (FA)">
             <span class="lang-flag">🇮🇷</span><span>FA</span>
           </a>
           <a href="/de" class="lang-btn " data-lang="de" id="lang-switch-de" title="Deutsch (German)">
@@ -337,8 +344,8 @@
             <div class="hero-floating-card hero-card-top">
               <div class="floating-badge-icon">🎓</div>
               <div>
-                <div class="floating-card-title" data-i18n="hero.card_top_title">Winter &amp; Summer Intake Advisory</div>
-                <div class="floating-card-sub" data-i18n="hero.card_top_sub">Tailored academic &amp; legal application strategy</div>
+                <div class="floating-card-title" data-i18n="hero.card_top_title">Structured Winter &amp; Summer Intake Advisory</div>
+                <div class="floating-card-sub" data-i18n="hero.card_top_sub">Tailored academic &amp; legal application roadmap</div>
               </div>
             </div>
 
@@ -347,7 +354,7 @@
                 <div class="floating-card-title" data-i18n="hero.card_bottom_title">2026 University &amp; Ausbildung Pathways</div>
                 <div class="floating-card-sub" data-i18n="hero.card_bottom_sub">TU Berlin • LMU Munich • RWTH Aachen • Charité</div>
               </div>
-              <span class="pathway-pill pathway-pill-gold" data-i18n="hero.card_bottom_badge">Official German Standards</span>
+              <span class="pathway-pill pathway-pill-gold" data-i18n="hero.card_bottom_badge">4 Languages • Anabin &amp; DAAD Verified</span>
             </div>
           </div>
         </div>
@@ -547,7 +554,7 @@
     </section>
 
     <!-- ======================================================================
-         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT (ارزیابی هوشمند)
+         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT
          ====================================================================== -->
     <section class="section calculator-section" id="assessment">
       <span id="calculator" aria-hidden="true"></span>
@@ -559,7 +566,7 @@
           <div style="margin-top:1rem;">
             <a href="/en/tools/gpa-calculator" data-gpa-tool-link class="pathway-pill pathway-pill-gold" style="display:inline-flex; align-items:center; gap:0.45rem;">
               <span>🎓</span>
-              <span data-i18n="nav.gpa_tool">German GPA Calculator</span>
+              <span data-i18n="nav.gpa_tool">GPA Calculator</span>
               <span class="dir-flip">→</span>
             </a>
           </div>
@@ -615,7 +622,7 @@
     </section>
 
     <!-- ======================================================================
-         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR (ماشینحساب تمکن مالی)
+         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR
          ====================================================================== -->
     <section class="section section-alt cost-calc-section" id="cost-calculator">
       <div class="container">
@@ -1404,7 +1411,7 @@
             Sabke German — Multilingual educational and vocational migration advisory for German universities, boarding schools, Studienkolleg, and dual Ausbildung with coordination hubs in Berlin, Tehran, and Baku.
           </p>
           <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
-            <a href="/fa" class="pathway-pill">🇮🇷 فارسی</a>
+            <a href="/fa" class="pathway-pill">🇮🇷 Persian (FA)</a>
             <a href="/de" class="pathway-pill">🇩🇪 Deutsch</a>
             <a href="/en" class="pathway-pill">🇬🇧 English</a>
             <a href="/az" class="pathway-pill">🇦🇿 Azərbaycan</a>
@@ -1414,7 +1421,7 @@
         <div>
           <h3 class="footer-title" data-i18n="footer.col_links">Quick Navigation</h3>
           <div class="footer-links">
-            <a href="#pathways" data-i18n="nav.pathways">Study Pathways</a>
+            <a href="#pathways" data-i18n="nav.pathways">Pathways</a>
             <a href="#services" data-i18n="nav.services">End-to-End Services</a>
             <a href="#assessment" data-i18n="nav.calculator">Eligibility Check</a>
             <a href="#cost-calculator" data-i18n="cost_calc.title">Interactive Blocked Account (Sperrkonto) &amp; Study Cost Calculator</a>
@@ -1435,7 +1442,7 @@
             <a href="/en/studienkolleg" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">Studienkolleg</a>
             <a href="/en/ausbildung" data-page-slug="ausbildung" data-i18n="nav.ausbildung">Ausbildung</a>
             <a href="/en/visa-guide" data-page-slug="visa-guide" data-i18n="nav.visa_guide">Visa &amp; Sperrkonto</a>
-            <a href="/en/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">German GPA Calculator</a>
+            <a href="/en/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">GPA Calculator</a>
             <a href="/en/transparency" data-transparency-link data-i18n="nav.transparency">Transparency</a>
           </div>
         </div>

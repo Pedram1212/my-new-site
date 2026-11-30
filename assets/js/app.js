@@ -863,18 +863,43 @@
 
     // Global click delegation
     document.addEventListener('click', (e) => {
-      // Language button click
+      // Language button click -> allow direct navigation to dedicated localized route (/fa/..., /de/..., /en/..., /az/...)
       const langBtn = e.target.closest('.lang-btn');
       if (langBtn) {
         const targetLang = langBtn.getAttribute('data-lang');
-        if (!targetLang) return; // Allow standard href navigation on standalone pages (/transparency, /impressum)
-        e.preventDefault();
-        setLanguage(targetLang, true);
-        const header = document.getElementById('site-header');
-        if (header) header.classList.remove('mobile-open');
-        const mobBtn = document.getElementById('mobile-menu-btn');
-        if (mobBtn) mobBtn.setAttribute('aria-expanded', 'false');
+        if (targetLang) {
+          localStorage.setItem('sabke_lang', targetLang);
+        }
+        const href = langBtn.getAttribute('href');
+        if (href) {
+          return; // Browser navigates cleanly to the pre-rendered localized URL
+        }
+        if (targetLang) {
+          e.preventDefault();
+          setLanguage(targetLang, true);
+        }
         return;
+      }
+
+      // Pathways dropdown trigger click (desktop click/touch support)
+      const dropdownTrigger = e.target.closest('.nav-dropdown-trigger');
+      if (dropdownTrigger) {
+        e.preventDefault();
+        const parent = dropdownTrigger.closest('.nav-dropdown');
+        if (parent) {
+          const isOpen = parent.classList.toggle('open');
+          dropdownTrigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+        return;
+      }
+
+      // Close open desktop dropdowns when clicking outside
+      if (!e.target.closest('.nav-dropdown')) {
+        document.querySelectorAll('.nav-dropdown.open').forEach((dd) => {
+          dd.classList.remove('open');
+          const trig = dd.querySelector('.nav-dropdown-trigger');
+          if (trig) trig.setAttribute('aria-expanded', 'false');
+        });
       }
 
       // Theme toggle
@@ -895,12 +920,17 @@
         return;
       }
 
-      // Close mobile menu when clicking a nav link
-      if (e.target.closest('.nav-link')) {
+      // Close mobile menu & dropdowns when clicking a nav link or dropdown item
+      if (e.target.closest('.nav-link') || e.target.closest('.nav-dropdown-item')) {
         const header = document.getElementById('site-header');
         if (header) header.classList.remove('mobile-open');
         const mobBtn = document.getElementById('mobile-menu-btn');
         if (mobBtn) mobBtn.setAttribute('aria-expanded', 'false');
+        document.querySelectorAll('.nav-dropdown.open').forEach((dd) => {
+          dd.classList.remove('open');
+          const trig = dd.querySelector('.nav-dropdown-trigger');
+          if (trig) trig.setAttribute('aria-expanded', 'false');
+        });
       }
 
       // Pathway tab switching

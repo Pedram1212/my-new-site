@@ -33,13 +33,19 @@ UNIVERSITY_SLUGS = tuple(u["slug"] for u in UNIVERSITIES_DATA["universities"])
 def build_json_ld(lang_code: str, d: dict, is_root: bool = False) -> str:
     domain = SITE_CONFIG["domain"]
     page_url = f"{domain}/" if is_root else f"{domain}/{lang_code}"
+    org_name = "Sabke German (سبک ژرمن)" if lang_code == "fa" else "Sabke German"
+    alt_names = (
+        ["Sabke German", "سبک ژرمن", "Sabke German Bildungsberatung"]
+        if lang_code == "fa"
+        else ["Sabke German", "Sabke German Bildungsberatung"]
+    )
     org_schema = {
         "@context": "https://schema.org",
         "@type": "EducationalOrganization",
         "@id": f"{domain}/#organization",
-        "name": "Sabke German (سبک ژرمن)",
+        "name": org_name,
         "legalName": SITE_CONFIG["legal_name"],
-        "alternateName": ["Sabke German", "سبک ژرمن", "Sabke German Bildungsberatung"],
+        "alternateName": alt_names,
         "url": page_url,
         "logo": f"{domain}/assets/images/favicon.svg",
         "image": f"{domain}/assets/images/hero-campus.jpg",
@@ -355,7 +361,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
 
   <!-- OpenGraph / Social Metadata -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:site_name" content="{'Sabke German (سبک ژرمن)' if lang_code == 'fa' else 'Sabke German'}" />
   <meta property="og:title" content="{escape(d['meta']['title'])}" />
   <meta property="og:description" content="{escape(d['meta']['description'])}" />
   <meta property="og:url" content="{canonical_url}" />
@@ -390,7 +396,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
   <div class="german-tricolor-bar" aria-hidden="true"></div>
 
   <!-- ========================================================================
-       STICKY HEADER & MULTILINGUAL NAVIGATION (3-Column Layout + 4x2 Nav Grid)
+       STICKY HEADER & MULTILINGUAL NAVIGATION (Single-Row 5-Item Desktop Bar)
        ======================================================================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
@@ -403,10 +409,18 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="{p_prefix}/studienkolleg" class="nav-link" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">{escape(d['nav']['studienkolleg'])}</a>
-        <a href="{p_prefix}/ausbildung" class="nav-link" data-page-slug="ausbildung" data-i18n="nav.ausbildung">{escape(d['nav']['ausbildung'])}</a>
-        <a href="{p_prefix}/university-study" class="nav-link" data-page-slug="university-study" data-i18n="nav.university_study">{escape(d['nav']['university_study'])}</a>
-        <a href="{p_prefix}/visa-guide" class="nav-link" data-page-slug="visa-guide" data-i18n="nav.visa_guide">{escape(d['nav']['visa_guide'])}</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            <span data-i18n="nav.pathways">{escape(d['nav']['pathways'])}</span>
+            <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="{p_prefix}/studienkolleg" class="nav-dropdown-item" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg" role="menuitem">{escape(d['nav']['studienkolleg'])}</a>
+            <a href="{p_prefix}/ausbildung" class="nav-dropdown-item" data-page-slug="ausbildung" data-i18n="nav.ausbildung" role="menuitem">{escape(d['nav']['ausbildung'])}</a>
+            <a href="{p_prefix}/university-study" class="nav-dropdown-item" data-page-slug="university-study" data-i18n="nav.university_study" role="menuitem">{escape(d['nav']['university_study'])}</a>
+            <a href="{p_prefix}/visa-guide" class="nav-dropdown-item" data-page-slug="visa-guide" data-i18n="nav.visa_guide" role="menuitem">{escape(d['nav']['visa_guide'])}</a>
+          </div>
+        </div>
         <a href="{p_prefix}/universities" class="nav-link" data-page-slug="universities" data-i18n="nav.universities">{escape(d['nav']['universities'])}</a>
         <a href="{p_prefix}/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">{escape(d['nav']['gpa_tool'])}</a>
         <a href="#pricing" class="nav-link" data-i18n="nav.pricing">{escape(d['nav']['pricing'])}</a>
@@ -416,7 +430,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
       <div class="header-controls">
         <!-- Single Horizontal Pill Language Bar (FA | DE | EN | AZ) -->
         <div class="lang-switcher" role="group" aria-label="Language Switcher">
-          <a href="/fa" class="lang-btn {'active' if lang_code == 'fa' else ''}" data-lang="fa" id="lang-switch-fa" title="فارسی (Persian)">
+          <a href="/fa" class="lang-btn {'active' if lang_code == 'fa' else ''}" data-lang="fa" id="lang-switch-fa" title="{'فارسی (Persian)' if lang_code == 'fa' else 'Persian (FA)'}">
             <span class="lang-flag">🇮🇷</span><span>FA</span>
           </a>
           <a href="/de" class="lang-btn {'active' if lang_code == 'de' else ''}" data-lang="de" id="lang-switch-de" title="Deutsch (German)">
@@ -639,7 +653,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
     </section>
 
     <!-- ======================================================================
-         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT (ارزیابی هوشمند)
+         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT
          ====================================================================== -->
     <section class="section calculator-section" id="assessment">
       <span id="calculator" aria-hidden="true"></span>
@@ -677,7 +691,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
     </section>
 
     <!-- ======================================================================
-         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR (ماشینحساب تمکن مالی)
+         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR
          ====================================================================== -->
     <section class="section section-alt cost-calc-section" id="cost-calculator">
       <div class="container">
@@ -1067,7 +1081,7 @@ def render_page_html(lang_code: str, is_root: bool = False) -> str:
             {escape(d['footer']['about'])}
           </p>
           <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
-            <a href="/fa" class="pathway-pill">🇮🇷 فارسی</a>
+            <a href="/fa" class="pathway-pill">🇮🇷 {'فارسی' if lang_code == 'fa' else 'Persian (FA)'}</a>
             <a href="/de" class="pathway-pill">🇩🇪 Deutsch</a>
             <a href="/en" class="pathway-pill">🇬🇧 English</a>
             <a href="/az" class="pathway-pill">🇦🇿 Azərbaycan</a>
@@ -1241,11 +1255,12 @@ def build_subpage_json_ld(
     domain = SITE_CONFIG["domain"]
     home_url = f"{domain}/" if lang_code == "fa" else f"{domain}/{lang_code}"
 
+    org_name = "Sabke German (سبک ژرمن)" if lang_code == "fa" else "Sabke German"
     org_schema = {
         "@context": "https://schema.org",
         "@type": "EducationalOrganization",
         "@id": f"{domain}/#organization",
-        "name": "Sabke German (سبک ژرمن)",
+        "name": org_name,
         "legalName": SITE_CONFIG["legal_name"],
         "url": home_url,
         "logo": f"{domain}/assets/images/favicon.svg",
@@ -1344,11 +1359,12 @@ def build_subpage_json_ld(
 
 
 def build_shared_subpage_header(lang_code: str, d: dict, slug_path: str) -> str:
-    """Renders the responsive header with 4-pathway nav + Universities Hub + GPA tool + Transparency + language switcher + mobile drawer."""
+    """Renders the responsive header with 5-item desktop nav + Pathways dropdown + language switcher + mobile drawer."""
     home_href = "/" if lang_code == "fa" else f"/{lang_code}"
     p_prefix = "" if lang_code == "fa" else f"/{lang_code}"
     contact_href = f"{home_href}#contact"
     pricing_href = f"{home_href}#pricing"
+    fa_title = "فارسی (Persian)" if lang_code == "fa" else "Persian (FA)"
 
     return f"""  <header class="site-header" id="site-header">
     <div class="container header-inner">
@@ -1361,10 +1377,18 @@ def build_shared_subpage_header(lang_code: str, d: dict, slug_path: str) -> str:
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="{p_prefix}/studienkolleg" class="nav-link">{escape(d['nav']['studienkolleg'])}</a>
-        <a href="{p_prefix}/ausbildung" class="nav-link">{escape(d['nav']['ausbildung'])}</a>
-        <a href="{p_prefix}/university-study" class="nav-link">{escape(d['nav']['university_study'])}</a>
-        <a href="{p_prefix}/visa-guide" class="nav-link">{escape(d['nav']['visa_guide'])}</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            <span>{escape(d['nav']['pathways'])}</span>
+            <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="{p_prefix}/studienkolleg" class="nav-dropdown-item" role="menuitem">{escape(d['nav']['studienkolleg'])}</a>
+            <a href="{p_prefix}/ausbildung" class="nav-dropdown-item" role="menuitem">{escape(d['nav']['ausbildung'])}</a>
+            <a href="{p_prefix}/university-study" class="nav-dropdown-item" role="menuitem">{escape(d['nav']['university_study'])}</a>
+            <a href="{p_prefix}/visa-guide" class="nav-dropdown-item" role="menuitem">{escape(d['nav']['visa_guide'])}</a>
+          </div>
+        </div>
         <a href="{p_prefix}/universities" class="nav-link">{escape(d['nav']['universities'])}</a>
         <a href="{p_prefix}/tools/gpa-calculator" class="nav-link">{escape(d['nav']['gpa_tool'])}</a>
         <a href="{pricing_href}" class="nav-link">{escape(d['nav']['pricing'])}</a>
@@ -1373,10 +1397,10 @@ def build_shared_subpage_header(lang_code: str, d: dict, slug_path: str) -> str:
 
       <div class="header-controls">
         <div class="lang-switcher" role="group" aria-label="Language Switcher">
-          <a href="/fa/{slug_path}" class="lang-btn {'active' if lang_code == 'fa' else ''}" title="فارسی"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
-          <a href="/de/{slug_path}" class="lang-btn {'active' if lang_code == 'de' else ''}" title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
-          <a href="/en/{slug_path}" class="lang-btn {'active' if lang_code == 'en' else ''}" title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
-          <a href="/az/{slug_path}" class="lang-btn {'active' if lang_code == 'az' else ''}" title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
+          <a href="/fa/{slug_path}" class="lang-btn {'active' if lang_code == 'fa' else ''}" data-lang="fa" title="{fa_title}"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
+          <a href="/de/{slug_path}" class="lang-btn {'active' if lang_code == 'de' else ''}" data-lang="de" title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
+          <a href="/en/{slug_path}" class="lang-btn {'active' if lang_code == 'en' else ''}" data-lang="en" title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
+          <a href="/az/{slug_path}" class="lang-btn {'active' if lang_code == 'az' else ''}" data-lang="az" title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
         </div>
 
         <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark or Light Mode">
@@ -1582,7 +1606,7 @@ def render_pathway_page_html(lang_code: str, slug: str, is_root: bool = False) -
   <link rel="alternate" hreflang="x-default" href="{domain}/{slug}" />
 
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:site_name" content="{'Sabke German (سبک ژرمن)' if lang_code == 'fa' else 'Sabke German'}" />
   <meta property="og:title" content="{escape(pg['meta_title'])}" />
   <meta property="og:description" content="{escape(pg['meta_desc'])}" />
   <meta property="og:url" content="{canonical_url}" />
@@ -2269,7 +2293,7 @@ def render_universities_hub_html(lang_code: str, is_root: bool = False) -> str:
   <link rel="alternate" hreflang="x-default" href="{domain}/universities" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:site_name" content="{'Sabke German (سبک ژرمن)' if lang_code == 'fa' else 'Sabke German'}" />
   <meta property="og:title" content="{escape(hub['meta_title'])}" />
   <meta property="og:description" content="{escape(hub['meta_desc'])}" />
   <meta property="og:url" content="{canonical_url}" />
@@ -2463,7 +2487,7 @@ def render_university_detail_html(lang_code: str, uni_slug: str, is_root: bool =
   <link rel="alternate" hreflang="x-default" href="{domain}/universities/{uni_slug}" />
 
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:site_name" content="{'Sabke German (سبک ژرمن)' if lang_code == 'fa' else 'Sabke German'}" />
   <meta property="og:title" content="{escape(meta_title)}" />
   <meta property="og:description" content="{escape(meta_desc)}" />
   <meta property="og:url" content="{canonical_url}" />

@@ -19,7 +19,7 @@
 
   <!-- OpenGraph / Social Metadata -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Sabke German (سبک ژرمن)" />
+  <meta property="og:site_name" content="Sabke German" />
   <meta property="og:title" content="Sabke German | Almaniyada Təhsil, Universitet Qəbulu, Studienkolleg və Ausbildung Mərkəzi" />
   <meta property="og:description" content="Sabke German ilə Almaniyada ödənişsiz dövlət universitetləri, özəl internat məktəbləri, Studienkolleg və aylıq 1.000€–1.400€ maaşlı Ausbildung proqramlarına rəsmi qəbul və viza dəstəyi." />
   <meta property="og:url" content="https://www.sabkegerman.com/az" />
@@ -49,11 +49,10 @@
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
   "@id": "https://www.sabkegerman.com/#organization",
-  "name": "Sabke German (سبک ژرمن)",
+  "name": "Sabke German",
   "legalName": "Sabke German",
   "alternateName": [
     "Sabke German",
-    "سبک ژرمن",
     "Sabke German Bildungsberatung"
   ],
   "url": "https://www.sabkegerman.com/az",
@@ -213,7 +212,7 @@
   <div class="german-tricolor-bar" aria-hidden="true"></div>
 
   <!-- ========================================================================
-       STICKY HEADER & MULTILINGUAL NAVIGATION (3-Column Layout + 4x2 Nav Grid)
+       STICKY HEADER & MULTILINGUAL NAVIGATION (Single-Row 5-Item Desktop Bar)
        ======================================================================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
@@ -226,12 +225,20 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="/az/studienkolleg" class="nav-link" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">Studienkolleg</a>
-        <a href="/az/ausbildung" class="nav-link" data-page-slug="ausbildung" data-i18n="nav.ausbildung">Ausbildung</a>
-        <a href="/az/university-study" class="nav-link" data-page-slug="university-study" data-i18n="nav.university_study">Universitet Təhsili</a>
-        <a href="/az/visa-guide" class="nav-link" data-page-slug="visa-guide" data-i18n="nav.visa_guide">Viza və Sperrkonto</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            <span data-i18n="nav.pathways">İstiqamətlər</span>
+            <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="/az/studienkolleg" class="nav-dropdown-item" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg" role="menuitem">Studienkolleg</a>
+            <a href="/az/ausbildung" class="nav-dropdown-item" data-page-slug="ausbildung" data-i18n="nav.ausbildung" role="menuitem">Ausbildung</a>
+            <a href="/az/university-study" class="nav-dropdown-item" data-page-slug="university-study" data-i18n="nav.university_study" role="menuitem">Universitet Təhsili</a>
+            <a href="/az/visa-guide" class="nav-dropdown-item" data-page-slug="visa-guide" data-i18n="nav.visa_guide" role="menuitem">Viza və Sperrkonto</a>
+          </div>
+        </div>
         <a href="/az/universities" class="nav-link" data-page-slug="universities" data-i18n="nav.universities">Universitetlər</a>
-        <a href="/az/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">Alman GPA Kalkulyatoru</a>
+        <a href="/az/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">GPA Kalkulyatoru</a>
         <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Paketlər</a>
         <a href="/az/transparency" class="nav-link" data-transparency-link data-i18n="nav.transparency">Şəffaflıq</a>
       </nav>
@@ -239,7 +246,7 @@
       <div class="header-controls">
         <!-- Single Horizontal Pill Language Bar (FA | DE | EN | AZ) -->
         <div class="lang-switcher" role="group" aria-label="Language Switcher">
-          <a href="/fa" class="lang-btn " data-lang="fa" id="lang-switch-fa" title="فارسی (Persian)">
+          <a href="/fa" class="lang-btn " data-lang="fa" id="lang-switch-fa" title="Persian (FA)">
             <span class="lang-flag">🇮🇷</span><span>FA</span>
           </a>
           <a href="/de" class="lang-btn " data-lang="de" id="lang-switch-de" title="Deutsch (German)">
@@ -337,7 +344,7 @@
             <div class="hero-floating-card hero-card-top">
               <div class="floating-badge-icon">🎓</div>
               <div>
-                <div class="floating-card-title" data-i18n="hero.card_top_title">Qış və Yay Semestri Müraciətləri</div>
+                <div class="floating-card-title" data-i18n="hero.card_top_title">Qış və Yay Semestri Üçün Strukturlaşdırılmış Müraciət</div>
                 <div class="floating-card-sub" data-i18n="hero.card_top_sub">Hər profil üçün fərdi akademik və hüquqi strategiya</div>
               </div>
             </div>
@@ -347,7 +354,7 @@
                 <div class="floating-card-title" data-i18n="hero.card_bottom_title">2026 Universitet və Ausbildung İstiqamətləri</div>
                 <div class="floating-card-sub" data-i18n="hero.card_bottom_sub">TU Berlin • LMU München • RWTH Aachen • Charité</div>
               </div>
-              <span class="pathway-pill pathway-pill-gold" data-i18n="hero.card_bottom_badge">Rəsmi Alman Standartları</span>
+              <span class="pathway-pill pathway-pill-gold" data-i18n="hero.card_bottom_badge">4 Dil • Anabin və DAAD Əsaslı</span>
             </div>
           </div>
         </div>
@@ -547,19 +554,19 @@
     </section>
 
     <!-- ======================================================================
-         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT (ارزیابی هوشمند)
+         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT
          ====================================================================== -->
     <section class="section calculator-section" id="assessment">
       <span id="calculator" aria-hidden="true"></span>
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow" data-i18n="assessment.eyebrow">۴ ADDIMLI AĞILLI QİYMƏTLƏNDİRMƏ • 2026 ALQORİTMİ</div>
+          <div class="eyebrow" data-i18n="assessment.eyebrow">4 ADDIMLI AĞILLI QİYMƏTLƏNDİRMƏ • 2026 ALQORİTMİ</div>
           <h2 class="section-title" data-i18n="assessment.title">Almaniyada Hansı Təhsil Yolu Sizə Uyğundur?</h2>
-          <p class="section-subtitle" data-i18n="assessment.subtitle">GPA ortalamanızı, dil səviyyənizi, hazırkı təhsil pillənizi və maliyyə hazırlığınızı ۴ addımda seçin — sistemimiz sizə ən uyğun proqramı və əsas tələbləri dərhal göstərsin.</p>
+          <p class="section-subtitle" data-i18n="assessment.subtitle">GPA ortalamanızı, dil səviyyənizi, hazırkı təhsil pillənizi və maliyyə hazırlığınızı 4 addımda seçin — sistemimiz sizə ən uyğun proqramı və əsas tələbləri dərhal göstərsin.</p>
           <div style="margin-top:1rem;">
             <a href="/az/tools/gpa-calculator" data-gpa-tool-link class="pathway-pill pathway-pill-gold" style="display:inline-flex; align-items:center; gap:0.45rem;">
               <span>🎓</span>
-              <span data-i18n="nav.gpa_tool">Alman GPA Kalkulyatoru</span>
+              <span data-i18n="nav.gpa_tool">GPA Kalkulyatoru</span>
               <span class="dir-flip">→</span>
             </a>
           </div>
@@ -615,7 +622,7 @@
     </section>
 
     <!-- ======================================================================
-         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR (ماشینحساب تمکن مالی)
+         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR
          ====================================================================== -->
     <section class="section section-alt cost-calc-section" id="cost-calculator">
       <div class="container">
@@ -1404,7 +1411,7 @@
             Sabke German — Berlin, Bakı və Tehranda koordinasiya mərkəzləri ilə Almaniya universitetləri, internat məktəbləri, Studienkolleg və Ausbildung üzrə təhsil məsləhətçiniz.
           </p>
           <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
-            <a href="/fa" class="pathway-pill">🇮🇷 فارسی</a>
+            <a href="/fa" class="pathway-pill">🇮🇷 Persian (FA)</a>
             <a href="/de" class="pathway-pill">🇩🇪 Deutsch</a>
             <a href="/en" class="pathway-pill">🇬🇧 English</a>
             <a href="/az" class="pathway-pill">🇦🇿 Azərbaycan</a>
@@ -1414,7 +1421,7 @@
         <div>
           <h3 class="footer-title" data-i18n="footer.col_links">Sürətli Keçidlər</h3>
           <div class="footer-links">
-            <a href="#pathways" data-i18n="nav.pathways">Təhsil İstiqamətləri</a>
+            <a href="#pathways" data-i18n="nav.pathways">İstiqamətlər</a>
             <a href="#services" data-i18n="nav.services">Tam Xidmətlər</a>
             <a href="#assessment" data-i18n="nav.calculator">Şans Hesablayıcısı</a>
             <a href="#cost-calculator" data-i18n="cost_calc.title">Bloklanmış Hesab (Sperrkonto) və Büdcə Kalkulyatoru</a>
@@ -1435,7 +1442,7 @@
             <a href="/az/studienkolleg" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">Studienkolleg</a>
             <a href="/az/ausbildung" data-page-slug="ausbildung" data-i18n="nav.ausbildung">Ausbildung</a>
             <a href="/az/visa-guide" data-page-slug="visa-guide" data-i18n="nav.visa_guide">Viza və Sperrkonto</a>
-            <a href="/az/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">Alman GPA Kalkulyatoru</a>
+            <a href="/az/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">GPA Kalkulyatoru</a>
             <a href="/az/transparency" data-transparency-link data-i18n="nav.transparency">Şəffaflıq</a>
           </div>
         </div>

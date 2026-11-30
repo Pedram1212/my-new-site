@@ -213,7 +213,7 @@
   <div class="german-tricolor-bar" aria-hidden="true"></div>
 
   <!-- ========================================================================
-       STICKY HEADER & MULTILINGUAL NAVIGATION (3-Column Layout + 4x2 Nav Grid)
+       STICKY HEADER & MULTILINGUAL NAVIGATION (Single-Row 5-Item Desktop Bar)
        ======================================================================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
@@ -226,13 +226,21 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="/studienkolleg" class="nav-link" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">کالج Studienkolleg</a>
-        <a href="/ausbildung" class="nav-link" data-page-slug="ausbildung" data-i18n="nav.ausbildung">آوسبیلدونگ (با حقوق)</a>
-        <a href="/university-study" class="nav-link" data-page-slug="university-study" data-i18n="nav.university_study">تحصیل دانشگاهی</a>
-        <a href="/visa-guide" class="nav-link" data-page-slug="visa-guide" data-i18n="nav.visa_guide">راهنمای ویزا و حساب بلوکه</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            <span data-i18n="nav.pathways">مسیرهای تحصیلی</span>
+            <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="/studienkolleg" class="nav-dropdown-item" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg" role="menuitem">کالج Studienkolleg</a>
+            <a href="/ausbildung" class="nav-dropdown-item" data-page-slug="ausbildung" data-i18n="nav.ausbildung" role="menuitem">آوسبیلدونگ (با حقوق)</a>
+            <a href="/university-study" class="nav-dropdown-item" data-page-slug="university-study" data-i18n="nav.university_study" role="menuitem">تحصیل دانشگاهی</a>
+            <a href="/visa-guide" class="nav-dropdown-item" data-page-slug="visa-guide" data-i18n="nav.visa_guide" role="menuitem">راهنمای ویزا و حساب بلوکه</a>
+          </div>
+        </div>
         <a href="/universities" class="nav-link" data-page-slug="universities" data-i18n="nav.universities">دانشگاه‌های آلمان</a>
-        <a href="/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">محاسبه‌گر معدل آلمانی</a>
-        <a href="#pricing" class="nav-link" data-i18n="nav.pricing">پکیجها</a>
+        <a href="/tools/gpa-calculator" class="nav-link" data-gpa-tool-link data-i18n="nav.gpa_tool">محاسبه‌گر معدل</a>
+        <a href="#pricing" class="nav-link" data-i18n="nav.pricing">پکیج‌ها</a>
         <a href="/transparency" class="nav-link" data-transparency-link data-i18n="nav.transparency">اعتبار و شفافیت</a>
       </nav>
 
@@ -337,8 +345,8 @@
             <div class="hero-floating-card hero-card-top">
               <div class="floating-badge-icon">🎓</div>
               <div>
-                <div class="floating-card-title" data-i18n="hero.card_top_title">پذیرش ترم زمستان و تابستان</div>
-                <div class="floating-card-sub" data-i18n="hero.card_top_sub">بررسی تخصصی شرایط و تدوین استراتژی پرونده</div>
+                <div class="floating-card-title" data-i18n="hero.card_top_title">پذیرش ساختارمند ترم زمستان و تابستان</div>
+                <div class="floating-card-sub" data-i18n="hero.card_top_sub">تدوین استراتژی پرونده مطابق استاندارد دانشگاه‌های آلمان</div>
               </div>
             </div>
 
@@ -347,7 +355,7 @@
                 <div class="floating-card-title" data-i18n="hero.card_bottom_title">مسیرهای دانشگاهی و آوسبیلدونگ ۲۰۲۶</div>
                 <div class="floating-card-sub" data-i18n="hero.card_bottom_sub">TU Berlin • LMU München • RWTH Aachen • Charité</div>
               </div>
-              <span class="pathway-pill pathway-pill-gold" data-i18n="hero.card_bottom_badge">استاندارد رسمی آلمان</span>
+              <span class="pathway-pill pathway-pill-gold" data-i18n="hero.card_bottom_badge">۴ زبان • منطبق با Anabin و DAAD</span>
             </div>
           </div>
         </div>
@@ -547,7 +555,7 @@
     </section>
 
     <!-- ======================================================================
-         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT (ارزیابی هوشمند)
+         D.1 INTERACTIVE 4-STEP SMART PATHWAY ASSESSMENT
          ====================================================================== -->
     <section class="section calculator-section" id="assessment">
       <span id="calculator" aria-hidden="true"></span>
@@ -559,7 +567,7 @@
           <div style="margin-top:1rem;">
             <a href="/tools/gpa-calculator" data-gpa-tool-link class="pathway-pill pathway-pill-gold" style="display:inline-flex; align-items:center; gap:0.45rem;">
               <span>🎓</span>
-              <span data-i18n="nav.gpa_tool">محاسبه‌گر معدل آلمانی</span>
+              <span data-i18n="nav.gpa_tool">محاسبه‌گر معدل</span>
               <span class="dir-flip">→</span>
             </a>
           </div>
@@ -615,7 +623,7 @@
     </section>
 
     <!-- ======================================================================
-         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR (ماشینحساب تمکن مالی)
+         D.2 INTERACTIVE BLOCKED ACCOUNT & GERMANY STUDY COST CALCULATOR
          ====================================================================== -->
     <section class="section section-alt cost-calc-section" id="cost-calculator">
       <div class="container">
@@ -1435,7 +1443,7 @@
             <a href="/studienkolleg" data-page-slug="studienkolleg" data-i18n="nav.studienkolleg">کالج Studienkolleg</a>
             <a href="/ausbildung" data-page-slug="ausbildung" data-i18n="nav.ausbildung">آوسبیلدونگ (با حقوق)</a>
             <a href="/visa-guide" data-page-slug="visa-guide" data-i18n="nav.visa_guide">راهنمای ویزا و حساب بلوکه</a>
-            <a href="/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">محاسبه‌گر معدل آلمانی</a>
+            <a href="/tools/gpa-calculator" data-gpa-tool-link data-i18n="nav.gpa_tool">محاسبه‌گر معدل</a>
             <a href="/transparency" data-transparency-link data-i18n="nav.transparency">اعتبار و شفافیت</a>
           </div>
         </div>

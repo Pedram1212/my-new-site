@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
   "@id": "https://www.sabkegerman.com/#organization",
-  "name": "Sabke German (سبک ژرمن)",
+  "name": "Sabke German",
   "legalName": "Sabke German",
   "url": "https://www.sabkegerman.com/az",
   "logo": "https://www.sabkegerman.com/assets/images/favicon.svg",
@@ -152,22 +152,30 @@
       </a>
 
       <nav class="main-nav nav-links" aria-label="Primary Navigation">
-        <a href="/az/studienkolleg" class="nav-link">Studienkolleg</a>
-        <a href="/az/ausbildung" class="nav-link">Ausbildung</a>
-        <a href="/az/university-study" class="nav-link">Universitet Təhsili</a>
-        <a href="/az/visa-guide" class="nav-link">Viza və Sperrkonto</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            <span>İstiqamətlər</span>
+            <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="/az/studienkolleg" class="nav-dropdown-item" role="menuitem">Studienkolleg</a>
+            <a href="/az/ausbildung" class="nav-dropdown-item" role="menuitem">Ausbildung</a>
+            <a href="/az/university-study" class="nav-dropdown-item" role="menuitem">Universitet Təhsili</a>
+            <a href="/az/visa-guide" class="nav-dropdown-item" role="menuitem">Viza və Sperrkonto</a>
+          </div>
+        </div>
         <a href="/az/universities" class="nav-link">Universitetlər</a>
-        <a href="/az/tools/gpa-calculator" class="nav-link">Alman GPA Kalkulyatoru</a>
+        <a href="/az/tools/gpa-calculator" class="nav-link">GPA Kalkulyatoru</a>
         <a href="/az#pricing" class="nav-link">Paketlər</a>
         <a href="/az/transparency" class="nav-link">Şəffaflıq</a>
       </nav>
 
       <div class="header-controls">
         <div class="lang-switcher" role="group" aria-label="Language Switcher">
-          <a href="/fa/transparency" class="lang-btn " title="فارسی"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
-          <a href="/de/transparency" class="lang-btn " title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
-          <a href="/en/transparency" class="lang-btn " title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
-          <a href="/az/transparency" class="lang-btn active" title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
+          <a href="/fa/transparency" class="lang-btn " data-lang="fa" title="Persian (FA)"><span class="lang-flag">🇮🇷</span><span>FA</span></a>
+          <a href="/de/transparency" class="lang-btn " data-lang="de" title="Deutsch"><span class="lang-flag">🇩🇪</span><span>DE</span></a>
+          <a href="/en/transparency" class="lang-btn " data-lang="en" title="English"><span class="lang-flag">🇬🇧</span><span>EN</span></a>
+          <a href="/az/transparency" class="lang-btn active" data-lang="az" title="Azərbaycan"><span class="lang-flag">🇦🇿</span><span>AZ</span></a>
         </div>
 
         <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark or Light Mode">
@@ -313,7 +321,7 @@
             <a href="/az/universities/tum">TU München (TUM)</a>
             <a href="/az/universities/rwth-aachen">RWTH Aachen</a>
             <a href="/az/universities/heidelberg">Universität Heidelberg</a>
-            <a href="/az/tools/gpa-calculator">Alman GPA Kalkulyatoru</a>
+            <a href="/az/tools/gpa-calculator">GPA Kalkulyatoru</a>
             <a href="/az/transparency">Şəffaflıq və Standartlar</a>
           </div>
         </div>

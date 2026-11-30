@@ -32,12 +32,12 @@ window.SABKE_I18N = {
       "services": "خدمات صفر تا صد",
       "calculator": "ارزیابی هوشمند",
       "roadmap": "نقشه راه",
-      "pricing": "پکیجها",
+      "pricing": "پکیج‌ها",
       "stories": "پروندههای موفق",
       "faq": "سوالات متداول",
       "contact": "تماس و مشاوره",
       "cta_book": "رزرو وقت مشاوره",
-      "gpa_tool": "محاسبه‌گر معدل آلمانی",
+      "gpa_tool": "محاسبه‌گر معدل",
       "home": "صفحه اصلی",
       "studienkolleg": "کالج Studienkolleg",
       "ausbildung": "آوسبیلدونگ (با حقوق)",
@@ -55,11 +55,11 @@ window.SABKE_I18N = {
       "h1": "پشتیبانی به ۴ زبان (FA, DE, EN, AZ)",
       "h2": "شفافیت کامل قرارداد و پیگیری مستمر پرونده",
       "h3": "دفتر مستقر در برلین جهت خدمات پس از ورود",
-      "card_top_title": "پذیرش ترم زمستان و تابستان",
-      "card_top_sub": "بررسی تخصصی شرایط و تدوین استراتژی پرونده",
+      "card_top_title": "پذیرش ساختارمند ترم زمستان و تابستان",
+      "card_top_sub": "تدوین استراتژی پرونده مطابق استاندارد دانشگاه‌های آلمان",
       "card_bottom_title": "مسیرهای دانشگاهی و آوسبیلدونگ ۲۰۲۶",
       "card_bottom_sub": "TU Berlin • LMU München • RWTH Aachen • Charité",
-      "card_bottom_badge": "استاندارد رسمی آلمان"
+      "card_bottom_badge": "۴ زبان • منطبق با Anabin و DAAD"
     },
     "trust": {
       "s1_num": "۴ زبان",
@@ -1529,7 +1529,7 @@ window.SABKE_I18N = {
       "faq": "FAQ",
       "contact": "Kontakt & Beratung",
       "cta_book": "Beratung buchen",
-      "gpa_tool": "Notenrechner (Bavarian)",
+      "gpa_tool": "Notenrechner",
       "home": "Startseite",
       "studienkolleg": "Studienkolleg",
       "ausbildung": "Duale Ausbildung",
@@ -1547,11 +1547,11 @@ window.SABKE_I18N = {
       "h1": "Beratung in 4 Sprachen (FA, DE, EN, AZ)",
       "h2": "Transparente Vertragsprozesse & persönliche Dossierprüfung",
       "h3": "Persönliche Vor-Ort-Betreuung durch unser Berliner Team",
-      "card_top_title": "Bewerbung für Winter- & Sommersemester",
-      "card_top_sub": "Strukturierte Bewerbungsstrategie nach deutschen Standards",
+      "card_top_title": "Strukturierte Bewerbung für Winter- & Sommersemester",
+      "card_top_sub": "Individuelle Bewerbungsstrategie nach deutschen Hochschulstandards",
       "card_bottom_title": "Hochschul- & Ausbildungswege 2026",
       "card_bottom_sub": "TU Berlin • LMU München • RWTH Aachen • Charité",
-      "card_bottom_badge": "Offizielle Richtlinien"
+      "card_bottom_badge": "4 Sprachen • Anabin- & DAAD-geprüft"
     },
     "trust": {
       "s1_num": "4 Sprachen",
@@ -2642,7 +2642,7 @@ window.SABKE_I18N = {
           },
           {
             "title": "3. Staatliche vs. staatlich anerkannte private Studienkollegs",
-            "body": "Während staatliche Studienkollegs gebührenfrei sind (lediglich ca. 200–350 € Semesterbeitrag inkl. Semesterticket), bieten anerkannte private Studienkollegs oft garantierte Kursplätze ohne strengen Aufnahmetest gegen Studiengebühren (ca. 4.500–8.500 €).",
+            "body": "Während staatliche Studienkollegs gebührenfrei sind (lediglich ca. 200–350 € Semesterbeitrag inkl. Semesterticket), bieten anerkannte private Studienkollegs feste Kursplätze ohne strengen Aufnahmetest gegen Studiengebühren (ca. 4.500–8.500 €).",
             "bullets": [
               "Staatliche Studienkollegs: Gebührenfrei, jedoch hohe Konkurrenz beim Aufnahmetest (solides B2-Niveau dringend empfohlen).",
               "Private Studienkollegs: Planbarer Studienstart bereits ab B1-Niveau mit bundesweit anerkanntem FSP-Abschluss (bei staatlicher Anerkennung).",
@@ -3012,7 +3012,7 @@ window.SABKE_I18N = {
     "nav": {
       "brand_name": "Sabke German",
       "brand_tagline": "EDUCATION & MIGRATION • BERLIN",
-      "pathways": "Study Pathways",
+      "pathways": "Pathways",
       "services": "End-to-End Services",
       "calculator": "Eligibility Check",
       "roadmap": "Roadmap",
@@ -3021,7 +3021,7 @@ window.SABKE_I18N = {
       "faq": "FAQ",
       "contact": "Contact & Consult",
       "cta_book": "Book Consultation",
-      "gpa_tool": "German GPA Calculator",
+      "gpa_tool": "GPA Calculator",
       "home": "Home",
       "studienkolleg": "Studienkolleg",
       "ausbildung": "Ausbildung",
@@ -3039,11 +3039,11 @@ window.SABKE_I18N = {
       "h1": "Multilingual Support (FA, DE, EN, AZ)",
       "h2": "Transparent Contracts & Structured Dossier Auditing",
       "h3": "On-the-Ground Berlin & Munich Settlement Team",
-      "card_top_title": "Winter & Summer Intake Advisory",
-      "card_top_sub": "Tailored academic & legal application strategy",
+      "card_top_title": "Structured Winter & Summer Intake Advisory",
+      "card_top_sub": "Tailored academic & legal application roadmap",
       "card_bottom_title": "2026 University & Ausbildung Pathways",
       "card_bottom_sub": "TU Berlin • LMU Munich • RWTH Aachen • Charité",
-      "card_bottom_badge": "Official German Standards"
+      "card_bottom_badge": "4 Languages • Anabin & DAAD Verified"
     },
     "trust": {
       "s1_num": "4 Languages",
@@ -4134,7 +4134,7 @@ window.SABKE_I18N = {
           },
           {
             "title": "3. Public vs. State-Recognized Private Studienkollegs",
-            "body": "Public Studienkollegs charge zero tuition fees (only a ~€200–€350 semester contribution including a public transit pass). State-recognized private Studienkollegs charge tuition (€4,500–€8,500) but offer guaranteed seating without a competitive entrance exam.",
+            "body": "Public Studienkollegs charge zero tuition fees (only a ~€200–€350 semester contribution including a public transit pass). State-recognized private Studienkollegs charge tuition (€4,500–€8,500) and offer direct course placement without a competitive entrance exam.",
             "bullets": [
               "Public Studienkollegs: Tuition-free, highly competitive entrance exams (strong B2 German strongly recommended).",
               "Private Accredited Studienkollegs: Faster admission with B1 German and intensive preparation for the official FSP exam.",
@@ -4504,7 +4504,7 @@ window.SABKE_I18N = {
     "nav": {
       "brand_name": "Sabke German",
       "brand_tagline": "TƏHSİL VƏ MİQRASİYA • BERLİN",
-      "pathways": "Təhsil İstiqamətləri",
+      "pathways": "İstiqamətlər",
       "services": "Tam Xidmətlər",
       "calculator": "Şans Hesablayıcısı",
       "roadmap": "Yol Xəritəsi",
@@ -4513,7 +4513,7 @@ window.SABKE_I18N = {
       "faq": "Suallar (FAQ)",
       "contact": "Əlaqə və Konsultasiya",
       "cta_book": "Konsultasiya Bron Et",
-      "gpa_tool": "Alman GPA Kalkulyatoru",
+      "gpa_tool": "GPA Kalkulyatoru",
       "home": "Ana Səhifə",
       "studienkolleg": "Studienkolleg",
       "ausbildung": "Ausbildung",
@@ -4531,11 +4531,11 @@ window.SABKE_I18N = {
       "h1": "4 Dildə Peşəkar Dəstək (AZ, FA, DE, EN)",
       "h2": "Şəffaf Müqavilə Prosesi və Peşəkar Sənəd Yoxlanışı",
       "h3": "Berlində Yerləşən Komanda ilə Qarşılama və Qeydiyyat",
-      "card_top_title": "Qış və Yay Semestri Müraciətləri",
+      "card_top_title": "Qış və Yay Semestri Üçün Strukturlaşdırılmış Müraciət",
       "card_top_sub": "Hər profil üçün fərdi akademik və hüquqi strategiya",
       "card_bottom_title": "2026 Universitet və Ausbildung İstiqamətləri",
       "card_bottom_sub": "TU Berlin • LMU München • RWTH Aachen • Charité",
-      "card_bottom_badge": "Rəsmi Alman Standartları"
+      "card_bottom_badge": "4 Dil • Anabin və DAAD Əsaslı"
     },
     "trust": {
       "s1_num": "4 Dildə",
@@ -5187,9 +5187,9 @@ window.SABKE_I18N = {
       "book": "Konsultasiya Forması"
     },
     "assessment": {
-      "eyebrow": "۴ ADDIMLI AĞILLI QİYMƏTLƏNDİRMƏ • 2026 ALQORİTMİ",
+      "eyebrow": "4 ADDIMLI AĞILLI QİYMƏTLƏNDİRMƏ • 2026 ALQORİTMİ",
       "title": "Almaniyada Hansı Təhsil Yolu Sizə Uyğundur?",
-      "subtitle": "GPA ortalamanızı, dil səviyyənizi, hazırkı təhsil pillənizi və maliyyə hazırlığınızı ۴ addımda seçin — sistemimiz sizə ən uyğun proqramı və əsas tələbləri dərhal göstərsin.",
+      "subtitle": "GPA ortalamanızı, dil səviyyənizi, hazırkı təhsil pillənizi və maliyyə hazırlığınızı 4 addımda seçin — sistemimiz sizə ən uyğun proqramı və əsas tələbləri dərhal göstərsin.",
       "steps_nav": [
         "1. Qiymət Ortalaması (GPA)",
         "2. Dil Səviyyəsi",
